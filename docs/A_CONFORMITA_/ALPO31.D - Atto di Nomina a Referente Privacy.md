@@ -2,9 +2,10 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 **<span class="underline">ATTO DI NOMINA A REFERENTE PRIVACY</span>**
 
@@ -108,13 +109,13 @@ Titolare nelle seguenti attività:
     > comunicazione di cui all’art. 34 GDPR;
 
   - > svolgere ogni iniziativa e attività più opportuna per l’attuazione
-    > di eventuali prescrizioni del DPO, ove nominato, o del Garante per
+    > di eventuali prescrizioni del Garante per
     > la Protezione dei Dati Personali;
 
   - > redigere e tenere aggiornato il Registro dei Trattamenti di cui
     > all’art. 30 GDPR;
 
-  - > valutare, coinvolgendo il DPO ove nominato, l’opportunità di
+  - > valutare l’opportunità di
     > svolgere una valutazione di impatto ai sensi dell’art. 35 GDPR e/o
     > una
     > consultazione preventiva ai sensi dell’art. 36 GDPR e, in caso

@@ -13,9 +13,10 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 25/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 ## 1 Introduzione
 
@@ -261,9 +262,8 @@ organizzazioni esterne.
 
 Norme di riferimento: ISO 9001:2026 e UNI CEI EN ISO/IEC
 27001:2024+A1:2024.
-La certificazione RINA è sulla ISO 9001:2015 (offerta 2026/CITGE/749):
-il sistema è già impostato sulla ISO 9001:2026, che ne copre i
-requisiti; la transizione avverrà alla prima ricertificazione.
+La certificazione è sulla ISO 9001:2015: il sistema è impostato sulla
+ISO 9001:2026, che ne copre i requisiti.
 
 *“Progettazione, sviluppo software e consulenza in particolare in
 ambito deep tech”*
@@ -641,7 +641,7 @@ applicazione nell’ambito dell’organizzazione.
 <td>Informazioni documentate</td>
 <td><ul>
 <li><blockquote>
-<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0/">ALPO01.B</a> – Mansionario</p>
+<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/">ALPO01.B</a> – Mansionario</p>
 </blockquote></li>
 </ul></td>
 </tr>
@@ -811,7 +811,7 @@ applicazione nell’ambito dell’organizzazione.
 <td>Informazioni documentate</td>
 <td><ul>
 <li><blockquote>
-<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0/">ALPO01.B</a> – Mansionario</p>
+<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/">ALPO01.B</a> – Mansionario</p>
 </blockquote></li>
 <li><blockquote>
 <p><a href="../../7.4_COMUNICAZIONI/PO07%20-%20Politica%20Gestione%20della%20Comunicazione/">PO07</a> - Gestione della Comunicazione</p>
@@ -1139,7 +1139,7 @@ applicazione nell’ambito dell’organizzazione.
 <td>Informazioni documentate</td>
 <td><ul>
 <li><blockquote>
-<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0/">ALPO01.B</a> – Mansionario</p>
+<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/">ALPO01.B</a> – Mansionario</p>
 </blockquote></li>
 <li><blockquote>
 <p><a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/">PO25</a> – Sviluppo Sicuro</p>
@@ -1348,7 +1348,7 @@ applicazione nell’ambito dell’organizzazione.
 <td>Informazioni documentate</td>
 <td><ul>
 <li><blockquote>
-<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0/">ALPO01.B</a> – Mansionario</p>
+<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/">ALPO01.B</a> – Mansionario</p>
 </blockquote></li>
 <li><blockquote>
 <p><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20Commerciale/">PR09.1</a> – Gestione Commerciale</p>
@@ -1584,7 +1584,7 @@ Nota: processo escluso dal campo di applicazione del Sistema di Gestione
 <td>Informazioni documentate</td>
 <td><ul>
 <li><blockquote>
-<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0/">ALPO01.B</a> – Mansionario</p>
+<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/">ALPO01.B</a> – Mansionario</p>
 </blockquote></li>
 <li><blockquote>
 <p>Processo escluso dal campo di applicazione (sez. 4.4)</p>
@@ -1823,7 +1823,7 @@ Nota: processo escluso dal campo di applicazione del Sistema di Gestione
 <td>Informazioni documentate</td>
 <td><ul>
 <li><blockquote>
-<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0/">ALPO01.B</a> – Mansionario</p>
+<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/">ALPO01.B</a> – Mansionario</p>
 </blockquote></li>
 <li><blockquote>
 <p><a href="../../7_GESTIONE%20RISORSE/ALPR05.1.G%20-%20Lista%20software%20permessi/">ALPR05.1.G</a> – Lista software permessi</p>
@@ -2071,7 +2071,7 @@ Nota: processo escluso dal campo di applicazione del Sistema di Gestione
 <td>Informazioni documentate</td>
 <td><ul>
 <li><blockquote>
-<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0/">ALPO01.B</a> – Mansionario</p>
+<p><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/">ALPO01.B</a> – Mansionario</p>
 </blockquote></li>
 <li><blockquote>
 <p><a href="../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/">PR05.1</a> – Gestione del Personale</p>

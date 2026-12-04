@@ -4,24 +4,25 @@
 
 <table>
 <tr><th>Rev.</th><th>Data</th><th colspan="4">Descrizione</th><th>Redatto</th><th>Approvato</th><th>Classificazione</th></tr>
-<tr><td>0.0</td><td>17/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>Da approvare</td><td>Interno</td></tr>
+<tr><td>0.0</td><td>23/11/2026</td><td colspan="4">Bozza per audit interno</td><td>RSGI</td><td>—</td><td>Interno</td></tr>
+<tr><td>1.0</td><td>30/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
 </table>
 
 ## Lista sw permessi
 
 <table>
 <tr><th rowspan="2"></th><th rowspan="2" colspan="2">Lista software permessi</th><th colspan="2">HR - ALPR05.1.G</th></tr>
-<tr><td>Rev 0.0</td><td>17/11/2026</td></tr>
+<tr><td>Rev 1.0</td><td>30/11/2026</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>DATA ULTIMO AGGIORNAMENTO</td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Tipologia</td><td>Consentito</td><td>Consentito solo con Licenza</td><td>Proibito</td><td></td></tr>
-<tr><td>Accesso remoto</td><td>Putty</td><td>Anydesk</td><td></td><td rowspan="92">verificare</td></tr>
+<tr><td>Accesso remoto</td><td>Putty</td><td>Anydesk</td><td></td><td rowspan="93">verificare</td></tr>
 <tr><td></td><td>WinSCP</td><td>Team Viewer</td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 <tr><td>Antivirus</td><td>Avira</td><td>Avast Business Antivirus</td><td>AVG Free Antivirus</td></tr>
 <tr><td></td><td></td><td>Avast free Antivirus</td><td>TotalAV</td></tr>
-<tr><td></td><td></td><td></td><td>Windows Defender</td></tr>
+<tr><td></td><td>Microsoft Defender (Windows Defender)</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 <tr><td>Browser</td><td>Google Chrome</td><td></td><td></td></tr>
 <tr><td></td><td>Microsoft Internet Explorer</td><td></td><td></td></tr>
@@ -48,8 +49,8 @@
 <tr><td>Editor documenti</td><td>Google Suite</td><td>Office365 (Word, Excel,...)</td><td></td></tr>
 <tr><td></td><td>LibreOffice</td><td></td><td></td></tr>
 <tr><td></td><td>Notepad ++</td><td></td><td></td></tr>
-<tr><td>Instant Messaging</td><td>Teams</td><td>Slack</td><td>Discord</td></tr>
-<tr><td></td><td>Whatsapp</td><td></td><td></td></tr>
+<tr><td>Instant Messaging</td><td>Teams (solo per comunicare con i clienti che lo usano)</td><td>Slack (solo per comunicare con i clienti che lo usano)</td><td>WhatsApp (per il lavoro, REG01)</td></tr>
+<tr><td></td><td>Discord (solo messaggi rapidi tra colleghi, regole in REG01)</td><td></td><td></td></tr>
 <tr><td>Multimedia</td><td>Audacity</td><td>Photoshop</td><td></td></tr>
 <tr><td></td><td>ShareX</td><td>Studio One 5</td><td></td></tr>
 <tr><td></td><td>VLC Media Player</td><td></td><td></td></tr>

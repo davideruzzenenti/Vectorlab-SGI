@@ -4,9 +4,10 @@ Politica Gestione della Comunicazione
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 ## 1 Introduzione
 
@@ -53,7 +54,7 @@ paragrafi seguenti.
 
 > [MDPO07.A](MDPO07.A%20-%20Piano%20della%20Comunicazione.md) – Piano della Comunicazione
 
-> [PO01](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato-Rev%200.0.md) - Politica del sistema di gestione integrato
+> [PO01](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md) - Politica del sistema di gestione integrato
 
 > [REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento sull’utilizzo degli strumenti aziendali.
 
@@ -140,7 +141,7 @@ Elementi essenziali per le comunicazioni sia interne che esterne sono:
 ### 2.1 Cosa comunicare
 
 La formulazione delle comunicazioni aziendali deve tenere conto della
-“*[PO01](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato-Rev%200.0.md) - Politica del sistema di gestione integrato*”, di altre
+“*[PO01](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md) - Politica del sistema di gestione integrato*”, di altre
 politiche e documenti al fine di comunicare in maniera efficace.
 
 Cosa comunicare viene definito “*[MDPO07.A](MDPO07.A%20-%20Piano%20della%20Comunicazione.md) – Piano della Comunicazione*”,
@@ -202,10 +203,17 @@ migliore e con la migliore efficacia possibile.
 
 Esempi: e-mail, riunioni, politiche e direttive, ecc.
 
+Le comunicazioni interne ufficiali rivolte a tutto il personale,
+compresi gli avvisi sugli incidenti di sicurezza, si inviano alla casella
+**comunicazioni@vectorlab-cg.com**, che raggiunge tutto il personale. Le
+segnalazioni di incidenti si inviano invece a
+**sicurezza@vectorlab-cg.com** ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)). Gli indirizzi e le comunicazioni
+previste sono in [MDPO07.A](MDPO07.A%20-%20Piano%20della%20Comunicazione.md).
+
 Oltre all'e-mail aziendale, Vectorlab utilizza strumenti collaborativi
 avanzati per garantire fluidità e trasparenza: piattaforme di project
-management (es. Jira) per il tracciamento dei task, sistemi di
-versionamento e issue tracking (es. GitHub/GitLab) per la comunicazione
+management (ClickUp) per il tracciamento dei task, sistemi di
+versionamento e issue tracking (GitHub) per la comunicazione
 tecnica e strumenti di messaggistica istantanea aziendale per il
 coordinamento rapido tra i team. I messaggi devono essere chiari e
 orientati all'obiettivo.

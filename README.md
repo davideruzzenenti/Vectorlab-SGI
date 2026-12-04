@@ -33,4 +33,4 @@ Per lo stato di completezza dei singoli documenti del SGI (cosa è pronto, cosa 
 
 ## Nota sulla visibilità del repository
 
-Il repository è **pubblico**: su piano GitHub Free, Pages (il sito di consultazione) funziona solo con repo pubblici — passare a privato richiederebbe GitHub Pro o un'organizzazione Enterprise Cloud per mantenere il sito attivo. Vedere `STATO-PROGETTO.md` per i dettagli di questa scelta.
+Il repository è **privato**, con accessi nominativi ([PR08.1](docs/7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate.md) §2.3).

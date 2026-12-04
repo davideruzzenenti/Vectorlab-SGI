@@ -4,10 +4,13 @@
 
 ### Revisioni
 
-|          |            |                 |             |               |
-|----------|------------|-----------------|-------------|---------------|
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+|          |            |                 |             |               |  |
+|----------|------------|-----------------|-------------|---------------|---|
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Registrazione dell'anno (2026). Non si modifica più; alla prossima analisi dei rischi si crea la copia nuova «- [aaaa]» nella cartella dell'anno. La redige RSGI.
 
 ### Indice 
 

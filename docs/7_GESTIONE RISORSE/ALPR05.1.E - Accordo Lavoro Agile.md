@@ -6,15 +6,16 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 Tra
 
 Vectorlab S.r.l. con sede in Piazza Borgo Pila 39/22, 16129 – Genova,
 Codice Fiscale e Partita IVA 02830460990, nella persona del legale
-rappresentante pro tempore Andrea Ruzzenenti,
+rappresentante pro tempore,
 
 (**di seguito datore di lavoro**)
 
@@ -150,7 +151,7 @@ aziendali oltre alle altre disposizioni interne all'azienda.
 Il lavoratore dovrà utilizzare una propria connessione dati adeguata
 alle attività lavorative svolte in modalità agile e, in caso di
 necessità (per esempio connessione assente o guasto), seguire le
-indicazioni di “*[PR28.1](../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa.md) - Gestione della continuità operativa*” §6.
+indicazioni di “*[PR28.1](../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa.md) - Gestione della continuità operativa*” §6 (scenario S5) e §7.
 
 **Art. 3 - Sicurezza**
 

@@ -1,12 +1,13 @@
-# PO01 - Sistema Integrato-Rev 0.0
+# PO01 - Sistema Integrato
 
 **Politica del Sistema Integrato**
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 25/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Pubblico |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Pubblico |
 
 ## 1 Introduzione
 
@@ -19,12 +20,13 @@ La politica stabilisce i principi di Vectorlab per la qualità, la sicurezza del
 
 ### 1.2 Riferimenti
 
-- [ALPO01.A](ALPO01.A%20-%20Organigramma-Rev%200.0.md) – Organigramma · [ALPO02.A](../4_CONTESTO/ALPO02.A%20-%20Contesto%20e%20Processi.md) – Contesto e Processi · [ALPO02.B](../4_CONTESTO/ALPO02.B-%20Analisi%20Stakeholder.md) – Analisi Stakeholder
+- [ALPO01.A](ALPO01.A%20-%20Organigramma.md) – Organigramma · [ALPO02.A](../4_CONTESTO/ALPO02.A%20-%20Contesto%20e%20Processi.md) – Contesto e Processi · [ALPO02.B](../4_CONTESTO/ALPO02.B-%20Analisi%20Stakeholder.md) – Analisi Stakeholder
 - [PO02](../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto.md) – Gestione del Contesto · [MDPO03.A](../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md) – Lista Obiettivi · [PO31](../A_CONFORMITA_/PO31%20-%20Misure%20di%20sicurezza%20protezione%20dati%20personali.md) – Misure di sicurezza protezione dati personali
 - [PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) – Digital · [PR09.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20Commerciale.md) – Gestione Commerciale
-- ISO 9001:2026 – Sistemi di gestione per la qualità; la certificazione è sulla ISO 9001:2015 (offerta RINA 2026/CITGE/749), con transizione alla 2026 alla prima ricertificazione
+- ISO 9001:2026 – Sistemi di gestione per la qualità; il sistema è conforme alla ISO 9001:2026; la certificazione è sulla ISO 9001:2015
 - UNI CEI EN ISO/IEC 27001:2024+A1:2024 – Sistemi di gestione per la sicurezza delle informazioni
 - Regolamento UE 2016/679 (GDPR)
+- [MDPO29.C](../A_CONFORMITA_/MDPO29.C%20-%20Elenco%20leggi%2C%20regolamenti%20e%20norme%20applicabili.md) – Elenco leggi, regolamenti e norme applicabili
 
 ### 1.3 Definizioni
 
@@ -34,7 +36,7 @@ La politica stabilisce i principi di Vectorlab per la qualità, la sicurezza del
 
 ### 1.4 Responsabilità
 
-Con una struttura snella, le responsabilità sono condivise e non divise per compartimenti. Il socio unico, Andrea Ruzzenenti, partecipa ai processi tecnici e decisionali; amministrazione, dipendenti e collaboratori stabili in Partita IVA fanno parte della gestione operativa. Ogni persona, qualunque sia il suo contratto, è custode del Sistema: il miglioramento continuo è una pratica collettiva e qualità e sicurezza si verificano tra pari nel lavoro di ogni giorno.
+Con una struttura snella, le responsabilità sono condivise e non divise per compartimenti. Il socio unico, che è anche Amministratore Unico, partecipa ai processi tecnici e decisionali; amministrazione, dipendenti e collaboratori stabili in Partita IVA fanno parte della gestione operativa. Ogni persona, qualunque sia il suo contratto, è custode del Sistema: il miglioramento continuo è una pratica collettiva e qualità e sicurezza si verificano tra pari nel lavoro di ogni giorno.
 
 ### 1.5 Violazione della politica
 
@@ -46,7 +48,7 @@ La Direzione riesamina la politica almeno una volta all'anno, prima del Riesame 
 
 ## 2 Impostazione della politica
 
-Vectorlab considera la soddisfazione di clienti e dipendenti e la cultura della sicurezza condizioni della propria crescita. Per questo ha adottato un Sistema di Gestione per la Qualità e per la Sicurezza delle Informazioni, anche a supporto della protezione dei dati personali secondo il GDPR, con presidi organizzativi adeguati.
+Vectorlab mette la soddisfazione dei clienti al centro del proprio lavoro e la considera, insieme al benessere dei dipendenti e alla cultura della sicurezza, la condizione della propria crescita. Per questo ha adottato un Sistema di Gestione per la Qualità e per la Sicurezza delle Informazioni, anche a supporto della protezione dei dati personali secondo il GDPR, con presidi organizzativi adeguati.
 
 La Direzione promuove il **pensiero basato sul rischio** in ogni attività, dalla gestione dei progetti allo sviluppo del software, per trasformare le minacce in occasioni di miglioramento e di innovazione sicura.
 
@@ -66,12 +68,13 @@ La struttura è snella e orizzontale: un team compatto e multidisciplinare, deci
 
 ## 4 Contesto
 
-Siti, ambienti cloud, parti interessate e processi sono descritti in [PO02](../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto.md) – Gestione del Contesto; l'analisi delle parti interessate è in [ALPO02.B](../4_CONTESTO/ALPO02.B-%20Analisi%20Stakeholder.md) e l'organigramma, coerente con i processi, in [ALPO01.A](ALPO01.A%20-%20Organigramma-Rev%200.0.md).
+Siti, ambienti cloud, parti interessate e processi sono descritti in [PO02](../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto.md) – Gestione del Contesto; l'analisi delle parti interessate è in [ALPO02.B](../4_CONTESTO/ALPO02.B-%20Analisi%20Stakeholder.md) e l'organigramma, coerente con i processi, in [ALPO01.A](ALPO01.A%20-%20Organigramma.md).
 
 ## 5 Politica per la qualità, la sicurezza delle informazioni e la protezione dei dati personali
 
 Vectorlab si impegna a:
 
+- comprendere le esigenze dei clienti e fornire servizi che le soddisfino, nei tempi e con la qualità concordati;
 - proteggere le persone e il patrimonio informativo da minacce interne o esterne, intenzionali o accidentali, e svolgere il proprio business nel rispetto della sicurezza delle informazioni;
 - attuare, gestire, monitorare, riesaminare e migliorare il Sistema di Gestione Integrato secondo la UNI CEI EN ISO/IEC 27001:2024+A1:2024, la ISO 9001:2026 (certificazione sulla ISO 9001:2015, i cui requisiti sono coperti) e il Regolamento UE 2016/679;
 - garantire a clienti e dipendenti prodotti sicuri e di qualità;
@@ -93,7 +96,7 @@ Vectorlab si propone di assicurare che:
 - la continuità dei servizi critici sia valutata con l'analisi d'impatto ([MDPR28.1.A](../A_CONTINUITA_%20OPERATIVA/MDPR28.1.A%20-%20BIA_Business%20Impact%20Analysis%20%2827001%29.md)) e il ripristino del server sia previsto e provato secondo [PR21.1](../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore.md);
 - l'accesso di terzi a informazioni e asset sia concesso solo dopo controlli adeguati;
 - dipendenti e personale esterno che opera a lungo nell'organizzazione ricevano formazione su qualità, sicurezza delle informazioni e protezione dei dati;
-- la soddisfazione del cliente resti al centro di prodotti e servizi.
+- la soddisfazione del cliente sia misurata ogni anno (questionario [MDPR10.1.C](../9.1_MONITORAGGIO%20KPI/MDPR10.1.C%20-%20Questionario%20Soddisfazione%20Cliente.md)) e i risultati siano usati per migliorare il servizio.
 
 ### 5.2 Protezione dei dati personali
 
@@ -111,9 +114,10 @@ I dati sono trattati secondo i principi del GDPR: con responsabilizzazione (*acc
 
 L'Amministratore Unico, in qualità di Direzione, si impegna a:
 
-- soddisfare i requisiti applicabili: dei clienti e dei contratti, cogenti (leggi e regolamenti, tra cui il GDPR) e relativi alla sicurezza delle informazioni;
+- soddisfare i requisiti applicabili: dei clienti e dei contratti, cogenti (leggi e regolamenti, tra cui il GDPR, elencati in [MDPO29.C](../A_CONFORMITA_/MDPO29.C%20-%20Elenco%20leggi%2C%20regolamenti%20e%20norme%20applicabili.md)) e relativi alla sicurezza delle informazioni;
 - fissare ogni anno obiettivi misurabili per la qualità e la sicurezza delle informazioni, coerenti con questa politica e con l'analisi dei rischi; gli obiettivi e le regole per gestirli sono in [MDPO03.A](../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md) e sono verificati nel Riesame della Direzione ([PR12.1](../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione.md));
 - migliorare in modo continuo l'efficacia del Sistema, a partire dai risultati di audit, non conformità ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md)), indicatori ([MDPR10.1.A](../9.1_MONITORAGGIO%20KPI/MDPR10.1.A%20-%20Tabella%20Indicatori.md)) e Riesame della Direzione;
+- ascoltare i clienti e gestire con rapidità reclami e segnalazioni, trattandoli come occasioni di miglioramento ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md));
 - rendere disponibili le risorse necessarie al Sistema.
 
 ## 6 Ambito di applicazione

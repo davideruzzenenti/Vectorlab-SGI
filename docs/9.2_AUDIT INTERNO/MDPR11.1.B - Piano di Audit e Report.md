@@ -4,7 +4,10 @@
 
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | ------------------- |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare | Interno |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Modello. Si copia e si compila per ogni audit. La copia compilata va in `B_REGISTRAZIONI/Audit Interno/[aaaa]/`. Questo file resta vuoto.
 
 Modulo previsto da *[PR11.1](PR11.1%20-%20Audit%20Interno.md) - Audit Interno* §2.6 (piano) e §2.7.1 (report).
 Si compila una copia per ogni audit: prima dell'audit le sezioni 1 e 2

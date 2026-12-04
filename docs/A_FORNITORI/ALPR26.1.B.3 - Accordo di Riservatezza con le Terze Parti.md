@@ -6,18 +6,19 @@
 
 ### Revisioni
 
-|          |            |                 |             |               |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+|          |            |                 |             |               |  |
+| -------- | ---------- | --------------- | ----------- | ------------- |---|
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 ACCORDO DI RISERVATEZZA
 
 Tra
 
 **Vectorlab SRL** con sede in Piazza Borgo Pila 39/22 – 16129 Genova,
-codice fiscale e partita IVA n. 02830460990, in persona di **Andrea Ruzzenenti**,
-nella propria qualità di Amministratore Unico e legale rappresentante
+codice fiscale e partita IVA n. 02830460990, in persona del proprio
+Amministratore Unico e legale rappresentante
 pro tempore (di seguito denominata anche “**Vectorlab**”)
 
 e
@@ -256,8 +257,7 @@ PEC o e-mail: **[…]**
 <tr class="odd">
 <td><p>Vectorlab<br />
 L’Amministratore Unico</p>
-<p>_____________________<br />
-(Andrea Ruzzenenti)</p></td>
+<p>_____________________</p></td>
 <td><p>La Controparte</p>
 <p>_____________________<br />
 ([nome e cognome])</p></td>

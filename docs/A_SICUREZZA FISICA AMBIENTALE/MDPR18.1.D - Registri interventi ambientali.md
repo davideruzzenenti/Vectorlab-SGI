@@ -2,9 +2,12 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Registro. Si aggiorna direttamente in questo file a ogni controllo periodico o intervento. Lo compila l'Amministrazione.
 
 Registro dei controlli periodici sugli impianti e sui presidi della sede
 di Piazza Borgo Pila 39/22, piano 8, Genova ([PR18.1](PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale.md)). Lo compila

@@ -1,5 +1,12 @@
 # ALPO31.B - Atto di Nomina ad Autorizzato del Trattamento
 
+### Revisioni
+
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | ------------------- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
 **<span class="underline">ATTO DI NOMINA AD AUTORIZZATO DEL
 TRATTAMENTO</span>**
 
@@ -124,7 +131,7 @@ inoltre, a:
 
   - > osservare scrupolosamente le istruzioni ricevute durante la
     > formazione e impartite dal Titolare del Trattamento/Referente
-    > Privacy/DPO e presenti nelle procedure e regolamenti aziendali che
+    > Privacy e presenti nelle procedure e regolamenti aziendali che
     > deve conoscere e rispettare e che fanno parte del Sistema di
     > gestione privacy;
 
@@ -139,7 +146,7 @@ inoltre, a:
     > indicati dal Titolare, nei soli casi previsti dalla legge;
 
   - > fermo quanto già indicato sopra, collaborare con il
-    > Titolare/Referente Privacy/DPO segnalando eventuali situazioni di
+    > Titolare/Referente Privacy segnalando eventuali situazioni di
     > rischio e rilevanti ai fini di legge, in particolare deve
     > segnalare alla direzione qualsiasi violazione dei dati (*data
     > breach*) di cui venga a conoscenza, anche indirettamente
@@ -153,13 +160,13 @@ inoltre, a:
     > non incorrere nel reato di accesso abusivo ad un sistema
     > informatico;
 
-  - > fornire al Titolare/Referente Privacy/DPO, a semplice richiesta e
+  - > fornire al Titolare/Referente Privacy, a semplice richiesta e
     > secondo le modalità indicate da questi, tutte le informazioni
     > relative all'attività svolta, al fine di consentire loro di
     > svolgere efficacemente la propria attività di controllo;
 
   - > in generale, prestare la più ampia e completa collaborazione al
-    > Titolare/Referente Privacy/DPO, al fine di compiere tutto quanto
+    > Titolare/Referente Privacy, al fine di compiere tutto quanto
     > sia necessario ed opportuno per il corretto espletamento
     > dell'incarico nel rispetto della normativa vigente.
 

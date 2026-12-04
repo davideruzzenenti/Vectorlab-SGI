@@ -4,8 +4,11 @@
 
 <table>
 <tr><th>Rev.</th><th>Data</th><th colspan="4">Descrizione</th><th>Redatto</th><th>Approvato</th><th>Classificazione</th></tr>
-<tr><td>0.0</td><td>25/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>Da approvare</td><td>Interno</td></tr>
+<tr><td>0.0</td><td>23/11/2026</td><td colspan="4">Bozza per audit interno</td><td>RSGI</td><td>—</td><td>Interno</td></tr>
+<tr><td>1.0</td><td>30/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
 </table>
+
+> **Tipo di documento:** Registro. Si aggiorna direttamente in questo file dopo la valutazione annuale delle persone e quando entra una nuova persona. I livelli li assegna l'Amministratore Unico.
 
 ## Competenze tecniche del team
 
@@ -13,7 +16,7 @@ Competenze ricavate dai curriculum su Drive e confermate nella riunione
 del 04/11/2026. I livelli da 1 a 3 (legenda sotto) li assegna
 l'Amministratore Unico nella valutazione annuale ([PR06.1](PR06.1%20-%20Gestione%20delle%20Performance.md)). Le
 competenze dell'Amministratore Unico e dell'Amministrazione sono
-descritte nel Mansionario ([ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0.md)).
+descritte nel Mansionario ([ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario.md)).
 
 | Persona | Ruolo | Competenze tecniche | Livello | Formazione prevista ([MDPR06.1.C](MDPR06.1.C%20-%20Piano%20della%20formazione_%5Baaaa%5D.md)) |
 | --- | --- | --- | --- | --- |
@@ -30,7 +33,7 @@ descritte nel Mansionario ([ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO0
 
 <table>
 <tr><th rowspan="2"></th><th rowspan="2" colspan="2">Griglia delle competenze</th><th colspan="2">MDPR06.1.E</th><th></th><th colspan="2"></th><th></th></tr>
-<tr><td>Rev. 0.0</td><td>17/11/2026</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Rev. 1.0</td><td>30/11/2026</td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Ultimo aggiornamento</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -47,121 +50,90 @@ descritte nel Mansionario ([ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO0
 <tr><td></td><td colspan="5">Il livello di competenza della risorsa è sufficiente ma richiede di essere esteso con attività formative</td><td></td><td></td><td></td></tr>
 </table>
 
+## Come si compilano le tabelle seguenti
+
+Per ogni persona l'Amministratore Unico scrive il livello da 1 a 3
+(legenda sopra) nella valutazione annuale ([PR06.1](PR06.1%20-%20Gestione%20delle%20Performance.md)). «—» indica un
+livello non ancora valutato. Nelle colonne «Obiettivi» e «Formazione» si
+scrivono le attività di miglioramento decise, collegate al piano della
+formazione [MDPR06.1.C](MDPR06.1.C%20-%20Piano%20della%20formazione_%5Baaaa%5D.md). Le competenze dell'Amministratore Unico sono
+descritte nel Mansionario ([ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario.md)).
+
 ## Soft Skills
 
-<table>
-<tr><th rowspan="2">Personale</th><th colspan="3">Soft skills</th><th rowspan="2"></th><th colspan="2">Attività migliormento</th></tr>
-<tr><td>Competenze Personali</td><td>Competenze Sociali</td><td>Competenze Metodologiche</td><td>Obiettivi</td><td>Formazione</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Nota</td><td>Competenze Personali</td><td>Competenze Sociali</td><td>Competenze Metodologiche</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Leadership</td><td>Gestione delle risorse e mentoring</td><td>Conoscenze tecniche specifiche</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Capacità decisionale</td><td>Gestione dei conflitti</td><td>Capacità organizzative e strategiche</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Orientamento al risultato</td><td>Capacità comunicative/relazionali</td><td>Problem solving</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Orientamento alla multidisciplinarietà</td><td>Team building</td><td>Gestione delle urgenze (resistenza allo stress)</td><td></td><td></td><td></td></tr>
-</table>
+| Persona | Competenze personali | Competenze sociali | Competenze metodologiche | Obiettivi | Formazione |
+| --- | --- | --- | --- | --- | --- |
+| Alessandro Castrovillari | — | — | — | — | — |
+| Andrea Quidacciolu Turcatti | — | — | — | — | — |
+| Federico Isola | — | — | — | — | — |
+| Marco Ottone Casagrande | — | — | — | — | — |
+| Riccardo Olivato | — | — | — | — | — |
+| Stefano Nae | — | — | — | — | — |
+| Andrei Apostu (esterno) | — | — | — | — | — |
+| Davide Ruzzenenti | — | — | — | — | — |
+| Francesco Cappetti | — | — | — | — | — |
+
+Cosa si valuta:
+
+- **personali:** leadership, capacità decisionale, orientamento al
+  risultato, orientamento alla multidisciplinarietà;
+- **sociali:** gestione delle risorse e mentoring, gestione dei
+  conflitti, capacità comunicative e relazionali, team building;
+- **metodologiche:** conoscenze tecniche specifiche, capacità
+  organizzative e strategiche, problem solving, gestione delle urgenze
+  (resistenza allo stress).
 
 ## Hard Skills Trasversali
 
-<table>
-<tr><th rowspan="2">Personale</th><th colspan="3">Hard Skills trasversali</th><th rowspan="2"></th><th colspan="2">Attività migliormento</th></tr>
-<tr><td>Competenze Base</td><td>Competenze Processi ISO</td><td>Competenze Tecniche</td><td>Obiettivi</td><td>Formazione</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Nota</td><td>Competenze Base</td><td>Competenze Processi ISO</td><td>Competenze Tecniche</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Scrittura e redazione documentale</td><td>Conoscenza e comprensione dei vari standard ISO</td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Utilizzo del pacchetto office</td><td>Capacità di eseguire Audit Interni e gestire il relativo processo</td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Conoscenze lingua (es. inglese)</td><td>Capacità di erogare formazione rispetto ai contenuti dei vari standard</td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td>Capacità di erogare formazione tematiche sviluppo sicuro</td><td></td><td></td><td></td><td></td></tr>
-</table>
+| Persona | Competenze di base | Competenze sui processi ISO e del SGI | Obiettivi | Formazione |
+| --- | --- | --- | --- | --- |
+| Alessandro Castrovillari | — | — | — | — |
+| Andrea Quidacciolu Turcatti | — | — | — | — |
+| Federico Isola | — | — | — | — |
+| Marco Ottone Casagrande | — | — | — | — |
+| Riccardo Olivato | — | — | — | — |
+| Stefano Nae | — | — | — | — |
+| Andrei Apostu (esterno) | — | — | — | — |
+| Davide Ruzzenenti | — | — | — | — |
+| Francesco Cappetti | — | — | — | — |
+
+Cosa si valuta:
+
+- **di base:** scrittura e redazione di documenti, uso degli strumenti
+  di ufficio (Google Workspace), conoscenza delle lingue (es. inglese);
+- **processi ISO e del SGI:** conoscenza degli standard ISO applicati,
+  capacità di svolgere audit interni, capacità di fare formazione sugli
+  standard e sullo sviluppo sicuro.
 
 ## Hard Skills Specifici
 
-<table>
-<tr><th rowspan="2">Personale</th><th colspan="3">Hard Skills specifici</th><th></th><th colspan="2">Attività migliormento</th></tr>
-<tr><td>Competenze ISO27001</td><td>Competenze ISO9001</td><td>Competenze GDPR</td><td></td><td>Obiettivi</td><td>Formazione</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Nota</td><td>Competenze ISO27001</td><td>Competenze ISO9001</td><td>Competenze GDPR</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>VA/PT</td><td>Progettazione e sviluppo prodotto/ servizio</td><td>Classificazione delle informazioni personali</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Risk Assessment</td><td>Conoscenza informazioni documentate</td><td>Gestione dei Data Breach</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Gestione degli incidenti di sicurezza</td><td>Soddisfazione del Cliente (rapporto Cliente-Fornitore)</td><td>Esecuzione DPIA</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Gestione sistemi applicativi</td><td>Monitoraggio performance</td><td>Conoscenza e comprensione del Regolamento GDPR</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Gestione  reti infrastrutture</td><td></td><td>Capacità di erogare formazione rispetto ai contenuti del Regolamento</td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Gestione Asset</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Sicurezza fisica</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Gestione degli accessi e assegnazione privilegi</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Gestione backup e restore</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Gestione aggiornamenti e patching</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>Gestione dei log</td><td></td><td></td><td></td><td></td><td></td></tr>
-</table>
+| Persona | ISO/IEC 27001 (sicurezza delle informazioni) | ISO 9001 (qualità) | GDPR | Obiettivi | Formazione |
+| --- | --- | --- | --- | --- | --- |
+| Alessandro Castrovillari | — | — | — | — | — |
+| Andrea Quidacciolu Turcatti | — | — | — | — | — |
+| Federico Isola | — | — | — | — | — |
+| Marco Ottone Casagrande | — | — | — | — | — |
+| Riccardo Olivato | — | — | — | — | — |
+| Stefano Nae | — | — | — | — | — |
+| Andrei Apostu (esterno) | — | — | — | — | — |
+| Davide Ruzzenenti | — | — | — | — | — |
+| Francesco Cappetti | — | — | — | — | — |
 
-## Skills Aree Business 
+Cosa si valuta:
 
-<table>
-<tr><th rowspan="2">Personale</th><th colspan="3">Skills Aree Business</th><th></th><th colspan="2">Attività migliormento</th></tr>
-<tr><td>Area Business Development</td><td>Area Digital</td><td>Area Innovation &amp; <br>Research Projects</td><td></td><td>Obiettivi</td><td>Formazione</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Nota</td><td>Area Business Development</td><td>Area Digital</td><td>Area Innovation &amp; <br>Research Projects</td><td></td><td></td><td></td></tr>
-</table>
+- **ISO/IEC 27001:** vulnerability assessment e penetration test,
+  valutazione dei rischi, gestione degli incidenti di sicurezza,
+  gestione di sistemi applicativi, reti e infrastrutture, asset,
+  sicurezza fisica, accessi e privilegi;
+- **ISO 9001:** progettazione e sviluppo del prodotto o servizio,
+  informazioni documentate, soddisfazione del cliente, monitoraggio
+  delle prestazioni;
+- **GDPR:** conoscenza del Regolamento, classificazione delle
+  informazioni personali, gestione dei data breach, DPIA, capacità di
+  fare formazione sul Regolamento.
+
+## Competenze delle aree di business
+
+Le competenze delle aree di business (Digital, Business Development)
+sono nella tabella «Competenze tecniche del team» all'inizio di questo
+modulo, con il livello nella colonna «Livello».

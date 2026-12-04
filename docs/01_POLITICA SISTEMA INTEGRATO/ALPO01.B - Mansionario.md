@@ -1,4 +1,4 @@
-# ALPO01.B - Mansionario-Rev 0.0
+# ALPO01.B - Mansionario
 
 |  |             |  |
 |  | ----------- |  |
@@ -6,15 +6,16 @@
 
 > Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 23/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 > Indice
 
 ## 1 Scopo
 
-Il mansionario descrive le figure dell'organigramma *[ALPO01.A](ALPO01.A%20-%20Organigramma-Rev%200.0.md)*:
+Il mansionario descrive le figure dell'organigramma *[ALPO01.A](ALPO01.A%20-%20Organigramma.md)*:
 responsabilità, competenze, riporti, attività e separazione dei compiti.
 
 Ogni dipendente è associato a uno dei ruoli seguenti; incarico e
@@ -65,7 +66,7 @@ anche i ruoli di CEO, CTO, CISO e RSPP.
 <p>Redige il bilancio di esercizio con il supporto dello studio commercialista</p>
 </blockquote></li>
 <li><blockquote>
-<p>Approva la Politica del Sistema Integrato (<a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato-Rev%200.0/">PO01</a>) e gli obiettivi (<a href="../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi/">MDPO03.A</a>) e assicura le risorse necessarie al Sistema di Gestione</p>
+<p>Approva la Politica del Sistema Integrato (<a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato/">PO01</a>) e gli obiettivi (<a href="../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi/">MDPO03.A</a>) e assicura le risorse necessarie al Sistema di Gestione</p>
 </blockquote></li>
 <li><blockquote>
 <p>Approva i documenti del Sistema di Gestione (<a href="../../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate/">PR08.1</a>)</p>
@@ -96,7 +97,7 @@ anche i ruoli di CEO, CTO, CISO e RSPP.
 <td><strong>COMPITI</strong></td>
 <td><ul>
 <li><blockquote>
-<p>Definisce l'organizzazione della società, i ruoli e le responsabilità (<a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.A%20-%20Organigramma-Rev%200.0/">ALPO01.A</a>)</p>
+<p>Definisce l'organizzazione della società, i ruoli e le responsabilità (<a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.A%20-%20Organigramma/">ALPO01.A</a>)</p>
 </blockquote></li>
 <li><blockquote>
 <p>Individua partnership e strategie di sviluppo tecnologico</p>
@@ -1092,7 +1093,7 @@ riferimento operativo del team è il PM (responsabile di commessa, [PR35.1](../8
 <p>Chiede al cliente la chiusura degli accessi del team a fine commessa</p>
 </blockquote></li>
 <li><blockquote>
-<p>Invia al cliente il form di fine commessa</p>
+<p>Segnala a RSGI i clienti attivi a cui inviare il questionario annuale di soddisfazione</p>
 </blockquote></li>
 </ul></td>
 </tr>
@@ -1322,7 +1323,7 @@ riferimento operativo del team è il PM (responsabile di commessa, [PR35.1](../8
 <p>Gestisce le richieste di esercizio dei diritti degli interessati e le segnalazioni in ambito privacy</p>
 </blockquote></li>
 <li><blockquote>
-<p>Valuta l’opportunità di una DPIA, coinvolgendo il DPO ove nominato</p>
+<p>Valuta l’opportunità di una DPIA</p>
 </blockquote></li>
 <li><blockquote>
 <p>Riferisce al Titolare del trattamento</p>

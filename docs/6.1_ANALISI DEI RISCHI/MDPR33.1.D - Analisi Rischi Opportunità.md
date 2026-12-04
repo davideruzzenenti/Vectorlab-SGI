@@ -2,18 +2,17 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 23/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Registro. Si aggiorna direttamente in questo file una volta l'anno, prima del Riesame della Direzione, e quando emerge un nuovo rischio o una nuova opportunità. Lo aggiorna RSGI.
 
 Registro dei rischi e delle opportunità per la qualità del servizio e la
 soddisfazione dei clienti (ISO 9001:2026, 6.1; [PR33.1](PR33.1%20-%20Processo%20Analisi%20del%20Rischio%20e%20Trattamento.md) «Rischi e
 opportunità per la qualità»). I rischi per la sicurezza delle
 informazioni sono valutati con ERA ([MDPR33.1.A](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026.md), [MDPR33.1.B](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.B%20-%20Piano%20di%20Trattamento%20dei%20Rischi%20-%202026.md)).
-
-<span style="color:#B3392A">**Bozza del 17/11/2026 preparata da RSGI.**
-Fattori, valutazioni G e V e azioni sono proposte da confermare con
-l'Amministratore Unico prima del Riesame della Direzione.</span>
 
 **Metodo.** Ri = G × V, con G (gravità) e V (probabilità) da 1 a 4.
 Ri da 6 a 16: serve un'azione con responsabile, indicatore e data. Per

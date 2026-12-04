@@ -444,3 +444,34 @@ Controllo automatico (ortografia, link interni, codici citati, segnaposto) su 96
 - Refusi corretti in 10 documenti.
 
 Restano aperti: rischi residui da riportare in ERA (MDPR33.1.B); strumento di scansione e iscrizione CSIRT (PR23.1); NTP (PR32.1); riquadri di bozza in PR21.1, PR23.1, PR32.1 con punti da verificare con Andrei; MDPR10.1.A (dove salva il questionario); MDPR18.1.D e .G (dati da Francesco); MDPR26.1.B; checklist MDPR11.1.D ancora su «27001:2022»; PR13.1 cita ancora un «sistema di ticketing aziendale».
+
+## Emissione ufficiale dopo l'audit interno (30/11/2026)
+
+- Tabelle «Revisioni» di 85 documenti (SoA compresa) portate a due righe: **0.0 – 23/11/2026 – Bozza per audit interno – RSGI – —** e **1.0 – 30/11/2026 – Emissione – RSGI – Andrea Ruzzenenti** (approvazione dell'Amministratore Unico, PR08.1 §2.6). Piè di pagina «Rev 0.0» di 10 moduli portato a «Rev 1.0 – 30/11/2026».
+- SoA: riga 0.0 nella sorgente, riga 1.0 in `REVISIONI_EXTRA` di `tools/genera_soa.py`; vista rigenerata. MDPR08.1.A rigenerato.
+- Tolta la revisione dal nome dei file: «ALPO01.A - Organigramma», «ALPO01.B - Mansionario», «PO01 - Sistema Integrato»; 70 link corretti, nessun link interno rotto.
+- Non toccati: MDPR11.1.B Piano di Audit I-2026 (registrazione Nextage), documenti senza tabella (ALPO31.A/B, ALPR27.1.A, MDPR11.1.L, documenti RINA), .pptx.
+- Tolti i riquadri «Bozza» da PR06.1, PR16.1, PR21.1, PR23.1, PR32.1, MDPR10.1.A, MDPR33.1.D (decisione di Davide del 30/11). Restano nel testo i marcatori [DA CONFERMARE] / [DA VERIFICARE] / [DA DECIDERE] in 11 documenti.
+- Nomi di persona sostituiti dalla funzione (decisione di Davide del 30/11): approvatore «CEO» in tutte le tabelle Revisioni e in PR08.1 §2.6; PO01, PR32.1, MDPR11.1.A, MDPR21.1.A, MDPR28.1.A, MDPR31.4.A/B, SoA (Asset/Risk Owner), contratti ALPR05.1.E, ALPR26.1.B.3, ALPR26.1.C. Nomi lasciati: Organigramma, Mansionario, MDPR06.1.E (griglia competenze), MDPR18.1.G (contatti di emergenza), MDPR26.1.B (fornitori persone fisiche), registrazioni in B_REGISTRAZIONI (export ERA, audit).
+- Tolti «offerta RINA 2026/CITGE/749» e la frase sulla transizione in PO01, PO02, MDPO29.C. Ynsera resta (da descrivere meglio nella politica).
+- DPO → Referente Privacy nelle frasi operative (PR27.1, ALPO31.B, ALPO31.D, ALPO01.B, PR31.4, ALPR27.1.A); lasciate le frasi di legge «DPO non nominato (art. 37)» e i contenuti obbligatori di informative e registri. Organigramma: riquadro Referente Privacy (Francesco Cappetti) e Consulente SGI Nextage (esterno, tratteggiato) accanto a RSGI. Punto «gestione rischi e opportunità» rimandato.
+- MDPR10.1.A: KPI rilevati una volta l'anno prima del Riesame (colonne «I/II sem.» unite in «Valore anno», frequenze semestrali → annuali, sintesi questionari annuale). La revisione semestrale degli accessi di PR16.1 resta. SoA (5.8, 8.30, 8.31, set controlli) rimandata.
+- PR08.1 §2.6: salvo diversa indicazione l'approvazione avviene con pull request approvata e unita dal CEO (anche più modifiche insieme); mail del CEO solo se la PR non è possibile. L'emissione del 30/11 va quindi pubblicata con una PR approvata dal CEO.
+- comunicazioni@vectorlab-cg.com (lista di tutto il personale) aggiunta in PO07 §2.4, MDPO07.A (indirizzi, organigramma, esiti del Riesame, nuova riga avvisi sugli incidenti) e PR27.1 (avviso al personale durante l'incidente). sicurezza@ resta per le segnalazioni.
+- Tolto dal sito l'elenco dei documenti ritirati o uniti (sezione di MDPR08.1.A, generata da `tools/genera_elenco.py`): resta solo `tools/ritirati.csv` come registro (PR08.1 §2.7). Tolto «Sostituisce il vecchio modulo MDPR26.1.A». PO07 §2.4: Jira → ClickUp, GitHub/GitLab → GitHub.
+- Rimandati (da vedere con calma): «gestione rischi e opportunità» in contesto e processi; SoA (5.8, 8.30, 8.31, set di controlli «ISO 27001 - NXA»); sostituti Amministrazione/RSGI/CEO.
+- Soddisfazione cliente: ripristinato il questionario Nextage come MDPR10.1.C (6 criteri, voto 1–4; il vecchio codice MDPR10.1.A resta alla Tabella Indicatori). Invio una volta l'anno a tutti i clienti attivi prima del Riesame tramite form ClickUp (decisione di Davide del 30/11); tolto il form di fine commessa da PR35.1. MDPR10.1.B rifatto in Markdown come modello di analisi annuale (copia in B_REGISTRAZIONI/Monitoraggio KPI/[aaaa]). PS5: scala 1–4, obiettivo ≥ 3, soglia ≥ 2,5; MDPO03.A obiettivo 4 allineato.
+
+## KPI: un indicatore per processo (30/11/2026)
+
+- MDPR10.1.A: tabella riordinata per processo (colonna «Processo», ordine della mappa ALPO02.A); nuovi KPI CM1 commesse in tempo, OB1 obiettivi raggiunti, FO1 fornitori critici affidabili, AU1 audit svolti come previsto (18 KPI in tutto).
+- Raccolta dei valori in ClickUp: lista «Raccolta KPI» (SGI › KPI), un task per KPI con campi Valore anno, Obiettivo, Soglia, Esito.
+- PR35.1: data di consegna concordata nel commento di avvio, consegna effettiva nel commento di chiusura (serve a CM1).
+- Questionario soddisfazione: form ClickUp pubblicato, link in MDPR10.1.C.
+- **Da ricordare:** CC1 (KPI di «Cambiamenti e continuità») rimandato, da decidere con la revisione della gestione dei cambiamenti (PR19.1).
+
+## Riesame della Direzione (30/11/2026)
+
+- Nuovo modulo MDPR12.1.B in Markdown (Parte A ingressi compilata da RSGI, Parte B esito in riunione con obiettivi pro/contro); si compila su Google Doc, si scarica in Markdown e si archivia in B_REGISTRAZIONI/Riesame della Direzione/[aaaa]/ con PR approvata dal CEO.
+- Tolto il PowerPoint MDPR12.1.A; PR12.1 aggiornata.
+- tools/ritirati.csv svuotato (solo intestazione): lo storico dei ritirati parte dalla prima emissione approvata (PR08.1 §2.7).

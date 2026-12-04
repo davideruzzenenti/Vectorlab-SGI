@@ -1,9 +1,12 @@
 # MDPR05.1.A - Checklist Documenti per Inserimento Personale
 
-|          |            |                 |             |               |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+|          |            |                 |             |               |  |
+| -------- | ---------- | --------------- | ----------- | ------------- |---|
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Modello. Si copia e si compila a ogni nuovo ingresso di personale. La copia firmata (scansione) va nella cartella del personale sul Drive dell'Amministrazione, come oggi ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md) §11). Questo file resta vuoto.
 
 |                 |  |      |  |
 | --------------- |  | ---- |  |
@@ -148,7 +151,7 @@
 </tr>
 <tr class="even">
 <td>Politica Sistema Integrato</td>
-<td><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato-Rev%200.0/">PO01</a> – Sistema Integrato</td>
+<td><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato/">PO01</a> – Sistema Integrato</td>
 <td></td>
 <td></td>
 <td></td>

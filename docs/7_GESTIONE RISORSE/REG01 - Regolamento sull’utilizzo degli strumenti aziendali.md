@@ -2,9 +2,10 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 25/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 ## 1 Scopo e destinatari
 
@@ -36,8 +37,10 @@ Per i dettagli tecnici si rimanda a [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%
    cambiarle a scadenza fissa: si cambiano subito se c'è il sospetto
    che qualcuno le conosca.
 5. Le credenziali sono personali: **non si condividono account**.
-   Un account condiviso esistente va segnalato a RSGI, che lo
-   gestisce come rischio fino alla sua eliminazione.
+   L'unica eccezione sono gli account di servizio di [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) §5
+   regola 5 (es. Amazon), con la password nella cartella «Account di
+   servizio» di Bitwarden. Ogni altro account condiviso va segnalato a
+   RSGI, che lo gestisce come rischio fino alla sua eliminazione.
 
 ## 3 Portatili forniti da Vectorlab
 
@@ -75,6 +78,21 @@ Regole d'uso:
 
 All'uscita dall'azienda il portatile si restituisce; l'IT cancella i
 dati prima di riassegnarlo o dismetterlo ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md)).
+
+### 3.1 Lavoro fuori sede
+
+Queste regole valgono per chiunque lavori fuori dall'ufficio (casa, sede
+del cliente, trasferta, lavoro agile secondo [ALPR05.1.E](ALPR05.1.E%20-%20Accordo%20Lavoro%20Agile.md)):
+
+- si lavora solo con il portatile fornito da Vectorlab e con l'account
+  aziendale;
+- si usano reti protette da password; si evitano le reti Wi-Fi pubbliche
+  aperte (in alternativa, l'hotspot del proprio telefono);
+- il portatile non si lascia incustodito, né in auto in vista;
+- in treno o in luoghi pubblici si evita che altri vedano lo schermo o
+  ascoltino chiamate con informazioni dei clienti;
+- perdita o furto del portatile, o un sospetto accesso al proprio
+  account, si segnalano subito a sicurezza@vectorlab-cg.com (§8).
 
 ## 4 Smartphone personali
 
@@ -132,7 +150,8 @@ usano altre app di messaggistica per il lavoro.
 
 1. Le informazioni aziendali si salvano su Google Drive o GitHub
    dell'organizzazione, non solo sul portatile. Copie locali solo per
-   il tempo necessario.
+   il tempo necessario. Almeno a fine giornata il codice si manda su
+   GitHub (commit e push), anche se il lavoro non è finito ([PO25](../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro.md) §4.2).
 2. Per dati e codice dei clienti valgono prima di tutto le regole del
    cliente (offerta, NDA, istruzioni): se il cliente vieta di portarli
    fuori dai suoi strumenti, si lavora solo lì ([PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) §2.3).

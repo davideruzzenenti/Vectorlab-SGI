@@ -2,15 +2,18 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 25/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Registro. Si aggiorna direttamente in questo file quando cambia un contatto. Lo aggiorna l'Amministrazione; i numeri di telefono sono nella copia stampata e nell'archivio dell'Amministrazione.
 
 Contatti da usare in caso di emergenza nella sede di Piazza Borgo Pila
-39/22, piano 8, Genova ([PR18.1](PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale.md); [PR28.1](../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa.md) §6).
+39/22, piano 8, Genova ([PR18.1](PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale.md); [PR28.1](../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa.md) §6, scenario S5).
 
 I **numeri di telefono** delle persone e dei fornitori non sono riportati
-qui perché il repository è pubblico: sono nella copia stampata affissa in
+qui: sono nella copia stampata affissa in
 ufficio e nell'archivio dell'Amministrazione, che li tiene aggiornati.
 
 | Contatto | Chi | Numero |

@@ -2,9 +2,10 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 25/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 ## 1 Scopo
 
@@ -39,7 +40,7 @@ Integrato ([PO02](../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto.md) §4).
 | Process Owner | Valuta il livello delle vulnerabilità dell'asset |
 | Risk Owner | Decide il trattamento dei rischi del proprio asset |
 | Amministratore Unico | Stabilisce il rischio accettabile (RA), approva report e piano, accetta il rischio residuo |
-| RSGI | Riesamina report e piano prima dell'approvazione (misura compensativa, [ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario-Rev%200.0.md) §3) |
+| RSGI | Riesamina report e piano prima dell'approvazione (misura compensativa, [ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario.md) §3) |
 | Nextage | Supporto metodologico e gestione dello strumento ERA |
 
 ## 5 Metodo

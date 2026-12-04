@@ -2,9 +2,12 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 23/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Registrazione dell'anno (2026). Ogni anno, prima dell'analisi dei rischi, si crea la copia nuova «- [aaaa]» nella cartella dell'anno. La aggiorna RSGI con il CTO.
 
 Inventario degli asset nel campo di applicazione (ISO/IEC 27001:2024+A1:2024, Allegato A 5.9), esportato dallo strumento ERA. Si aggiorna almeno una volta l'anno, prima dell'analisi dei rischi ([PR32.1](../../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT.md) §5).
 
@@ -142,6 +145,62 @@ Inventario degli asset nel campo di applicazione (ISO/IEC 27001:2024+A1:2024, Al
 <tr><td>A0130</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>A0131</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
+
+## Elenco dettagliato degli asset
+
+Una riga per ogni asset concreto, collegata all'asset dell'inventario ERA qui sopra (colonna «Asset ERA»). Il responsabile è indicato per funzione. L'elenco si aggiorna quando si consegna o si ritira un dispositivo (MDPR05.1.V), quando si attiva o si dismette un servizio, e comunque prima dell'analisi dei rischi annuale. Le classi A0040–A0049 (contractor, fornitori, know-how, fornitori di energia e di servizi, leggi, norme, immagine e reputazione) non richiedono un elenco a parte: fornitori e contractor sono nell'elenco fornitori (MDPR26.1.B), leggi e norme in MDPO29.C e tra i documenti di origine esterna di MDPR08.1.A.
+
+### Dispositivi
+
+L'elenco dei portatili è nel **Bitwarden aziendale**, una voce per portatile con persona, numero di serie e chiave di ripristino della cifratura. La voce è accessibile solo al System Administrator e all'Amministrazione (REG01 §3), che la aggiornano alla consegna e al ritiro. In audit si mostrano persona e seriale, mai le chiavi di ripristino.
+
+| N. | Asset | Asset ERA | Dettaglio | Responsabile |
+| --- | --- | --- | --- | --- |
+| D1 | Portatili | A0007 PC Portatili | Uno per persona (PR32.1 §2); elenco nel Bitwarden aziendale | Amministrazione e System Administrator |
+| D2 | Stampante di rete | A0009 Stampante di rete | Disattivata | Amministrazione |
+
+### Rete e sede
+
+| N. | Asset | Asset ERA | Dettaglio | Responsabile |
+| --- | --- | --- | --- | --- |
+| R1 | Wi-Fi dell'ufficio | A0006 Rete interna | Rete dell'ufficio di Genova | System Administrator esterno |
+| R2 | Cablaggio | A0001 Cablaggio | Ufficio di Genova | System Administrator esterno |
+| R3 | Chiavi dell'ufficio | A0003 Chiavi ufficio | Registro delle chiavi MDPR05.1.U | Amministrazione |
+| R4 | Sede e ufficio | A0012 Sede, A0013 Uffici | Piazza Borgo Pila 39/22, piano 8, Genova | Amministrazione |
+
+### Server e servizi cloud
+
+| N. | Asset | Asset ERA | A cosa serve | Amministratore |
+| --- | --- | --- | --- | --- |
+| S1 | Server dedicato Aruba | A0011 Server Aruba, A0024 Web server, A0025 FTP | Servizi aziendali: n8n, siti web, FTP | System Administrator esterno |
+| S2 | Server secondario di backup | A0011 Server Aruba | Scarica i backup dal server principale e li conserva per 3 settimane (PR21.1) | System Administrator esterno |
+| S3 | Google Workspace | A0016 Google Workspace | Posta, Drive (compreso il Drive condiviso «Vectorlab SGI»), account aziendali | Amministratori di Google Workspace |
+| S4 | GitHub, organizzazione vectorlab-cg | Nessun asset ERA dedicato | Codice e repository del SGI | CTO |
+| S5 | ClickUp | A0014 Software di ticketing, A0015 CRM | Attività, commesse, lista Prospect (CRM), evidenze del SGI | CTO |
+| S6 | Bitwarden | Nessun asset ERA dedicato | Credenziali di lavoro e chiavi di cifratura dei portatili | CTO |
+| S7 | Discord | A0017 Software di messaggistica | Messaggistica interna, con le regole di REG01 §5 | CTO |
+| S8 | GitHub Copilot | A0018 Software LLM | Unico strumento di intelligenza artificiale autorizzato nello sviluppo (PR35.1 §2.3) | CTO |
+| S9 | Servizi Meta | A0019 Servizi di marketing Meta | Pagine e campagne | Business Development |
+| S10 | Sito Vectorlab | A0020 Sito Vectorlab | Sito aziendale, sul server S1 | CTO |
+| S11 | n8n | A0022 Automazioni documentali N8N | Automazioni documentali, sul server S1 | Business Development |
+| S12 | Ambienti di sviluppo | A0021 IDE di sviluppo | VS Code, Visual Studio e altri software ammessi (ALPR05.1.G), installati sui portatili | Ogni persona |
+| S13 | Sistemi operativi | A0023 Sistemi operativi | Windows 11 e macOS sui portatili, Ubuntu sui server | Ogni persona; System Administrator esterno per i server |
+
+GitHub e Bitwarden si aggiungono come asset ERA alla prossima revisione dell'analisi dei rischi.
+
+### Informazioni
+
+| N. | Asset | Asset ERA | Dove si trova | Responsabile |
+| --- | --- | --- | --- | --- |
+| I1 | Dati di bilancio e amministrativi | A0026, A0028 | Drive dell'Amministrazione | Amministrazione |
+| I2 | Contratti con clienti e fornitori | A0027 | Drive dell'Amministrazione | Amministrazione |
+| I3 | Offerte e ordini | A0029, A0030 | Cartelle dei Prospect su Drive e lista Prospect in ClickUp | Business Development |
+| I4 | Lettere di nomina degli amministratori di sistema | A0031 | Drive dell'Amministrazione | Amministrazione |
+| I5 | CV dei candidati | A0032 | Archivio riservato dell'Amministrazione (PR05.1 §11) | Risorse Umane |
+| I6 | Documenti e registrazioni del SGI | A0033, A0034, A0037, A0038 | Repository SGI (privato); documenti esterni nel Drive «Vectorlab SGI» | RSGI |
+| I7 | Log dei server | A0035 | Server Aruba | System Administrator esterno |
+| I8 | Codice sorgente | A0039 | Repository dei clienti; repository vectorlab-cg per i progetti con strumenti Vectorlab (PR35.1 §2.6) | CTO |
+| I9 | Credenziali di lavoro | Nessun asset ERA dedicato | Bitwarden | Ogni persona; CTO per l'organizzazione |
 
 ## Asset Category Mapping
 

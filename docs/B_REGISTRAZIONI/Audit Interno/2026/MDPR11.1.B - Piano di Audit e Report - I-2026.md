@@ -6,6 +6,8 @@
 | -------- | ---------- | --------------- | ----------- | ------------- | ------------------- |
 | 0.0 | 09/11/2026 | Emissione | Nextage (Micaela Leone) | Da approvare | Interno |
 
+> **Tipo di documento:** Registrazione dell'anno (2026): copia compilata di MDPR11.1.B per il primo audit interno. Non si modifica più dopo l'approvazione.
+
 Compilazione del modulo *MDPR11.1.B - Piano di Audit e Report* per il
 primo audit interno, previsto dal programma *[MDPR11.1.A](../../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit.md) - Programma Audit*
 §3 (audit 2026, copertura completa). Prima dell'audit si compilano le

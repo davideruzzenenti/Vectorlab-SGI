@@ -4,14 +4,17 @@
 
 <table>
 <tr><th>Rev.</th><th>Data</th><th colspan="4">Descrizione</th><th>Redatto</th><th>Approvato</th><th>Classificazione</th></tr>
-<tr><td>0.0</td><td>24/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>Da approvare</td><td>Interno</td></tr>
+<tr><td>0.0</td><td>23/11/2026</td><td colspan="4">Bozza per audit interno</td><td>RSGI</td><td>—</td><td>Interno</td></tr>
+<tr><td>1.0</td><td>30/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
 </table>
+
+> **Tipo di documento:** Registro. Si aggiorna direttamente in questo file quando cambia un tipo di informazione o un tempo di conservazione. Lo aggiorna RSGI.
 
 ## Elenco informazioni
 
 <table>
 <tr><th></th><th></th><th rowspan="2"></th><th rowspan="2" colspan="2">Data Retention informazioni aziendali</th><th colspan="2">MDPO15.A</th><th></th><th></th><th></th><th></th><th></th></tr>
-<tr><td></td><td></td><td>Rev. 0.0</td><td>17/11/2026</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>Rev. 1.0</td><td>30/11/2026</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Data ultimo aggiornamento:</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>

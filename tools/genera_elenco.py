@@ -6,6 +6,7 @@ compilata della tabella «Revisioni» (Rev., Data, Redatto, Approvato).
 Uso: python tools/genera_elenco.py   (dalla radice del repository)
 Gira anche in automatico nella pipeline prima della pubblicazione del sito.
 """
+import csv
 import html
 import re
 from datetime import date
@@ -13,6 +14,7 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 OUT = DOCS / "7.5_INFORMAZIONI DOCUMENTATE" / "MDPR08.1.A - Elenco Informazioni documentate.md"
+ESTERNI = Path(__file__).resolve().parent / "esterni.csv"
 SKIP_DIRS = {"stylesheets", "logokit vectorlab", "media"}
 EXT_OK = {".md", ".pptx", ".xlsx", ".xlsm", ".drawio", ".pdf"}
 TIPI = [("SOA", "Dichiarazione di applicabilità"), ("REG", "Regolamento"), ("ALPO", "Allegato"),
@@ -122,26 +124,29 @@ def main():
         head + "\n".join(riga(v) for v in regs) + "\n</table>",
         "",
     ]
-    rit = DOCS.parent / "tools" / "ritirati.csv"
-    if rit.exists():
-        import csv
-        with open(rit, encoding="utf-8") as f:
-            righe = list(csv.DictReader(f))
-        out += [
-            f"## Documenti ritirati o uniti ({len(righe)})",
-            "",
-            "Documenti tolti dal Sistema di Gestione (PR08.1, conservazione e successive disposizioni). "
-            "Il testo resta nella cronologia del repository; l'elenco è in `tools/ritirati.csv`.",
-            "",
-            "<table>\n<tr><th>Codice</th><th>Titolo</th><th>Data</th><th>Esito</th><th>Sostituito da</th><th>Motivo</th></tr>\n"
-            + "\n".join(
-                "<tr>" + "".join(f"<td>{html.escape(r[k])}</td>" for k in ("codice", "titolo", "data", "esito", "sostituito_da", "motivo")) + "</tr>"
-                for r in righe)
-            + "\n</table>",
-            "",
-        ]
+    # Documenti di origine esterna (PR08.1 §2.9): non sono file del repository,
+    # si elencano a mano in tools/esterni.csv e si aggiungono di volta in volta.
+    esterni = []
+    if ESTERNI.exists():
+        with ESTERNI.open(encoding="utf-8", newline="") as fh:
+            esterni = [r for r in csv.DictReader(fh) if (r.get("riferimento") or "").strip()]
+    out += [
+        f"## Documenti di origine esterna ({len(esterni)})",
+        "",
+        "Documenti prodotti da altri che incidono sul SGI (PR08.1 §2.9). L'elenco si aggiorna "
+        "nel file `tools/esterni.csv` quando arriva un documento nuovo (per esempio un contratto).",
+        "",
+        "<table>\n<tr><th>Riferimento</th><th>Titolo</th><th>Origine</th><th>Versione</th><th>Dove si conserva</th><th>Note</th></tr>\n"
+        + "\n".join("<tr>" + "".join(f"<td>{html.escape((r.get(k) or '').strip())}</td>" for k in
+                                       ("riferimento", "titolo", "origine", "versione", "dove", "note")) + "</tr>"
+                    for r in esterni)
+        + "\n</table>",
+        "",
+    ]
+    # I documenti ritirati o uniti sono registrati solo in tools/ritirati.csv (PR08.1 §2.7):
+    # non si elencano nel sito (decisione del 30/11/2026).
     OUT.write_text("\n".join(out), encoding="utf-8")
-    print(f"Generato {OUT.relative_to(DOCS.parent)}: {len(docs)} documenti, {len(regs)} registrazioni")
+    print(f"Generato {OUT.relative_to(DOCS.parent)}: {len(docs)} documenti, {len(regs)} registrazioni, {len(esterni)} esterni")
     for s in senza_codice:
         print(f"ATTENZIONE: file senza codice, non incluso nell'elenco: {s}")
 

@@ -2,9 +2,10 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 23/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 Rappresenta il contesto dell'organizzazione e i processi del Sistema di Gestione Integrato nel campo di applicazione definito in [PO02](PO02%20-%20Gestione%20del%20Contesto.md) §4 (ISO 9001 4.1–4.4; ISO/IEC 27001:2024+A1:2024, 4.1–4.4). Input, output, responsabilità e indicatori di ogni processo sono descritti nella procedura indicata ([PO02](PO02%20-%20Gestione%20del%20Contesto.md) §5.1). I codici sono link alle procedure.
 
@@ -34,15 +35,21 @@ Rappresenta il contesto dell'organizzazione e i processi del Sistema di Gestione
 <p class="sgi-etichetta">Processi di direzione</p>
 <div class="sgi-riga">
 <div class="sgi-box dir"><strong>Contesto e rischi</strong><span><a href="../../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto/">PO02</a> · <a href="../../6.1_ANALISI%20DEI%20RISCHI/PR33.1%20-%20Processo%20Analisi%20del%20Rischio%20e%20Trattamento/">PR33.1</a></span></div>
-<div class="sgi-box dir"><strong>Politica e obiettivi</strong><span><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato-Rev%200.0/">PO01</a> · <a href="../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi/">MDPO03.A</a></span></div>
+<div class="sgi-box dir"><strong>Politica e obiettivi</strong><span><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato/">PO01</a> · <a href="../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi/">MDPO03.A</a></span></div>
 <div class="sgi-box dir"><strong>Riesame della direzione</strong><span><a href="../../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione/">PR12.1</a></span></div>
 </div>
 <p class="sgi-etichetta">Processi primari: servizio Ynsera</p>
 <div class="sgi-flusso">
 <div class="sgi-box est"><strong>Cliente</strong><span>requisiti</span></div><div class="sgi-freccia">→</div>
 <div class="sgi-box pri"><strong>Commerciale</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20Commerciale/">PR09.1</a></span><em>lead, offerta, riesame dei requisiti</em></div><div class="sgi-freccia">→</div>
-<div class="sgi-box pri"><strong>Commessa</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a></span><em>avvio, esecuzione negli strumenti del cliente, chiusura</em></div><div class="sgi-freccia">→</div>
+<div class="sgi-box pri"><strong>Commessa</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a></span><em>avvio, esecuzione, chiusura</em></div><div class="sgi-freccia">→</div>
 <div class="sgi-box est"><strong>Cliente</strong><span>soddisfazione</span></div>
+</div>
+<p class="sgi-etichetta">Servizi erogati nella commessa</p>
+<div class="sgi-riga">
+<div class="sgi-box pri"><strong>Consulenza</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a></span><em>analisi, progettazione e supporto al cliente, senza scrittura di codice</em></div>
+<div class="sgi-box pri"><strong>Sviluppo negli strumenti del cliente</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a></span><em>processo, repository e rilasci del cliente</em></div>
+<div class="sgi-box pri"><strong>Progettazione e sviluppo con strumenti Vectorlab</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a> §2.6 · <a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/">PO25</a> · <a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software/">ALPO25.A</a></span><em>repository vectorlab-cg, revisione del codice, test e rilascio</em></div>
 </div>
 <p class="sgi-etichetta">Processi di supporto</p>
 <div class="sgi-riga">

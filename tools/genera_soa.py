@@ -36,8 +36,9 @@ SEZIONI = {
 INCLUDI_AGID = False
 
 # Revisioni aggiunte alla vista (la rev. 0.0 viene dalla sorgente)
-# Revisioni azzerate il 25/11/2026 (emissione pre audit interno): resta solo la 0.0 della sorgente
-REVISIONI_EXTRA = []
+# Rev. 0.0 (sorgente): bozza per audit interno del 23/11/2026.
+# Rev. 1.0: emissione approvata dall'Amministratore Unico il 30/11/2026.
+REVISIONI_EXTRA = [("1.0", "30/11/2026", "Emissione", "RSGI", "CEO", "Interno")]
 # Indici delle colonne nella tabella Controlli della sorgente
 C = dict(id=0, titolo=1, testo=2, set=3, app_si=5, app_no=6, att_si=7, att_no=8,
          mot_escl=9, legale=10, contratto=11, business=12, rischio=13,

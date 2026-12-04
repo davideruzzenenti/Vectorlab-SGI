@@ -2,9 +2,12 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Modello. Si copia e si compila a ogni consegna o riconsegna di dispositivi e utenze. La copia firmata (scansione) va nella cartella del personale sul Drive dell'Amministrazione, come oggi ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md) §11). Questo file resta vuoto.
 
 <table>
 <tbody>

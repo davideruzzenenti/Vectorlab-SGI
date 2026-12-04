@@ -2,10 +2,11 @@
 
 ### Revisioni
 
-|          |            |                 |             |               |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+|          |            |                 |             |               |  |
+| -------- | ---------- | --------------- | ----------- | ------------- |---|
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 
 **Contratto di Fornitura**
@@ -13,8 +14,8 @@
 Tra
 
 Vectorlab SRL, con sede in Piazza Borgo Pila 39/22 – 16129 Genova,
-Codice Fiscale e Partita IVA 02830460990, nella persona di Andrea
-Ruzzenenti quale Amministratore Unico e legale rappresentante della
+Codice Fiscale e Partita IVA 02830460990, nella persona del proprio
+Amministratore Unico e legale rappresentante della
 stessa, nel seguito denominata
 “Committente”
 

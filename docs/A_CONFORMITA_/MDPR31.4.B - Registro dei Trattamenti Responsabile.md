@@ -6,12 +6,15 @@
 <tr><th colspan="7">REGISTRO DEI TRATTAMENTI</th></tr>
 <tr><td colspan="7">TITOLARE: VECTORLAB SRL<br>PIAZZA BORGO PILA 39/22 - 16129 GENOVA<br>TEL: 347 755 9770<br>Email: privacy@vectorlab-cg.com<br>PEC: vectorlab@legalmail.it</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td colspan="7">Responsabile della Protezione dei Dati (DPO): non nominato (art. 37 GDPR). Referente Privacy: Francesco Cappetti (<a href="../../A_CONFORMITA_/ALPO31.D%20-%20Atto%20di%20Nomina%20a%20Referente%20Privacy/">ALPO31.D</a>)<br>Email: privacy@vectorlab-cg.com</td></tr>
+<tr><td colspan="7">Responsabile della Protezione dei Dati (DPO): non nominato (art. 37 GDPR). Referente Privacy: Amministrazione (<a href="../../A_CONFORMITA_/ALPO31.D%20-%20Atto%20di%20Nomina%20a%20Referente%20Privacy/">ALPO31.D</a>)<br>Email: privacy@vectorlab-cg.com</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Rev.</td><td>Data</td><td colspan="2">Descrizione</td><td>Redatto</td><td>Approvato</td><td>Classificato</td></tr>
-<tr><td>0.0</td><td>25/11/2026</td><td colspan="2">Emissione</td><td>RSGI</td><td>Da approvare</td><td>Interno</td></tr>
+<tr><td>0.0</td><td>23/11/2026</td><td colspan="2">Bozza per audit interno</td><td>RSGI</td><td>—</td><td>Interno</td></tr>
+<tr><td>1.0</td><td>30/11/2026</td><td colspan="2">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
 </table>
+
+> **Tipo di documento:** Registro. Si aggiorna direttamente in questo file quando un contratto con un cliente prevede la nomina di Vectorlab a responsabile del trattamento. Lo aggiorna il Referente Privacy.
 
 ## Trattamenti
 
@@ -23,7 +26,7 @@ cliente prevede la nomina a responsabile (art. 28 GDPR; [PR09.1](../8.2_PRODOTTI
 
 <table>
 <tr><th></th><th rowspan="2"></th><th rowspan="2" colspan="6">Registro Trattamenti Responsabile</th><th colspan="2">MDPR31.4.B</th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th></tr>
-<tr><td></td><td>Rev. 0.0</td><td>17/11/2026</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Rev. 1.0</td><td>30/11/2026</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td colspan="2">Data ultimo aggiornamento</td><td></td><td colspan="2">Motivo dell&#x27;aggiornamento</td><td></td><td></td><td colspan="6"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>

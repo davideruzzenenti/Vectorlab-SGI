@@ -2,9 +2,10 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 25/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 ## A cosa serve
 
@@ -31,7 +32,7 @@ del repository.
 
 | Documento | Cosa contiene, in breve |
 | --- | --- |
-| [PO01 – Politica del Sistema Integrato](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato-Rev%200.0.md) | Impegni della Direzione su qualità e sicurezza delle informazioni |
+| [PO01 – Politica del Sistema Integrato](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md) | Impegni della Direzione su qualità e sicurezza delle informazioni |
 | [REG01 – Regolamento sull'utilizzo degli strumenti aziendali](REG01%20-%20Regolamento%20sull’utilizzo%20degli%20strumenti%20aziendali.md) | Account, portatili, smartphone, posta, dati dei clienti, incidenti |
 | [ALPR31.2.A – Informativa privacy dipendenti](../A_CONFORMITA_/ALPR31.2.A%20-%20Informativa%20Privacy%20Dipendenti.md) | Come Vectorlab tratta i tuoi dati personali |
 | [PR27.1 – Gestione incidenti](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md), § «Rilevazione e segnalazione» | Cosa segnalare e come |

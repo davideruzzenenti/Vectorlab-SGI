@@ -1,5 +1,12 @@
 # ALPO31.A - Lettera incarico AdS
 
+### Revisioni
+
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | ------------------- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
 **Designazione di incaricato del trattamento dei dati**
 
 **ed**

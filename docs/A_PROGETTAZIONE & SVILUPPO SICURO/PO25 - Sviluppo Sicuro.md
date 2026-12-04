@@ -4,13 +4,15 @@
 
 ### Revisioni
 
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| 0.0 | 25/11/2026 | Emissione | RSGI | Da approvare |
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| -------- | ---------- | --------------- | ----------- | ------------- | --- |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 ## 1 Scopo e campo di applicazione
 
-La politica dice come il team di Vectorlab sviluppa software in modo
+Questa è la **politica di sviluppo sicuro** di Vectorlab (ISO/IEC 27001,
+Allegato A 8.25–8.28). Dice come il team di Vectorlab sviluppa software in modo
 sicuro nei progetti dei clienti, in cui è inserito con il servizio della
 business unit Ynsera ([PO02](../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto.md) §4). Vale per gli sviluppatori dipendenti,
 per il PM della commessa e per chiunque collabori allo sviluppo,
@@ -72,6 +74,12 @@ nell'organizzazione GitHub di Vectorlab **vectorlab-cg**.
   segnala al CTO gli ingressi e le uscite dal team.
 - Il codice dei clienti non si copia su servizi o account diversi da
   quelli concordati con il cliente.
+- Il codice su cui si lavora si manda sul repository condiviso del
+  progetto su GitHub (del cliente o di vectorlab-cg) **almeno a fine
+  giornata, con commit e push**, anche su un branch di lavoro non ancora
+  finito: un commit senza push resta solo sul portatile. Così il lavoro non resta
+  solo sul portatile e non si perde se il portatile si guasta o viene
+  rubato.
 
 ### 4.3 Ambienti di test
 
@@ -101,7 +109,26 @@ by design li indica il cliente, che è titolare del trattamento.
 
 ### 5.2 Scrittura del codice
 
-Il team segue le linee guida [ALPO25.A](ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software.md) (A.8.27, A.8.28).
+Il codice si scrive rispettando questi principi di codifica sicura
+(A.8.27, A.8.28):
+
+1. **Input validati**: ogni dato che arriva dall'esterno (utente, API,
+   file) si controlla prima di usarlo;
+2. **Output protetto**: si evitano XSS e CSRF con i meccanismi del
+   framework usato;
+3. **Niente segreti nel codice**: password, chiavi e token non si
+   scrivono nel codice né nei repository (§4.4);
+4. **Minimo privilegio**: il software e i suoi utenti tecnici hanno solo
+   i permessi che servono;
+5. **Errori e log senza dati sensibili**: i messaggi d'errore non
+   mostrano dettagli interni e i log non contengono password o dati
+   personali non necessari;
+6. **Configurazioni sicure**: niente impostazioni di debug o account
+   predefiniti negli ambienti del cliente;
+7. **Librerie aggiornate** e controllate (§5.4).
+
+Il dettaglio è nelle linee guida [ALPO25.A](ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software.md) §8. Come riferimento
+esterno sui rischi più comuni si usa l'OWASP Top 10.
 
 ### 5.3 Revisione del codice
 
@@ -159,5 +186,5 @@ clienti.
 | --- | --- | --- |
 | Pull request con revisione del codice | Repository del cliente o di vectorlab-cg | Secondo il repository |
 | Requisiti e piano di test di progetto | Strumenti del cliente | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
-| Accessi all'organizzazione vectorlab-cg | GitHub; revisione semestrale [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) §6 | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
+| Accessi all'organizzazione vectorlab-cg | GitHub; revisione annuale [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) §6 | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
 | Segnalazioni di problemi di sicurezza | Lista ClickUp «Non conformità e miglioramento» ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) | Secondo [PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md) |

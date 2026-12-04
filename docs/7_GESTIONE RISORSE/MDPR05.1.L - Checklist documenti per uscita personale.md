@@ -1,9 +1,12 @@
 # MDPR05.1.L - Checklist documenti per uscita personale
 
-|          |            |                 |             |               |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| 0.0 | 17/11/2026 | Emissione | RSGI | Da approvare |
+|          |            |                 |             |               |  |
+| -------- | ---------- | --------------- | ----------- | ------------- |---|
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+
+> **Tipo di documento:** Modello. Si copia e si compila a ogni uscita di personale. La copia firmata (scansione) va nella cartella del personale sul Drive dell'Amministrazione, come oggi ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md) §11). Questo file resta vuoto.
 
 |             |  |      |  |
 | ----------- |  | ---- |  |
@@ -32,7 +35,11 @@ Il Sottoscritto
 dichiara di aver ricevuto i documenti sopra indicati e si impegna a
 restituire i moduli debitamente compilati e firmati secondo i tempi
 prestabiliti e in ottemperanza ai requisiti per il completamento della
-chiusura del rapporto di lavoro.
+chiusura del rapporto di lavoro. Prende inoltre atto che gli obblighi di
+riservatezza sulle informazioni di Vectorlab e dei suoi clienti, previsti
+dal contratto o dall'accordo di riservatezza
+([ALPR26.1.B.3](../A_FORNITORI/ALPR26.1.B.3%20-%20Accordo%20di%20Riservatezza%20con%20le%20Terze%20Parti.md)),
+restano validi anche dopo la cessazione del rapporto.
 
 Data \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Firma
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

@@ -4,10 +4,11 @@
 
 ### Revisioni
 
-|          |            |                 |             |               |
-| -------- | ---------- | --------------- | ----------- | ------------- |
-| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** |
-| 0.0 | 25/11/2026 | Emissione | RSGI | Da approvare |
+|          |            |                 |             |               |  |
+| -------- | ---------- | --------------- | ----------- | ------------- |---|
+| **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
+| 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
+| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
 # Introduzione
 
@@ -328,6 +329,30 @@ livello di classificazione è definito come segue:
 </tr>
 </tbody>
 </table>
+
+### Etichettatura: dove si mette
+
+Un’informazione senza etichetta è di uso “**Interno**” (vedi sopra).
+Per questo l’etichetta si scrive in questi punti:
+
+- **documenti del Sistema di Gestione** (repository SGI): colonna
+  «Classificazione» nella tabella iniziale del documento (Revisioni o
+  Cover). Di regola il valore è «Interno»; «Pubblico» per la Politica del
+  Sistema Integrato PO01; «Confidenziale» per le registrazioni compilate
+  che contengono dati personali (cartella B_REGISTRAZIONI);
+- **documenti di lavoro “Confidenziale”** (contratti, dati del
+  personale, documenti dei clienti coperti da NDA): la parola
+  «CONFIDENZIALE» nell’intestazione del documento o, se non è possibile,
+  all’inizio del nome del file; le cartelle Drive che li contengono
+  riportano «Confidenziale» nella descrizione;
+- **documenti “Pubblico”**: solo quelli pubblicati (sito, materiale
+  commerciale, PO01); non serve un’altra etichetta;
+- **email**: tutte le email inviate dal dominio vectorlab-cg.com
+  riportano in fondo un avviso di riservatezza, aggiunto in automatico
+  da Google Workspace.
+
+Una volta l’anno, durante l’audit interno, RSGI controlla a campione
+5 documenti e 1 email inviata.
 
 ### Classificazione in funzione della criticità
 
