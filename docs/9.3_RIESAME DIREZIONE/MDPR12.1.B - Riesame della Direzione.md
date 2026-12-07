@@ -100,7 +100,7 @@ KPI sotto soglia e azione aperta:
 | Rilievi chiusi in ritardo (PS3) | | |
 | Proposte di miglioramento | | |
 
-Fonte: lista ClickUp «Non conformità e miglioramento» ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md)).
+Fonte: cartella ClickUp «Non conformità e miglioramenti» ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md)).
 
 ## A7. Incidenti di sicurezza e data breach
 
@@ -183,7 +183,7 @@ Motivazione:
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 
-Ogni azione si apre come task nella lista «Non conformità e miglioramento».
+Ogni azione si apre come task nella lista «Miglioramenti».
 
 ## B3. Rischio accettabile
 

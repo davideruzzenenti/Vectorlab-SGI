@@ -22,7 +22,7 @@ in `B_REGISTRAZIONI/Monitoraggio KPI/[aaaa]/MDPR10.1.B - Analisi Soddisfazione C
 2. Calcola la media di ogni criterio e la **media generale**: è il valore
    dell'indicatore **PS5** di [MDPR10.1.A](MDPR10.1.A%20-%20Tabella%20Indicatori.md).
 3. Ogni voto 1 o commento negativo è un **reclamo** (indicatore PS4): si
-   registra nella lista ClickUp «Non conformità e miglioramento» e se ne
+   registra nella lista ClickUp «Non conformità» e se ne
    riporta qui il riferimento.
 4. Le conclusioni entrano nell'input al Riesame della Direzione.
 

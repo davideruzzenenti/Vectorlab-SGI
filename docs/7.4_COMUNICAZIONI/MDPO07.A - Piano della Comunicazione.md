@@ -30,9 +30,9 @@ incidente).
 | Organigramma e ruoli | RSGI | Tutto il personale | A ogni cambio | Mail a comunicazioni@ con l'organigramma aggiornato | Mail; [ALPO01.A](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.A%20-%20Organigramma.md) |
 | Obiettivi e risultati del Sistema di Gestione | Amministratore Unico / RSGI | Tutto il personale | Dopo il Riesame della Direzione | Riunione o mail a comunicazioni@ | Verbale del Riesame ([PR12.1](../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione.md)) |
 | Piano degli audit ed esiti | RSGI | Persone coinvolte | Prima e dopo ogni audit | Mail | Programma Audit [MDPR11.1.A](../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit.md); rapporti di audit |
-| Incidenti e problemi di sicurezza | Chiunque | RSGI e CISO | Subito | sicurezza@ o telefono | Lista ClickUp «Non conformità e miglioramento» ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) |
+| Incidenti e problemi di sicurezza | Chiunque | RSGI e CISO | Subito | sicurezza@ o telefono | Lista ClickUp «Incidenti» ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) |
 | Avvisi su incidenti che riguardano tutto il personale (cosa fare, cosa evitare, ripristino) | CISO o RSGI | Tutto il personale | Durante l'incidente e alla chiusura | Mail a comunicazioni@ | Mail; task ClickUp dell'incidente ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) |
-| Non conformità, reclami, proposte di miglioramento | Chiunque | RSGI | Quando emergono | Task ClickUp | Lista ClickUp «Non conformità e miglioramento» ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md)) |
+| Non conformità, reclami, proposte di miglioramento | Chiunque | RSGI | Quando emergono | Task ClickUp | Liste ClickUp «Non conformità» e «Miglioramenti» ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md)) |
 | Richieste di ripristino dei dati | Chiunque | CTO | Quando serve | Mail o task ClickUp | [PR21.1](../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore.md) §8 |
 | Modifiche ai sistemi informatici che hanno effetto sul lavoro | System Administrator / CTO | Persone interessate | Prima della modifica | Mail | Lista ClickUp «Modifiche ai sistemi» ([PR19.1](../A_CAMBIAMENTO/PR19.1%20-%20Gestione%20del%20Cambiamento.md)) |
 | Dubbi e richieste sulla privacy | Personale | Referente Privacy | Quando serve | privacy@ | Mail |
@@ -46,7 +46,7 @@ incidente).
 | Offerte, contratti, ordini | Business Development / Amministratore Unico | Clienti | Quando serve | Mail; firma digitale | Cartella del cliente su Drive; CRM in ClickUp |
 | Comunicazioni di progetto (avanzamento, problemi, rilasci) | PM | Cliente | Secondo gli accordi di commessa | Strumenti concordati con il cliente | [PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) |
 | Questionario di soddisfazione ([MDPR10.1.C](../9.1_MONITORAGGIO%20KPI/MDPR10.1.C%20-%20Questionario%20Soddisfazione%20Cliente.md)) | RSGI | Tutti i clienti attivi | Una volta l'anno, prima del Riesame della Direzione | E-mail con link al form ClickUp | [MDPR10.1.B](../9.1_MONITORAGGIO%20KPI/MDPR10.1.B%20%20-%20Analisi%20Soddisfazione%20Cliente.md) ([MDPR10.1.A](../9.1_MONITORAGGIO%20KPI/MDPR10.1.A%20-%20Tabella%20Indicatori.md), «Soddisfazione del cliente») |
-| Reclami dei clienti | Cliente | PM / RSGI | Quando emergono | Mail | Lista ClickUp «Non conformità e miglioramento» |
+| Reclami dei clienti | Cliente | PM / RSGI | Quando emergono | Mail | Lista ClickUp «Non conformità» |
 | Ordini, fatture, comunicazioni amministrative | Amministrazione | Fornitori, clienti | Quando serve | Mail; PEC per le comunicazioni con valore legale | Archivio dell'Amministrazione |
 | Requisiti di sicurezza per i fornitori | Amministrazione / RSGI | Fornitori critici | Alla qualifica e a ogni cambio rilevante | Lettera [ALPR26.1.A](../A_FORNITORI/ALPR26.1.A%20-%20Comunicazione%20e%20requisiti%20di%20sicurezza%20per%20i%20fornitori.md) | Elenco fornitori [MDPR26.1.B](../A_FORNITORI/MDPR26.1.B%20-%20Elenco%20fornitori%20qualificati.md) |
 | Incidenti dei fornitori che ci riguardano | Fornitore | RSGI e CISO | Senza ritardo | sicurezza@ | [PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md) |
@@ -70,7 +70,7 @@ Da copiare nella mail a comunicazioni@ (ogni 6 mesi, §1).
 >   accesso strano, dato finito nel posto sbagliato):
 >   **sicurezza@vectorlab-cg.com** o telefono, **subito**;
 > - **dubbi o richieste sui dati personali**: **privacy@vectorlab-cg.com**;
-> - **un errore, un reclamo o un'idea per migliorare**: un task nella lista
->   ClickUp «Non conformità e miglioramento».
+> - **un errore, un reclamo o un'idea per migliorare**: un task nella cartella
+>   ClickUp «Non conformità e miglioramenti».
 >
 > Nel dubbio, segnalate: meglio una segnalazione in più che una in meno.

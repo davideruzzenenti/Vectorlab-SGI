@@ -89,7 +89,7 @@ e descritte nelle procedure di riferimento ([PR21.1](../A_BACKUP%20%26%20RESTORE
 | Valori annuali degli indicatori | Lista ClickUp «Raccolta KPI» (SGI › KPI), un task per indicatore | Responsabili degli indicatori; RSGI | 3 anni |
 | Tabella Indicatori con i valori | Questo documento, repo SGI | RSGI | 3 anni |
 | Risposte ai questionari e sintesi | Risposte nella lista ClickUp «Soddisfazione clienti» (SGI › KPI); sintesi in [MDPR10.1.B](MDPR10.1.B%20%20-%20Analisi%20Soddisfazione%20Cliente.md) | RSGI | 3 anni |
-| Azioni per indicatori sotto soglia | Lista ClickUp «Non conformità e miglioramento» | RSGI | 3 anni |
+| Azioni per indicatori sotto soglia | Lista ClickUp «Miglioramenti» | RSGI | 3 anni |
 | Analisi annuale | Verbale del Riesame della Direzione | RSGI | 3 anni |
 
 ## Indicatori
@@ -120,7 +120,7 @@ accettati).
 | Commerciale | GC3 | 8.2 (9001) | Andamento del fatturato | Variazione del fatturato rispetto all'anno precedente (%) |  | +5% | ≥ 0% | Annuale, prima del Riesame | Bilancio di esercizio | Amministrazione |
 | Commessa | CM1 | 8.5.1 (9001) | Commesse consegnate in tempo | Commesse chiuse entro la data di consegna concordata / commesse chiuse nell'anno (%) |  | ≥ 90% | ≥ 75% | Annuale, prima del Riesame | Task Prospect in ClickUp: data concordata e data di chiusura ([PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md)) | PM |
 | Cliente | PS5 | 9.1.2 (9001) | Soddisfazione del cliente | Media generale dei voti al questionario [MDPR10.1.C](MDPR10.1.C%20-%20Questionario%20Soddisfazione%20Cliente.md) (scala 1–4) |  | ≥ 3 | ≥ 2,5 | Annuale, prima del Riesame | Form ClickUp del questionario; sintesi in [MDPR10.1.B](MDPR10.1.B%20%20-%20Analisi%20Soddisfazione%20Cliente.md) | RSGI |
-| Cliente | PS4 | 9.1.2 / 10.2 (9001) | Reclami clienti | Numero di reclami ricevuti dai clienti nell'anno |  | 0 | ≤ 2 | Annuale, prima del Riesame | Task Prospect; lista ClickUp «Non conformità e miglioramento» | RSGI |
+| Cliente | PS4 | 9.1.2 / 10.2 (9001) | Reclami clienti | Numero di reclami ricevuti dai clienti nell'anno |  | 0 | ≤ 2 | Annuale, prima del Riesame | Task Prospect; lista ClickUp «Non conformità» | RSGI |
 | Personale | RU1 | 7.2 / 7.3; A.6.3 | Formazione sul sistema di gestione | Persone formate sul sistema di gestione / totale del personale (%) |  | 100% | ≥ 90% | Annuale, prima del Riesame | Prese visione e registri presenze | Risorse Umane |
 | Fornitori | RF6 | A.5.20 | Accordi di riservatezza con i fornitori critici | Fornitori critici con NDA firmato / fornitori critici (%) |  | 100% | 100% | Annuale, prima del Riesame | Elenco fornitori qualificati [MDPR26.1.B](../A_FORNITORI/MDPR26.1.B%20-%20Elenco%20fornitori%20qualificati.md) | Amministrazione |
 | Fornitori | FO1 | 8.4 (9001); A.5.22 | Fornitori critici affidabili | Fornitori critici con media della valutazione annuale ≥ 7 / fornitori critici (%) |  | 100% | ≥ 80% | Annuale, prima del Riesame | Valutazione annuale in [MDPR26.1.B](../A_FORNITORI/MDPR26.1.B%20-%20Elenco%20fornitori%20qualificati.md) §6 | Amministrazione |
@@ -129,8 +129,8 @@ accettati).
 | Accessi e backup | SO3 | A.8.13 | Prove di ripristino | Ripristini riusciti / ripristini provati (%) |  | 100% | 100% | Annuale, prima del Riesame | Piano di Restore [MDPR21.1.A](../A_BACKUP%20%26%20RESTORE/MDPR21.1.A%20-%20Piano%20di%20Restore.md) | System Administrator |
 | Privacy | IN4 | A.5.34 | Data breach | Numero di violazioni di dati personali nell'anno |  | 0 | 0 | Annuale, prima del Riesame | Registro Data Breach [MDPR27.1.A](../A_EVENTI%20%26%20INCIDENTI/MDPR27.1.A%20-%20Registro%20Data%20Breach.md) | Referente Privacy |
 | Audit interno | AU1 | 9.2 | Audit svolti come previsto | Audit interni svolti / audit pianificati nel programma (%) |  | 100% | ≥ 80% | Annuale, prima del Riesame | Programma Audit [MDPR11.1.A](../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit.md) | RSGI |
-| NC e incidenti | PS1 | 10.1–10.3 | Azioni di miglioramento chiuse in tempo | Azioni chiuse entro la data prevista / azioni previste (%) |  | ≥ 80% | ≥ 60% | Annuale, prima del Riesame | Lista ClickUp «Non conformità e miglioramento» | RSGI |
-| NC e incidenti | PS3 | 10.2 | Rilievi chiusi in ritardo | Rilievi chiusi oltre la data prevista / totale rilievi (%) |  | ≤ 20% | ≤ 40% | Annuale, prima del Riesame | Lista ClickUp «Non conformità e miglioramento» | RSGI |
+| NC e incidenti | PS1 | 10.1–10.3 | Azioni di miglioramento chiuse in tempo | Azioni chiuse entro la data prevista / azioni previste (%) |  | ≥ 80% | ≥ 60% | Annuale, prima del Riesame | Cartella ClickUp «Non conformità e miglioramenti» | RSGI |
+| NC e incidenti | PS3 | 10.2 | Rilievi chiusi in ritardo | Rilievi chiusi oltre la data prevista / totale rilievi (%) |  | ≤ 20% | ≤ 40% | Annuale, prima del Riesame | Cartella ClickUp «Non conformità e miglioramenti» | RSGI |
 | NC e incidenti | IN1 | A.5.24–5.27 | Incidenti di sicurezza critici | Numero di incidenti di sicurezza critici nell'anno |  | 0 | ≤ 1 | Annuale, prima del Riesame | Registro incidenti ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) | CISO |
 
 ## Riferimenti

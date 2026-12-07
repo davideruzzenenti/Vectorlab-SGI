@@ -102,7 +102,7 @@ Decisioni dell'Amministratore Unico:
 - **Portatile e ufficio**: **rischio accettato**, perché si lavora su un
   altro portatile, sulla macchina del cliente o da casa (scenari S1, S5).
 - Un'interruzione reale si gestisce secondo [PR28.1](PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa.md) §7, si registra
-  nella lista ClickUp «Non conformità e miglioramento» ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md)) e si
+  nella lista ClickUp «Incidenti» ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md)) e si
   riesamina qui alla revisione successiva.
 - I rischi accettati sono riportati nel Riesame della Direzione ([PR12.1](../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione.md)).
 

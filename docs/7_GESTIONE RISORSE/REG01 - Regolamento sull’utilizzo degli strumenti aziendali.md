@@ -37,10 +37,13 @@ Per i dettagli tecnici si rimanda a [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%
    cambiarle a scadenza fissa: si cambiano subito se c'è il sospetto
    che qualcuno le conosca.
 5. Le credenziali sono personali: **non si condividono account**.
-   L'unica eccezione sono gli account di servizio di [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) §5
-   regola 5 (es. Amazon), con la password nella cartella «Account di
-   servizio» di Bitwarden. Ogni altro account condiviso va segnalato a
-   RSGI, che lo gestisce come rischio fino alla sua eliminazione.
+   L'unica eccezione sono gli account aziendali ad accesso unico di
+   [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) §5 regola 5 (servizi che danno all'azienda un solo account,
+   es. acquisti, viaggi, utenze, pagamenti, social), usati da
+   Amministrazione e CEO, con la password in Bitwarden condivisa solo tra
+   loro. Ogni altro account
+   usato da più persone va segnalato a RSGI, che lo gestisce come rischio
+   fino alla sua eliminazione.
 
 ## 3 Portatili forniti da Vectorlab
 
@@ -222,7 +225,7 @@ procedure del sistema di gestione è trattata così:
    incidenti ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) e controlli dell'IT.
 2. **Prima di tutto la sicurezza.** Se serve, l'IT sospende subito
    gli accessi interessati e mette al sicuro le informazioni; l'evento
-   si registra nella lista ClickUp «Non conformità e miglioramento»
+   si registra nella lista ClickUp «Incidenti»
    ([PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md)).
 3. **Valutazione.** L'Amministratore Unico, con RSGI, valuta i fatti,
    la gravità, l'intenzionalità e se la violazione si è ripetuta.

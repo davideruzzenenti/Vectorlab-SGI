@@ -552,6 +552,87 @@ Le configurazioni dell’applicazione devono seguire le best practices di sicure
 
 - **Evitare dipendenze obsolete o vulnerabili**: mantenere le librerie aggiornate.
 
+# 8.8. La sicurezza si pensa dall’inizio e privacy fin dalla progettazione
+
+Prima di scrivere una nuova funzione si pensa a cosa può andare storto (chi potrebbe abusarne, quali dati tocca), non dopo.
+
+Quando il software tratta dati personali si applica la protezione dei dati fin dalla progettazione e per impostazione predefinita (GDPR art. 25):
+
+- **Solo i dati che servono**: non si raccolgono né si salvano campi “che potrebbero servire”.
+
+- **Impostazioni predefinite più protettive**: di base i dati personali sono visibili solo a chi ne ha bisogno e le opzioni di condivisione sono spente finché l’utente non le attiva.
+
+- **Dati personali protetti**: dove possibile si usano pseudonimi o dati cifrati (§8.10).
+
+- **Cancellazione prevista**: si prevede come cancellare o anonimizzare i dati quando non servono più, secondo le regole del cliente.
+
+- Nei progetti dei clienti le scelte sui dati personali le decide il cliente, titolare del trattamento: se una richiesta va contro questi punti, lo sviluppatore lo segnala al PM, che ne parla con il cliente.
+
+# 8.9. Controllo degli accessi nell’applicazione
+
+- **Tutto è vietato se non è permesso** in modo esplicito.
+
+- **I permessi si controllano sul server** a ogni richiesta, non solo nascondendo pulsanti nell’interfaccia.
+
+- **Si controlla anche a chi appartiene il dato**: un utente non deve poter vedere i dati di un altro cambiando un numero nell’indirizzo o nella richiesta.
+
+- I controlli di accesso stanno in un punto solo del codice, non ripetuti a mano in ogni pagina.
+
+# 8.10. Crittografia
+
+- **Dati in transito sempre cifrati** (HTTPS/TLS), anche tra servizi interni quando il cliente lo prevede.
+
+- **Si usano solo librerie crittografiche note e aggiornate** (quelle del linguaggio o del framework); mai algoritmi inventati o modificati.
+
+- **Le password degli utenti si salvano solo con algoritmi raccomandati da OWASP** (es. Argon2, bcrypt), mai in chiaro.
+
+- Le chiavi di cifratura non stanno nel codice (§8.4 e [PO25](PO25%20-%20Sviluppo%20Sicuro.md) §4.4).
+
+# 8.11. Login, identità e sessioni
+
+- **Verifica in due passaggi (MFA)** dove l’applicazione la prevede o il cliente la richiede, almeno per gli amministratori.
+
+- **Messaggi di errore del login generici** (“utente o password errati”), senza dire quale dei due è sbagliato.
+
+- **Limite ai tentativi** di login sbagliati (blocco temporaneo o rallentamento).
+
+- **Sessioni sicure**: nuovo identificativo di sessione dopo il login, scadenza per inattività, logout che chiude davvero la sessione.
+
+- Dove possibile si usa il sistema di login del cliente o di un fornitore affidabile, invece di scriverne uno nuovo.
+
+# 8.12. Librerie e componenti di terze parti
+
+- Si usano **solo librerie da fonti ufficiali** (registri del linguaggio, es. npm, Maven Central, PyPI) e ancora mantenute.
+
+- Le versioni sono **bloccate** (file di lock) così che tutti usino le stesse.
+
+- Gli **avvisi Dependabot** si guardano e le vulnerabilità gravi si correggono prima del rilascio ([PO25](PO25%20-%20Sviluppo%20Sicuro.md) §5.4).
+
+- Le librerie che non servono più si tolgono.
+
+# 8.13. Richieste verso altri server
+
+- Se l’applicazione chiama un indirizzo che arriva dall’utente (es. “importa da URL”), lo chiama **solo se è in un elenco di indirizzi ammessi**; mai verso indirizzi interni della rete.
+
+# 8.14. Riferimento esterno: OWASP Top 10 Proactive Controls 2024
+
+Le regole del §8 seguono le **OWASP Top 10 Proactive Controls 2024** (gratuite, licenza CC BY-SA 4.0, https://top10proactive.owasp.org/).
+
+| Controllo OWASP | Dove è in queste linee guida |
+| --- | --- |
+| C1 Controllo degli accessi | §8.5, §8.9 |
+| C2 Crittografia | §8.4, §8.10 |
+| C3 Validare gli input e gestire le eccezioni | §8.1, §8.7 |
+| C4 Sicurezza dall’inizio | §8.8 |
+| C5 Configurazioni sicure di default | §8.7 |
+| C6 Componenti sicuri | §8.12 |
+| C7 Identità digitali | §8.11 |
+| C8 Funzioni di sicurezza del browser | §8.2, §8.3 |
+| C9 Log e monitoraggio | §8.6 |
+| C10 Richieste lato server (SSRF) | §8.13 |
+
+Per approfondire: OWASP Developer Guide (checklist per applicazioni web, https://devguide.owasp.org/) e OWASP Cheat Sheet Series. Per i clienti che chiedono una verifica formale si può usare l’OWASP ASVS.
+
 # 9. Testing e qualità del codice
 
 Oltre alla scrittura del codice, il testing e la revisione della qualità sono elementi fondamentali per garantire un software robusto, efficiente e manutenibile. Un codice non testato o di bassa qualità può portare a bug critici, vulnerabilità di sicurezza e difficoltà nella manutenzione futura.
@@ -586,15 +667,30 @@ I test di integrazione verificano che diversi moduli o componenti di un’applic
 
 # 9.3. Code Review e Pair Programming
 
-La revisione del codice è un processo critico per migliorare la qualità e la manutenibilità del software. **Il codice deve essere sempre sottoposto a una revisione prima di essere integrato nel repository principale**.
+La revisione del codice è un processo critico per migliorare la qualità e la manutenibilità del software. **Il codice deve essere sempre sottoposto alla revisione del CTO prima di essere integrato nel repository principale** (PO25 §5.3); quando il cliente prevede una propria revisione, si fa anche quella.
 
 **Best practice per la code review:**
 
 - Usare strumenti di **version control (Git)** per tracciare le modifiche.
 
-- Seguire una checklist di revisione, valutando leggibilità, sicurezza, performance e aderenza agli standard.
+- Seguire la checklist di revisione qui sotto, oltre a leggibilità, performance e aderenza agli standard.
 
 - **Fornire feedback costruttivi** e spiegazioni chiare sulle richieste di modifica.
+
+**Checklist di revisione del codice (sicurezza)**
+
+Il revisore la usa come promemoria per ogni pull request: **non si compila nessun modulo**. Se trova un problema lo scrive come commento nella pull request; la pull request si approva solo dopo la correzione. L’approvazione nella pull request è la registrazione della revisione ([PO25](PO25%20-%20Sviluppo%20Sicuro.md) §8).
+
+1. I dati che arrivano dall’esterno sono controllati prima di usarli e le query usano parametri (niente stringhe concatenate)? (§8.1)
+2. I dati mostrati nelle pagine sono protetti contro XSS e le richieste che modificano dati hanno la protezione CSRF? (§8.2, §8.3)
+3. I permessi sono controllati sul server, anche su a chi appartiene il dato? (§8.9)
+4. Nel codice, nei file di configurazione e nei commit non ci sono password, chiavi o token? (§8.4)
+5. I dati sensibili viaggiano cifrati e le password degli utenti sono salvate con un algoritmo raccomandato da OWASP? (§8.10)
+6. Login e sessioni seguono il §8.11 (se la modifica li tocca)?
+7. I messaggi di errore non mostrano dettagli interni e i log non contengono password o dati personali non necessari? (§8.6, §8.7)
+8. Nuove librerie: fonte ufficiale, mantenute, senza avvisi Dependabot gravi aperti? (§8.12)
+9. Se la modifica tratta dati personali: usa solo i dati che servono e le impostazioni di base sono le più protettive? (§8.8, GDPR art. 25)
+10. Niente impostazioni di debug, account di prova o indirizzi chiamati senza controllo? (§8.7, §8.13)
 
 **Pair Programming** è un’altra tecnica utile in casi di necessità particolari: due sviluppatori scrivono codice insieme, riducendo bug e migliorando la qualità in tempo reale.
 
@@ -672,7 +768,7 @@ Le pull request (PR) sono essenziali per il controllo qualità e il code review 
 
 - Creare PR con una **descrizione chiara delle modifiche**.
 
-- Assegnare un revisore prima di effettuare il merge.
+- Assegnare il CTO come revisore prima di effettuare il merge.
 
 - Evitare merge diretti su main senza revisione.
 

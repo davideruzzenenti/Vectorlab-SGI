@@ -17,7 +17,7 @@ Rappresenta il contesto dell'organizzazione e i processi del Sistema di Gestione
 <div class="sgi-box est"><strong>Fornitori</strong><span>IT esterno, consulenti, servizi cloud</span></div>
 </div>
 <div class="sgi-perimetro">
-<p class="sgi-titolo-perimetro">Perimetro SGI: servizio Ynsera</p>
+<p class="sgi-titolo-perimetro">Perimetro SGI</p>
 <div class="sgi-box sup"><strong>Sede di Genova</strong><span>Piazza Borgo Pila 39/22, piano 8 (unico sito)</span></div>
 <div class="sgi-box sup"><strong>Lavoro agile</strong><span>portatili aziendali con i requisiti di <a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01</a> §3</span></div>
 <div class="sgi-box sup"><strong>Servizi affidati a terzi</strong><span>server Aruba, Google Workspace, GitHub, ClickUp, Bitwarden (<a href="../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/">PR26.1</a>)</span></div>
@@ -38,7 +38,7 @@ Rappresenta il contesto dell'organizzazione e i processi del Sistema di Gestione
 <div class="sgi-box dir"><strong>Politica e obiettivi</strong><span><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato/">PO01</a> · <a href="../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi/">MDPO03.A</a></span></div>
 <div class="sgi-box dir"><strong>Riesame della direzione</strong><span><a href="../../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione/">PR12.1</a></span></div>
 </div>
-<p class="sgi-etichetta">Processi primari: servizio Ynsera</p>
+<p class="sgi-etichetta">Processi primari</p>
 <div class="sgi-flusso">
 <div class="sgi-box est"><strong>Cliente</strong><span>requisiti</span></div><div class="sgi-freccia">→</div>
 <div class="sgi-box pri"><strong>Commerciale</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20Commerciale/">PR09.1</a></span><em>lead, offerta, riesame dei requisiti</em></div><div class="sgi-freccia">→</div>
@@ -48,8 +48,7 @@ Rappresenta il contesto dell'organizzazione e i processi del Sistema di Gestione
 <p class="sgi-etichetta">Servizi erogati nella commessa</p>
 <div class="sgi-riga">
 <div class="sgi-box pri"><strong>Consulenza</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a></span><em>analisi, progettazione e supporto al cliente, senza scrittura di codice</em></div>
-<div class="sgi-box pri"><strong>Sviluppo negli strumenti del cliente</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a></span><em>processo, repository e rilasci del cliente</em></div>
-<div class="sgi-box pri"><strong>Progettazione e sviluppo con strumenti Vectorlab</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a> §2.6 · <a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/">PO25</a> · <a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software/">ALPO25.A</a></span><em>repository vectorlab-cg, revisione del codice, test e rilascio</em></div>
+<div class="sgi-box pri"><strong>Progettazione e sviluppo</strong><span><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital/">PR35.1</a> §2.6 · <a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/">PO25</a> · <a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software/">ALPO25.A</a></span><em>repository vectorlab-cg, revisione del codice, test e rilascio</em></div>
 </div>
 <p class="sgi-etichetta">Processi di supporto</p>
 <div class="sgi-riga">

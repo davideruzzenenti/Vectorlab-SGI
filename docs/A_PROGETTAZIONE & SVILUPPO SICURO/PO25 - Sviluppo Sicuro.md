@@ -36,11 +36,16 @@ descritto in [PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) -
   Eventi e incidenti; [PR26.1](../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori.md) - Fornitori; [REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento
   sull'utilizzo degli strumenti aziendali
 - [ALPO25.A](ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software.md) - Linee guida per lo sviluppo software
+- Regolamento (UE) 2016/679 (GDPR), art. 25 – Protezione dei dati fin dalla
+  progettazione e per impostazione predefinita
+- OWASP Top 10 Proactive Controls 2024 (regole di codice sicuro, riprese in
+  ALPO25.A §8)
+- ISO/IEC 27034-1:2011 – Application security (solo riferimento, non adottata)
 
 ## 3 Responsabilità
 
-- **CTO**: mantiene la politica, decide gli strumenti di sviluppo
-  ammessi, gestisce l'organizzazione GitHub vectorlab-cg e i suoi
+- **CTO**: mantiene la politica, rivede il codice prima del merge
+  (§5.3), decide gli strumenti di sviluppo ammessi, gestisce l'organizzazione GitHub vectorlab-cg e i suoi
   accessi.
 - **PM della commessa**: concorda con il cliente regole, strumenti e
   ambienti del progetto e verifica che il team li rispetti.
@@ -86,7 +91,9 @@ nell'organizzazione GitHub di Vectorlab **vectorlab-cg**.
 Gli ambienti di test sono sempre del cliente: Vectorlab non gestisce
 ambienti di test propri per i progetti dei clienti. Il PM concorda con
 il cliente chi vi accede e con quali dati; nei test non si usano dati
-personali reali, salvo accordo scritto con il cliente.
+personali reali, salvo accordo scritto con il cliente. Quando servono
+dati realistici, si usano dati anonimizzati, mascherati o fittizi
+(A.8.11, A.8.33).
 
 ### 4.4 Password, chiavi e token
 
@@ -125,18 +132,25 @@ Il codice si scrive rispettando questi principi di codifica sicura
    personali non necessari;
 6. **Configurazioni sicure**: niente impostazioni di debug o account
    predefiniti negli ambienti del cliente;
-7. **Librerie aggiornate** e controllate (§5.4).
+7. **Librerie aggiornate** e controllate (§5.4);
+8. **Privacy fin dalla progettazione e per impostazione predefinita**
+   (GDPR art. 25): il software usa solo i dati personali che servono e
+   parte dalle impostazioni più protettive. Nei progetti dei clienti
+   l'obbligo è del cliente, titolare del trattamento: Vectorlab applica
+   questo principio nel codice che scrive e segnala al cliente, tramite
+   il PM, le richieste che vanno contro.
 
-Il dettaglio è nelle linee guida [ALPO25.A](ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software.md) §8. Come riferimento
-esterno sui rischi più comuni si usa l'OWASP Top 10.
+Il dettaglio è nelle linee guida [ALPO25.A](ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software.md) §8 e la checklist di
+revisione in ALPO25.A §9.3. Come riferimenti esterni si usano le OWASP
+Top 10 Proactive Controls 2024 (come scrivere il codice) e l'OWASP
+Top 10 (i rischi più comuni).
 
 ### 5.3 Revisione del codice
 
-Ogni modifica è rivista prima del rilascio da un **collega Vectorlab**
-e, quando il cliente la prevede, dal **cliente sulle pull request**.
-La revisione resta tracciata nella pull request (A.8.25, A.8.29).
-[DA CONFERMARE con il CTO: se la revisione di un collega avviene
-sempre o solo dove la prevede il cliente.]
+Ogni modifica è rivista **sempre dal CTO** prima di essere unita al
+ramo principale, e in più dal **cliente sulle pull request** quando il
+cliente lo prevede. La revisione resta tracciata nella pull request
+(A.8.25, A.8.29).
 
 ### 5.4 Librerie e vulnerabilità
 
@@ -170,9 +184,10 @@ e il suo lavoro passa dalla stessa revisione del §5.3 (A.8.30;
 Oggi Vectorlab non affida a terzi lo sviluppo nei progetti dei clienti:
 i consulenti tecnici esterni che lavorano per clienti hanno un contratto
 diretto con il cliente, e Vectorlab ne cura solo la parte amministrativa
-e contabile. Per questo il controllo A.8.30 è escluso nella SoA; questa
-sezione si applica se in futuro Vectorlab affiderà a un fornitore una
-parte dello sviluppo che vende al cliente.
+e contabile. Il controllo A.8.30 è comunque applicabile nella SoA,
+perché il caso può presentarsi: questa sezione si applica quando
+Vectorlab affida a un fornitore una parte dello sviluppo che vende al
+cliente.
 
 ## 7 Riesame
 
@@ -187,4 +202,4 @@ clienti.
 | Pull request con revisione del codice | Repository del cliente o di vectorlab-cg | Secondo il repository |
 | Requisiti e piano di test di progetto | Strumenti del cliente | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
 | Accessi all'organizzazione vectorlab-cg | GitHub; revisione annuale [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) §6 | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
-| Segnalazioni di problemi di sicurezza | Lista ClickUp «Non conformità e miglioramento» ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) | Secondo [PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md) |
+| Segnalazioni di problemi di sicurezza | Lista ClickUp «Incidenti» ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) | Secondo [PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md) |

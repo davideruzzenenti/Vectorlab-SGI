@@ -28,8 +28,8 @@ viaggi, cancelleria, acquisti occasionali di attrezzature).
 Non sono elencati nemmeno i consulenti tecnici esterni: lavorano con un
 contratto diretto con il cliente, per il quale Vectorlab gestisce solo la
 parte amministrativa e contabile, oppure svolgono lavori interni fuori dal
-campo del SGI. Non è sviluppo affidato all'esterno da Vectorlab: per
-questo il controllo 8.30 della SoA è escluso ([PO25](../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro.md) §6).
+campo del SGI. Non è sviluppo affidato all'esterno da Vectorlab; se in
+futuro lo fosse, si applicano le regole del controllo 8.30 della SoA ([PO25](../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro.md) §6).
 L'anagrafica amministrativa completa è tenuta dall'Amministrazione.
 
 Legenda **impatto sulla sicurezza delle informazioni** ([PR26.1](PR26.1%20-%20Gestione%20dei%20fornitori.md)):
@@ -52,12 +52,12 @@ sulle condizioni contrattuali standard (DPA), secondo [PR26.1](PR26.1%20-%20Gest
 | 2 | Google (Google Workspace / Google Cloud Italy S.r.l.) | Posta elettronica, archiviazione documentale, collaborazione (A0016; dati amministrativi, contratti, personale) | SI | SI | A | Posta, documenti amministrativi, contratti, dati del personale | SI | Termini di servizio; DPA standard Google | DV | Da valutare; DPA standard accettato | — |
 | 3 | GitHub, Inc. | Repository del codice sorgente, anche di proprietà dei clienti (A0039) | SI | SI | A | Codice sorgente, anche dei clienti (A0039, criticità 5) | SI | Termini di servizio; trasferimento USA con Data Privacy Framework | DV | Da valutare | — |
 | 4 | Mango Technologies, Inc. (ClickUp) | Gestione progetti, ticketing, CRM, promemoria (A0014, A0015) | SI | SI | A | Commesse, offerte, dati di contatto dei clienti | SI | Termini di servizio; trasferimento USA | DV | Da valutare | — |
-| 5 | Bitwarden, Inc. | Gestione delle credenziali aziendali | NO | SI | B | Credenziali di accesso ai sistemi aziendali e dei clienti | NO | — | DV | Da valutare | — |
-| 6 | Anthropic, OpenAI | Servizi di intelligenza artificiale usati nel lavoro | NO | SI | A | Testi e codice inseriti negli strumenti | da verificare | — | DV | Da valutare | Definire quali dati dei clienti possono essere inseriti (AI Act, [PO15](../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni.md)) |
+| 5 | Bitwarden, Inc. | Gestione delle credenziali aziendali | NO | SI | B | Credenziali di accesso ai sistemi aziendali e dei clienti | NO | Termini di servizio | DV | Da valutare | — |
+| 6 | Anthropic, OpenAI | Servizi di intelligenza artificiale usati nel lavoro | NO | SI | A | Testi e codice inseriti negli strumenti | da verificare | Termini di servizio | DV | Da valutare | Definire quali dati dei clienti possono essere inseriti (AI Act, [PO15](../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni.md)) |
 | 7 | Discord | Messaggistica interna (A0017) | NO | SI | A | Messaggi interni, senza dati dei clienti né credenziali | SI | Termini di servizio | DV | Da valutare; rischio accettato dall'Amministratore Unico il 18/11/2026 | Uso ammesso con le regole di [REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) §5 |
 | 8 | Fastweb S.p.A. | Connettività internet e telefonia mobile della sede | NO | SI | C | Connessione internet e telefonia della sede | NO | Contratto di fornitura | DV | Da valutare | — |
 | 9 | Bunny.net, GoDaddy | CDN, registrazione domini e certificati SSL (GoDaddy) | NO | SI | C | Disponibilità dei siti e dei domini | NO | Termini di servizio | DV | Da valutare | — |
-| 10 | iubenda S.r.l. | Gestione cookie e informative del sito | NO | NO | — | Consensi dei visitatori del sito | SI | — | DV | Da valutare | — |
+| 10 | iubenda S.r.l. | Gestione cookie e informative del sito | NO | NO | — | Consensi dei visitatori del sito | SI | Termini di servizio | DV | Da valutare | — |
 | 11 | InfoCert / Tinexta InfoCert S.p.A., Namirial S.p.A., Actalis S.p.A. | Firma digitale, PEC, certificati SSL dei siti (Actalis) | NO | SI | B | Firma dei documenti, PEC, certificati SSL dei siti | NO | Contratti di servizio | DV | Da valutare | Certificati SSL da Actalis e GoDaddy con abbonamento annuale, ancora necessario; rinnovo automatico (ACME) da verificare |
 | 12 | BrowserStack, Figma | Test su dispositivi, progettazione interfacce | SI | SI | A | Materiale dei clienti (schermate, progetti grafici) | da verificare | Termini di servizio | DV | Da valutare | — |
 
@@ -99,24 +99,11 @@ fornitore critico.
 
 ## 6 Valutazione annuale
 
-Una volta l'anno, prima del
-Riesame della Direzione, l'Amministrazione con RSGI valuta ogni
-fornitore critico con tre voti da 1 a 10:
-
-- **Q** – qualità e affidabilità del servizio (disservizi, errori, supporto);
-- **T** – rispetto dei tempi e degli impegni;
-- **S** – rispetto dei requisiti di sicurezza e, per i responsabili del
-  trattamento, degli obblighi dell'art. 28 GDPR (6 se non ci sono
-  requisiti di sicurezza da verificare).
-
-Esito sulla media: 7 o più **Q** qualificato; da 5 a 6,9 **QR**
-qualificato con riserva, con un'azione nella lista «Non conformità e
-miglioramento» e una nuova valutazione entro 6 mesi; sotto 5 **R**
-respinto, da sostituire o da gestire come rischio. Un incidente o una NC
-causata dal fornitore si annota nella valutazione dell'anno. Per ogni
-fornitore si scrive in breve il motivo dei voti e le evidenze usate
-(certificazioni, contratto o DPA, NC e incidenti, qualità del servizio:
-[PR26.1](PR26.1%20-%20Gestione%20dei%20fornitori.md) §7).
+Una volta l'anno, prima del Riesame della Direzione, l'Amministrazione
+con RSGI compila questa tabella per ogni fornitore critico, con i voti
+Q, T, S, l'esito e il motivo, secondo i criteri di
+[PR26.1](PR26.1%20-%20Gestione%20dei%20fornitori.md) §7. L'esito si riporta anche nella colonna «Qualifica»
+delle tabelle sopra.
 
 | # | Fornitore | Data | Q | T | S | Media | Esito | Motivo ed evidenze (certificazioni, contratto/DPA, NC, incidenti) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
