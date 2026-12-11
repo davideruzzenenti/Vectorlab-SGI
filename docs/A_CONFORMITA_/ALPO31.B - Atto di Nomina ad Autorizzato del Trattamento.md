@@ -58,14 +58,14 @@ Ciò premesso, a seguito delle modifiche previste dal d.lgs. 101/2018, la
 scrivente Società Vectorlab SRL, in qualità di Titolare del trattamento
 dei dati personali:
 
-  - > valutata la necessità di processare e trattare dati internamente,
-    > per mano dei propri dipendenti e collaboratori;
+  - valutata la necessità di processare e trattare dati internamente,
+    per mano dei propri dipendenti e collaboratori;
 
-  - > valutata la competenza e l’affidabilità dei propri dipendenti e
-    > collaboratori;
+  - valutata la competenza e l’affidabilità dei propri dipendenti e
+    collaboratori;
 
-  - > valutata la formazione ricevuta da ciascun dipendente e le risorse
-    > messe a disposizione.
+  - valutata la formazione ricevuta da ciascun dipendente e le risorse
+    messe a disposizione.
 
 in ottemperanza a quanto previsto dal Regolamento (UE) n. 679/2916,
 nonché di interventi legislativi europei o nazionali e/o provvedimenti
@@ -108,71 +108,71 @@ cancellazione o la distruzione”.*
 
 Durante l’assolvimento del compito assegnatole, è tenuta a:
 
-  - > trattare i dati personali in modo lecito, corretto e trasparente;
+  - trattare i dati personali in modo lecito, corretto e trasparente;
 
-  - > raccogliere, registrare e conservare per le sole finalità indicate
-    > dal Titolare, ossia il trattamento dovrà tendere alla
-    > minimizzazione dei dati trattati;
+  - raccogliere, registrare e conservare per le sole finalità indicate
+    dal Titolare, ossia il trattamento dovrà tendere alla
+    minimizzazione dei dati trattati;
 
-  - > trattare i dati personali in modo adeguato, pertinente e limitato
-    > rispetto alle finalità per le quali sono trattati;
+  - trattare i dati personali in modo adeguato, pertinente e limitato
+    rispetto alle finalità per le quali sono trattati;
 
-  - > verificare il dato personale in modo costante per controllarne
-    > l’esattezza e la correttezza laddove necessario;
+  - verificare il dato personale in modo costante per controllarne
+    l’esattezza e la correttezza laddove necessario;
 
-  - > conservare il dato personale per un tempo non superiore a quello
-    > necessario per il conseguimento della finalità per i quali sono
-    > trattati e nel rispetto delle misure di sicurezza tecniche e
-    > organizzative predisposte dal Titolare.
+  - conservare il dato personale per un tempo non superiore a quello
+    necessario per il conseguimento della finalità per i quali sono
+    trattati e nel rispetto delle misure di sicurezza tecniche e
+    organizzative predisposte dal Titolare.
 
 Nello svolgimento delle proprie mansioni lavorative che prevedono il
 trattamento di dati personali l’Incaricato del Trattamento è tenuta,
 inoltre, a:
 
-  - > osservare scrupolosamente le istruzioni ricevute durante la
-    > formazione e impartite dal Titolare del Trattamento/Referente
-    > Privacy e presenti nelle procedure e regolamenti aziendali che
-    > deve conoscere e rispettare e che fanno parte del Sistema di
-    > gestione privacy;
+  - osservare scrupolosamente le istruzioni ricevute durante la
+    formazione e impartite dal Titolare del Trattamento/Referente
+    Privacy e presenti nelle procedure e regolamenti aziendali che
+    deve conoscere e rispettare e che fanno parte del Sistema di
+    gestione privacy;
 
-  - > garantire il pieno rispetto delle vigenti disposizioni legislative
-    > in materia di protezione dei dati personali, compreso il profilo
-    > relativo alla sicurezza, nonché delle connesse procedure
-    > aziendali, per quanto di propria competenza;
+  - garantire il pieno rispetto delle vigenti disposizioni legislative
+    in materia di protezione dei dati personali, compreso il profilo
+    relativo alla sicurezza, nonché delle connesse procedure
+    aziendali, per quanto di propria competenza;
 
-  - > garantire l’assoluta riservatezza dei dati di cui sia venuto a
-    > conoscenza in occasione dell’espletamento delle sue attività,
-    > impegnandosi a comunicare i dati esclusivamente ai soggetti
-    > indicati dal Titolare, nei soli casi previsti dalla legge;
+  - garantire l’assoluta riservatezza dei dati di cui sia venuto a
+    conoscenza in occasione dell’espletamento delle sue attività,
+    impegnandosi a comunicare i dati esclusivamente ai soggetti
+    indicati dal Titolare, nei soli casi previsti dalla legge;
 
-  - > fermo quanto già indicato sopra, collaborare con il
-    > Titolare/Referente Privacy segnalando eventuali situazioni di
-    > rischio e rilevanti ai fini di legge, in particolare deve
-    > segnalare alla direzione qualsiasi violazione dei dati (*data
-    > breach*) di cui venga a conoscenza, anche indirettamente
-    > (alterazione, accesso non autorizzato, perdita, diffusione,
-    > cancellazione di dati);
+  - fermo quanto già indicato sopra, collaborare con il
+    Titolare/Referente Privacy segnalando eventuali situazioni di
+    rischio e rilevanti ai fini di legge, in particolare deve
+    segnalare alla direzione qualsiasi violazione dei dati (*data
+    breach*) di cui venga a conoscenza, anche indirettamente
+    (alterazione, accesso non autorizzato, perdita, diffusione,
+    cancellazione di dati);
 
-  - > sottoporsi alla formazione prevista in materia di protezione dei
-    > dati personali;
+  - sottoporsi alla formazione prevista in materia di protezione dei
+    dati personali;
 
-  - > conservare le proprie credenziali in modo sicuro e riservato per
-    > non incorrere nel reato di accesso abusivo ad un sistema
-    > informatico;
+  - conservare le proprie credenziali in modo sicuro e riservato per
+    non incorrere nel reato di accesso abusivo ad un sistema
+    informatico;
 
-  - > fornire al Titolare/Referente Privacy, a semplice richiesta e
-    > secondo le modalità indicate da questi, tutte le informazioni
-    > relative all'attività svolta, al fine di consentire loro di
-    > svolgere efficacemente la propria attività di controllo;
+  - fornire al Titolare/Referente Privacy, a semplice richiesta e
+    secondo le modalità indicate da questi, tutte le informazioni
+    relative all'attività svolta, al fine di consentire loro di
+    svolgere efficacemente la propria attività di controllo;
 
-  - > in generale, prestare la più ampia e completa collaborazione al
-    > Titolare/Referente Privacy, al fine di compiere tutto quanto
-    > sia necessario ed opportuno per il corretto espletamento
-    > dell'incarico nel rispetto della normativa vigente.
+  - in generale, prestare la più ampia e completa collaborazione al
+    Titolare/Referente Privacy, al fine di compiere tutto quanto
+    sia necessario ed opportuno per il corretto espletamento
+    dell'incarico nel rispetto della normativa vigente.
 
-  - > verificare di non utilizzare carta contenente dati personali
-    > disciplinati dalle normative vigenti sulla privacy come carta di
-    > riciclo.
+  - verificare di non utilizzare carta contenente dati personali
+    disciplinati dalle normative vigenti sulla privacy come carta di
+    riciclo.
 
 La presente nomina cessa con il venir meno per qualunque motivo del
 rapporto di lavoro in essere.

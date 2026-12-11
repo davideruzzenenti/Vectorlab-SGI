@@ -75,47 +75,47 @@ il trattamento, utilizzandoli solo da personale allo scopo autorizzato.
 
 1)  finalità contabili-amministrative
 
-    1.  > attività correlate alla gestione dei rapporti con enti di
-        > previdenza ed assistenza, dei rapporti con l’amministrazione
-        > finanziaria e con istituti di credito per il pagamento delle
-        > retribuzioni e per adempiere ad ogni obbligo di legge connesso
-        > con la prestazione svolta per il Titolare; in particolare
-        > calcolo/pagamento retribuzioni, applicazione normative
-        > previdenziale e assistenziali vigenti, adempimenti fiscali ex
-        > lege;
+    1.  attività correlate alla gestione dei rapporti con enti di
+        previdenza ed assistenza, dei rapporti con l’amministrazione
+        finanziaria e con istituti di credito per il pagamento delle
+        retribuzioni e per adempiere ad ogni obbligo di legge connesso
+        con la prestazione svolta per il Titolare; in particolare
+        calcolo/pagamento retribuzioni, applicazione normative
+        previdenziale e assistenziali vigenti, adempimenti fiscali ex
+        lege;
 
-    2.  > attività correlate alla rilevazione delle presenze (orario
-        > inizio e fine attività lavorative; assenze e loro causali;
-        > attività fuori sede; prestazioni extra orario);
+    2.  attività correlate alla rilevazione delle presenze (orario
+        inizio e fine attività lavorative; assenze e loro causali;
+        attività fuori sede; prestazioni extra orario);
 
-    3.  > attività correlate alla ripartizione delle ore lavorate, alla
-        > gestione delle trasferte e delle note spese correlate
-        > (attribuzione ore lavorate dai dipendenti alle commesse; dati
-        > di trasferta; processo giustificativi contabili spese
-        > sostenute; rimborsi);
+    3.  attività correlate alla ripartizione delle ore lavorate, alla
+        gestione delle trasferte e delle note spese correlate
+        (attribuzione ore lavorate dai dipendenti alle commesse; dati
+        di trasferta; processo giustificativi contabili spese
+        sostenute; rimborsi);
 
-    4.  > attività correlate alla gestione del personale dipendente
-        > (reclutamento e selezione; formazione, valutazione);
+    4.  attività correlate alla gestione del personale dipendente
+        (reclutamento e selezione; formazione, valutazione);
 
-    5.  > attività correlate alla partecipazione ad avvisi di
-        > manifestazione di interesse, inviti e bandi di gara nazionali,
-        > europei o extra UE. In questo ultimo caso, Vectorlab SRL
-        > assicura sin d’ora che il trasferimento dei dati Extra-UE
-        > avverrà in conformità agli artt. 44 ss. del Regolamento ed
-        > alle disposizioni di legge applicabili stipulando, se
-        > necessario, accordi che garantiscano un livello di protezione
-        > adeguato;
+    5.  attività correlate alla partecipazione ad avvisi di
+        manifestazione di interesse, inviti e bandi di gara nazionali,
+        europei o extra UE. In questo ultimo caso, Vectorlab SRL
+        assicura sin d’ora che il trasferimento dei dati Extra-UE
+        avverrà in conformità agli artt. 44 ss. del Regolamento ed
+        alle disposizioni di legge applicabili stipulando, se
+        necessario, accordi che garantiscano un livello di protezione
+        adeguato;
 
-    6.  > Rendicontazioni correlate a fondi strutturali e di
-        > investimento per progetti europei (esempi a titolo
-        > esemplificativo e non esaustivo: Por Fesr, Fse, Pon Metro,
-        > Fami, etc.);
+    6.  Rendicontazioni correlate a fondi strutturali e di
+        investimento per progetti europei (esempi a titolo
+        esemplificativo e non esaustivo: Por Fesr, Fse, Pon Metro,
+        Fami, etc.);
 
-    7.  > Rendicontazioni correlate al cofinanziamento degli interventi
-        > formativi (a titolo esemplificativo e non esaustivo:
-        > Fondimpresa, Forma Mentis, etc.);
+    7.  Rendicontazioni correlate al cofinanziamento degli interventi
+        formativi (a titolo esemplificativo e non esaustivo:
+        Fondimpresa, Forma Mentis, etc.);
 
-    8.  > espletamento di tutti gli adempimenti normativi.
+    8.  espletamento di tutti gli adempimenti normativi.
 
 2)  controlli sulle sue attività in quanto persona autorizzata al
     trattamento di Dati Personali che il Titolare si riserva di
@@ -132,43 +132,43 @@ il trattamento, utilizzandoli solo da personale allo scopo autorizzato.
     specifico riferimento alle previsioni dell’art. 4 della legge 300/70
     Statuto dei Lavoratori;
 
-> Liceità del trattamento: art. 6, paragrafo 1, lett. b) in merito alla
-> costituzione, gestione ed eventuale risoluzione del contratto di
-> lavoro stipulato con Vectorlab SRL; art. 6, paragrafo 1, lett. c)
-> obblighi legali inerenti al medesimo contratto; art.9, paragrafo 2,
-> lett. b) trattamento di “categorie particolari di dati personali” per
-> assolvere gli obblighi ed esercitare i diritti specifici del titolare
-> del trattamento o dell’interessato in materia di diritto del lavoro;
+Liceità del trattamento: art. 6, paragrafo 1, lett. b) in merito alla
+costituzione, gestione ed eventuale risoluzione del contratto di
+lavoro stipulato con Vectorlab SRL; art. 6, paragrafo 1, lett. c)
+obblighi legali inerenti al medesimo contratto; art.9, paragrafo 2,
+lett. b) trattamento di “categorie particolari di dati personali” per
+assolvere gli obblighi ed esercitare i diritti specifici del titolare
+del trattamento o dell’interessato in materia di diritto del lavoro;
 
 4)  Ulteriori finalità:
 
-    1.  > gestione visite mediche di idoneità e sorveglianza sanitaria
-        > dei dipendenti;
+    1.  gestione visite mediche di idoneità e sorveglianza sanitaria
+        dei dipendenti;
 
-> Liceità del trattamento: art. 6, paragrafi 1, lett. c, il trattamento
-> è necessario per adempiere un obbligo legale al quale è soggetto il
-> titolare del trattamento in base alla D.Lgs. 81/2008 “Testo unico per
-> la sicurezza del lavoro” (visite di idoneità generica; visite
-> oculistiche, altre visite specialistiche); art.9, paragrafo 2, lett.
-> b) trattamento di “categorie particolari di dati personali” per
-> assolvere gli obblighi ed esercitare i diritti specifici del titolare
-> del trattamento o dell’interessato in materia di diritto del lavoro.
-> Per quanto riguardalo stato di salute ai fini dell’idoneità al lavoro,
-> esso è oggetto di accertamento da parte del medico competente
-> designato ai sensi dell’art. 18, comma 1, lett a) del Dlgs. 81/08 al
-> quale Vectorlab SRL si limita a richiedere un giudizio di idoneità o
-> inidoneità alle specifiche mansioni che devono essere attribuite,
-> senza venire a conoscenza di informazioni specifiche circa il Suo
-> stato di salute.
+Liceità del trattamento: art. 6, paragrafi 1, lett. c, il trattamento
+è necessario per adempiere un obbligo legale al quale è soggetto il
+titolare del trattamento in base alla D.Lgs. 81/2008 “Testo unico per
+la sicurezza del lavoro” (visite di idoneità generica; visite
+oculistiche, altre visite specialistiche); art.9, paragrafo 2, lett.
+b) trattamento di “categorie particolari di dati personali” per
+assolvere gli obblighi ed esercitare i diritti specifici del titolare
+del trattamento o dell’interessato in materia di diritto del lavoro.
+Per quanto riguardalo stato di salute ai fini dell’idoneità al lavoro,
+esso è oggetto di accertamento da parte del medico competente
+designato ai sensi dell’art. 18, comma 1, lett a) del Dlgs. 81/08 al
+quale Vectorlab SRL si limita a richiedere un giudizio di idoneità o
+inidoneità alle specifiche mansioni che devono essere attribuite,
+senza venire a conoscenza di informazioni specifiche circa il Suo
+stato di salute.
 
-2.  > trattamento dei dati personali nel contesto del “Lavoro Agile”;
+2.  trattamento dei dati personali nel contesto del “Lavoro Agile”;
 
-> Liceità del trattamento: art. 6, paragrafi 1, lett. c, il trattamento
-> è necessario per adempiere un obbligo legale al quale è soggetto il
-> titolare del trattamento in base alla legge del 22 maggio 2017 n.81
-> “Misure per la tutela del lavoro autonomo non imprenditoriale e
-> misure volte a favorire l'articolazione flessibile nei tempi e nei
-> luoghi del lavoro subordinato”.
+Liceità del trattamento: art. 6, paragrafi 1, lett. c, il trattamento
+è necessario per adempiere un obbligo legale al quale è soggetto il
+titolare del trattamento in base alla legge del 22 maggio 2017 n.81
+“Misure per la tutela del lavoro autonomo non imprenditoriale e
+misure volte a favorire l'articolazione flessibile nei tempi e nei
+luoghi del lavoro subordinato”.
 
 Il conferimento dei suoi Dati Personali per le finalità sopra indicate è
 facoltativo, ma in difetto non sarà possibile perfezionare il rapporto

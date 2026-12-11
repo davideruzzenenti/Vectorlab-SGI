@@ -33,22 +33,22 @@ Datore di lavoro e lavoratore insieme, di seguito “**le parti**”
 
 premesso che
 
-  - > Le parti, a norma degli artt. 18 e ss, della Legge n. 81/2017,
-    > ricorrendone i presupposti, intendono modificare le modalità di
-    > svolgimento della prestazione lavorativa avvalendosi del c.d.
-    > “lavoro agile”, trasferendone parzialmente l'esecuzione,
-    > all'esterno dei locali aziendali, al fine di meglio conciliare i
-    > tempi di lavoro con quelli di vita del lavoratore;
+  - Le parti, a norma degli artt. 18 e ss, della Legge n. 81/2017,
+    ricorrendone i presupposti, intendono modificare le modalità di
+    svolgimento della prestazione lavorativa avvalendosi del c.d.
+    “lavoro agile”, trasferendone parzialmente l'esecuzione,
+    all'esterno dei locali aziendali, al fine di meglio conciliare i
+    tempi di lavoro con quelli di vita del lavoratore;
 
-  - > Ai sensi della citata normativa, il “lavoro agile” rappresenta una
-    > modalità di esecuzione del rapporto di lavoro subordinato
-    > stabilita con accordo tra le parti, anche con forme di
-    > organizzazione per fasi, cicli e obiettivi e senza precisi vincoli
-    > di orario e di luogo di lavoro;
+  - Ai sensi della citata normativa, il “lavoro agile” rappresenta una
+    modalità di esecuzione del rapporto di lavoro subordinato
+    stabilita con accordo tra le parti, anche con forme di
+    organizzazione per fasi, cicli e obiettivi e senza precisi vincoli
+    di orario e di luogo di lavoro;
 
-  - > Il lavoro agile consiste in una modalità di prestazione del lavoro
-    > subordinato che si svolge con le seguenti modalità (indicare le
-    > modalità di svolgimento della prestazione):
+  - Il lavoro agile consiste in una modalità di prestazione del lavoro
+    subordinato che si svolge con le seguenti modalità (indicare le
+    modalità di svolgimento della prestazione):
 
       - esecuzione della prestazione lavorativa in parte all’interno di
         locali aziendali e in parte all’esterno (ovvero: solo
@@ -103,12 +103,12 @@ alla sicurezza dei lavoratori.
 Per lo svolgimento della prestazione in modalità lavoro agile al di
 fuori dalla abituale sede di lavoro presso
 
-  - > l’abitazione del lavoratore
+  - l’abitazione del lavoratore
 
-  - > altro luogo privato di Sua pertinenza diverso dalla Sua abituale
-    > abitazione, con esplicito divieto di locali pubblici o aperti al
-    > pubblico, da comunicare al datore di lavoro con un preavviso di
-    > almeno 24 ore
+  - altro luogo privato di Sua pertinenza diverso dalla Sua abituale
+    abitazione, con esplicito divieto di locali pubblici o aperti al
+    pubblico, da comunicare al datore di lavoro con un preavviso di
+    almeno 24 ore
 
 il lavoratore non riceverà alcun trattamento di indennità connessa alla
 nuova temporanea allocazione.
@@ -265,24 +265,24 @@ anche presso il luogo di prestazione fuori sede, il lavoratore dovrà
 osservare tutte le istruzioni e misure di sicurezza necessarie. In
 particolare:
 
-  - > deve porre ogni cura per evitare che ai dati possano accedere
-    > persone non autorizzate presenti nel luogo di prestazione fuori
-    > sede, anche guardando lo schermo o ascoltando chiamate e
-    > videochiamate di lavoro;
+  - deve porre ogni cura per evitare che ai dati possano accedere
+    persone non autorizzate presenti nel luogo di prestazione fuori
+    sede, anche guardando lo schermo o ascoltando chiamate e
+    videochiamate di lavoro;
 
-  - > deve procedere a bloccare l'elaboratore in dotazione in caso di
-    > allontanamento dalla postazione di lavoro, anche per un intervallo
-    > molto limitato di tempo;
+  - deve procedere a bloccare l'elaboratore in dotazione in caso di
+    allontanamento dalla postazione di lavoro, anche per un intervallo
+    molto limitato di tempo;
 
-  - > alla conclusione della prestazione lavorativa giornaliera è
-    > obbligatorio conservare e tutelare i documenti eventualmente
-    > stampati provvedendo alla loro eventuale distruzione solo una
-    > volta rientrato presso l'abituale sede di lavoro;
+  - alla conclusione della prestazione lavorativa giornaliera è
+    obbligatorio conservare e tutelare i documenti eventualmente
+    stampati provvedendo alla loro eventuale distruzione solo una
+    volta rientrato presso l'abituale sede di lavoro;
 
-  - > qualora, eccezionalmente, al termine del lavoro risulti necessario
-    > trattenere, presso il domicilio, materiale cartaceo contenente
-    > dati personali, lo stesso dovrà essere riposto in armadi,
-    > cassetti o altri contenitori muniti di serratura.
+  - qualora, eccezionalmente, al termine del lavoro risulti necessario
+    trattenere, presso il domicilio, materiale cartaceo contenente
+    dati personali, lo stesso dovrà essere riposto in armadi,
+    cassetti o altri contenitori muniti di serratura.
 
 **Art. 10 - Sanzioni**
 

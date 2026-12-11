@@ -151,6 +151,6 @@ controllo competente (Garante per la Protezione dei Dati Personali), ai
 sensi dell'art. 77 del Regolamento, qualora ritenga che il trattamento
 dei suoi Dati Personali sia contrario alla normativa in vigore.
 
-> Vectorlab SRL
+Vectorlab SRL
 
-> \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

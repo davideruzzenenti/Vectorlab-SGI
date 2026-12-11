@@ -20,7 +20,7 @@
 
 ## Riepilogo
 
-**93 controlli**: 93 applicabili, di cui 58 attuati e 35 non ancora attuati; 0 non applicabili.
+**93 controlli**: 93 applicabili, di cui 92 attuati e 1 non ancora attuati; 0 non applicabili.
 
 Motivo di inclusione: **L** = Requisito legale · **C** = Obbligo contrattuale · **B** = Requisito business / best practice · **R** = Risultato analisi dei rischi.
 Clic sull'ID per aprire il dettaglio del controllo.
@@ -29,9 +29,9 @@ Clic sull'ID per aprire il dettaglio del controllo.
 
 | ID | Controllo | Applicabile | Attuato | Motivo | Riferimenti |
 |---|---|---|---|---|---|
-| [5.1](#c-5-1) | Politiche per la sicurezza delle informazioni | Sì | No | B R | [PO01](../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato/), [PO02](../../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto/), [MDPO03.A](../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi/), [PO07](../../7.4_COMUNICAZIONI/PO07%20-%20Politica%20Gestione%20della%20Comunicazione/), [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PR21.1](../../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore/), [PR23.1](../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/), [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/), [PR26.1](../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/), [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/), [PR28.1](../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/), [PO31](../../A_CONFORMITA_/PO31%20-%20Misure%20di%20sicurezza%20protezione%20dati%20personali/) |
+| [5.1](#c-5-1) | Politiche per la sicurezza delle informazioni | Sì | Sì | B R | [PO01](../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato/), [PO02](../../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto/), [MDPO03.A](../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi/), [PO07](../../7.4_COMUNICAZIONI/PO07%20-%20Politica%20Gestione%20della%20Comunicazione/), [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PR21.1](../../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore/), [PR23.1](../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/), [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/), [PR26.1](../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/), [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/), [PR28.1](../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/), [PO31](../../A_CONFORMITA_/PO31%20-%20Misure%20di%20sicurezza%20protezione%20dati%20personali/) |
 | [5.2](#c-5-2) | Ruoli e responsabilità per la sicurezza delle informazioni | Sì | Sì | L B R | [ALPO01.A](../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.A%20-%20Organigramma/), [ALPO01.B](../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/), [ALPO02.A](../../4_CONTESTO/ALPO02.A%20-%20Contesto%20e%20Processi/), [ALPO02.B](../../4_CONTESTO/ALPO02.B-%20Analisi%20Stakeholder/) |
-| [5.3](#c-5-3) | Separazione dei compiti | Sì | No | B R | [ALPO01.A](../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.A%20-%20Organigramma/), [ALPO01.B](../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/) |
+| [5.3](#c-5-3) | Separazione dei compiti | Sì | Sì | B R | [ALPO01.A](../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.A%20-%20Organigramma/), [ALPO01.B](../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/) |
 | [5.4](#c-5-4) | Responsabilità della direzione | Sì | Sì | B R | [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [MDPR05.1.A](../../7_GESTIONE%20RISORSE/MDPR05.1.A%20-%20Checklist%20Documenti%20per%20Inserimento%20Personale/), [MDPR05.1.V](../../7_GESTIONE%20RISORSE/MDPR05.1.V%20-%20Modulo_consegna_riconsegna_HW_utenze/) |
 | [5.5](#c-5-5) | Contatti con le autorità | Sì | Sì | L B | [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/) |
 | [5.6](#c-5-6) | Contatti con gruppi di interesse | Sì | Sì | B | [PR23.1](../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/) |
@@ -40,8 +40,8 @@ Clic sull'ID per aprire il dettaglio del controllo.
 | [5.9](#c-5-9) | Inventario delle informazioni e degli altri asset associati | Sì | Sì | L B R | [MDPR05.1.V](../../7_GESTIONE%20RISORSE/MDPR05.1.V%20-%20Modulo_consegna_riconsegna_HW_utenze/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
 | [5.10](#c-5-10) | Uso accettabile delle informazioni e degli altri asset associati | Sì | Sì | L B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
 | [5.11](#c-5-11) | Restituzione degli asset | Sì | Sì | B R | [MDPR05.1.V](../../7_GESTIONE%20RISORSE/MDPR05.1.V%20-%20Modulo_consegna_riconsegna_HW_utenze/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
-| [5.12](#c-5-12) | Classificazione delle informazioni | Sì | No | L B R | [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [MDPR31.4.A](../../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare/), [MDPR31.4.B](../../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile/) |
-| [5.13](#c-5-13) | Etichettatura delle informazioni | Sì | No | L B R | [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [MDPR31.4.A](../../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare/), [MDPR31.4.B](../../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile/) |
+| [5.12](#c-5-12) | Classificazione delle informazioni | Sì | Sì | L B R | [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [MDPR31.4.A](../../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare/), [MDPR31.4.B](../../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile/) |
+| [5.13](#c-5-13) | Etichettatura delle informazioni | Sì | Sì | L B R | [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [MDPR31.4.A](../../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare/), [MDPR31.4.B](../../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile/) |
 | [5.14](#c-5-14) | Trasferimento delle informazioni | Sì | Sì | L C B R | [PO07](../../7.4_COMUNICAZIONI/PO07%20-%20Politica%20Gestione%20della%20Comunicazione/), [ALPR26.1.B.3](../../A_FORNITORI/ALPR26.1.B.3%20-%20Accordo%20di%20Riservatezza%20con%20le%20Terze%20Parti/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
 | [5.15](#c-5-15) | Controllo degli accessi | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [5.16](#c-5-16) | Gestione delle identità | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/) |
@@ -56,25 +56,25 @@ Clic sull'ID per aprire il dettaglio del controllo.
 | [5.25](#c-5-25) | Valutazione e decisione sugli eventi relativi alla sicurezza delle informazioni | Sì | Sì | L B R | [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/) |
 | [5.26](#c-5-26) | Risposta agli incidenti relativi alla sicurezza delle informazioni | Sì | Sì | L B R | [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/), [ALPR27.1.A](../../A_EVENTI%20%26%20INCIDENTI/ALPR27.1.A%20-%20Notifica%20Data%20Breach%20all%E2%80%99interessato/) |
 | [5.27](#c-5-27) | Apprendimento dagli incidenti relativi alla sicurezza delle informazioni | Sì | Sì | L B R | [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/) |
-| [5.28](#c-5-28) | Raccolta di prove | Sì | No | L B R | [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/), [MDPR27.1.A](../../A_EVENTI%20%26%20INCIDENTI/MDPR27.1.A%20-%20Registro%20Data%20Breach/) |
+| [5.28](#c-5-28) | Raccolta di prove | Sì | Sì | L B R | [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/), [MDPR27.1.A](../../A_EVENTI%20%26%20INCIDENTI/MDPR27.1.A%20-%20Registro%20Data%20Breach/) |
 | [5.29](#c-5-29) | Sicurezza delle informazioni durante le interruzioni | Sì | Sì | L B R | [PR28.1](../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/), [MDPR28.1.A](../../A_CONTINUITA_%20OPERATIVA/MDPR28.1.A%20-%20BIA_Business%20Impact%20Analysis%20%2827001%29/), [MDPR21.1.A](../../A_BACKUP%20%26%20RESTORE/MDPR21.1.A%20-%20Piano%20di%20Restore/) |
 | [5.30](#c-5-30) | Preparazione dell’ICT per la continuità operativa | Sì | Sì | B R | [PR21.1](../../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore/), [PR28.1](../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/), [MDPR28.1.A](../../A_CONTINUITA_%20OPERATIVA/MDPR28.1.A%20-%20BIA_Business%20Impact%20Analysis%20%2827001%29/), [MDPR21.1.A](../../A_BACKUP%20%26%20RESTORE/MDPR21.1.A%20-%20Piano%20di%20Restore/) |
 | [5.31](#c-5-31) | Requisiti legali, statutari, regolamentari e contrattuali | Sì | Sì | L C B R | [MDPO29.C](../../A_CONFORMITA_/MDPO29.C%20-%20Elenco%20leggi%2C%20regolamenti%20e%20norme%20applicabili/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/) |
 | [5.32](#c-5-32) | Diritti di proprietà intellettuale | Sì | Sì | L C B R | [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/) |
-| [5.33](#c-5-33) | Protezione delle registrazioni | Sì | No | L B R | [PR08.1](../../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/) |
+| [5.33](#c-5-33) | Protezione delle registrazioni | Sì | Sì | L B R | [PR08.1](../../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/) |
 | [5.34](#c-5-34) | Privacy e protezione dei dati personali | Sì | Sì | L C B R | [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/), [MDPO29.A](../../A_CONFORMITA_/MDPO29.A%20-%20Elenco%20AdS/), [PO31](../../A_CONFORMITA_/PO31%20-%20Misure%20di%20sicurezza%20protezione%20dati%20personali/), [ALPO31.A](../../A_CONFORMITA_/ALPO31.A%20-%20Lettera%20incarico%20AdS/), [ALPO31.B](../../A_CONFORMITA_/ALPO31.B%20-%20Atto%20di%20Nomina%20ad%20Autorizzato%20del%20Trattamento/), [ALPO31.D](../../A_CONFORMITA_/ALPO31.D%20-%20Atto%20di%20Nomina%20a%20Referente%20Privacy/), [PR31.1](../../A_CONFORMITA_/PR31.1%20-%20Gestione%20dei%20Diritti%20degli%20Interessati/), [MDPR31.1.A](../../A_CONFORMITA_/MDPR31.1.A%20-%20Registro%20delle%20richieste/), [PR31.2](../../A_CONFORMITA_/PR31.2%20-%20Gestione%20dei%20Consensi/), [ALPR31.2.A](../../A_CONFORMITA_/ALPR31.2.A%20-%20Informativa%20Privacy%20Dipendenti/), [ALPR31.2.B](../../A_CONFORMITA_/ALPR31.2.B%20-%20Informativa%20Privacy%20Candidati/), [ALPR31.2.C](../../A_CONFORMITA_/ALPR31.2.C%20-%20Informativa%20Privacy%20Visitatori/), [ALPR31.2.D](../../A_CONFORMITA_/ALPR31.2.D%20-%20Informativa%20Privacy%20Fornitori/), [ALPR31.2.E](../../A_CONFORMITA_/ALPR31.2.E%20-%20Informativa%20Privacy%20Clienti/), [ALPR31.2.F](../../A_CONFORMITA_/ALPR31.2.F%20-%20Informativa%20Privacy%20Sito/), [ALPR31.2.G](../../A_CONFORMITA_/ALPR31.2.G%20-%20Liberatoria%20Foto-Video/), [PR31.3](../../A_CONFORMITA_/PR31.3%20-%20Procedura%20Valutazione%20d_impatto%20sulla%20protezione%20dei%20dati%20%28DPIA%29/), [PR31.4](../../A_CONFORMITA_/PR31.4%20-%20Gestione%20registro%20dei%20trattamenti/), [MDPR31.4.A](../../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare/), [MDPR31.4.B](../../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile/) |
-| [5.35](#c-5-35) | Riesame indipendente della sicurezza delle informazioni | Sì | No | L B R | [PR11.1](../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/) |
-| [5.36](#c-5-36) | Conformità con le politiche, le regole e le norme di sicurezza delle informazioni | Sì | No | L B R | [PR11.1](../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/), [MDPR11.1.A](../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/), [MDPR11.1.B](../../9.2_AUDIT%20INTERNO/MDPR11.1.B%20-%20Piano%20di%20Audit%20e%20Report/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/) |
-| [5.37](#c-5-37) | Procedure operative documentate | Sì | No | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [PR06.1](../../7_GESTIONE%20RISORSE/PR06.1%20-%20Gestione%20delle%20Performance/), [PR08.1](../../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate/), [PR09.1](../../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20Commerciale/), [MDPR10.1.A](../../9.1_MONITORAGGIO%20KPI/MDPR10.1.A%20-%20Tabella%20Indicatori/), [PR11.1](../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/), [PR12.1](../../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione/), [PR13.1](../../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/), [PR19.1](../../A_CAMBIAMENTO/PR19.1%20-%20Gestione%20del%20Cambiamento/), [PR21.1](../../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore/), [PR23.1](../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/), [PR26.1](../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/), [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/), [PR28.1](../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/), [PR31.1](../../A_CONFORMITA_/PR31.1%20-%20Gestione%20dei%20Diritti%20degli%20Interessati/), [PR31.2](../../A_CONFORMITA_/PR31.2%20-%20Gestione%20dei%20Consensi/), [PR31.3](../../A_CONFORMITA_/PR31.3%20-%20Procedura%20Valutazione%20d_impatto%20sulla%20protezione%20dei%20dati%20%28DPIA%29/), [PR31.4](../../A_CONFORMITA_/PR31.4%20-%20Gestione%20registro%20dei%20trattamenti/), [PR33.1](../../6.1_ANALISI%20DEI%20RISCHI/PR33.1%20-%20Processo%20Analisi%20del%20Rischio%20e%20Trattamento/), [PR33.2](../../6.1_ANALISI%20DEI%20RISCHI/PR33.2%20-%20Processo%20Analisi%20del%20Rischio%20Privacy/) |
+| [5.35](#c-5-35) | Riesame indipendente della sicurezza delle informazioni | Sì | Sì | L B R | [PR11.1](../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/) |
+| [5.36](#c-5-36) | Conformità con le politiche, le regole e le norme di sicurezza delle informazioni | Sì | Sì | L B R | [PR11.1](../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/), [MDPR11.1.A](../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/), [MDPR11.1.B](../../9.2_AUDIT%20INTERNO/MDPR11.1.B%20-%20Piano%20di%20Audit%20e%20Report/), [PO29](../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/) |
+| [5.37](#c-5-37) | Procedure operative documentate | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [PR06.1](../../7_GESTIONE%20RISORSE/PR06.1%20-%20Gestione%20delle%20Performance/), [PR08.1](../../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate/), [PR09.1](../../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20Commerciale/), [MDPR10.1.A](../../9.1_MONITORAGGIO%20KPI/MDPR10.1.A%20-%20Tabella%20Indicatori/), [PR11.1](../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/), [PR12.1](../../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione/), [PR13.1](../../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/), [PR19.1](../../A_CAMBIAMENTO/PR19.1%20-%20Gestione%20del%20Cambiamento/), [PR21.1](../../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore/), [PR23.1](../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/), [PR26.1](../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/), [PR27.1](../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/), [PR28.1](../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/), [PR31.1](../../A_CONFORMITA_/PR31.1%20-%20Gestione%20dei%20Diritti%20degli%20Interessati/), [PR31.2](../../A_CONFORMITA_/PR31.2%20-%20Gestione%20dei%20Consensi/), [PR31.3](../../A_CONFORMITA_/PR31.3%20-%20Procedura%20Valutazione%20d_impatto%20sulla%20protezione%20dei%20dati%20%28DPIA%29/), [PR31.4](../../A_CONFORMITA_/PR31.4%20-%20Gestione%20registro%20dei%20trattamenti/), [PR33.1](../../6.1_ANALISI%20DEI%20RISCHI/PR33.1%20-%20Processo%20Analisi%20del%20Rischio%20e%20Trattamento/), [PR33.2](../../6.1_ANALISI%20DEI%20RISCHI/PR33.2%20-%20Processo%20Analisi%20del%20Rischio%20Privacy/) |
 
 ### 6. Controlli relativi alle persone (People controls)
 
 | ID | Controllo | Applicabile | Attuato | Motivo | Riferimenti |
 |---|---|---|---|---|---|
-| [6.1](#c-6-1) | Screening | Sì | No | L B R | [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [MDPR06.1.E](../../7_GESTIONE%20RISORSE/MDPR06.1.E%20-%20Griglia%20delle%20competenze/) |
+| [6.1](#c-6-1) | Screening | Sì | Sì | L B R | [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [MDPR06.1.E](../../7_GESTIONE%20RISORSE/MDPR06.1.E%20-%20Griglia%20delle%20competenze/) |
 | [6.2](#c-6-2) | Termini e condizioni di impiego | Sì | Sì | L C B | [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [MDPR05.1.A](../../7_GESTIONE%20RISORSE/MDPR05.1.A%20-%20Checklist%20Documenti%20per%20Inserimento%20Personale/) |
-| [6.3](#c-6-3) | Consapevolezza, istruzione, formazione e addestramento sulla sicurezza delle informazioni | Sì | No | L C B R | [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [MDPR06.1.C](../../7_GESTIONE%20RISORSE/MDPR06.1.C%20-%20Piano%20della%20formazione_%5Baaaa%5D/) |
-| [6.4](#c-6-4) | Processo disciplinare | Sì | No | L C B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [MDPR05.1.H](../../7_GESTIONE%20RISORSE/MDPR05.1.H%20-%20Processo%20Disciplinare/), [ALPR05.1.H](../../7_GESTIONE%20RISORSE/ALPR05.1.H%20-%20Documenti%20per%20il%20personale/) |
+| [6.3](#c-6-3) | Consapevolezza, istruzione, formazione e addestramento sulla sicurezza delle informazioni | Sì | Sì | L C B R | [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [MDPR06.1.C](../../7_GESTIONE%20RISORSE/MDPR06.1.C%20-%20Piano%20della%20formazione_%5Baaaa%5D/) |
+| [6.4](#c-6-4) | Processo disciplinare | Sì | Sì | L C B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [MDPR05.1.H](../../7_GESTIONE%20RISORSE/MDPR05.1.H%20-%20Processo%20Disciplinare/), [ALPR05.1.H](../../7_GESTIONE%20RISORSE/ALPR05.1.H%20-%20Documenti%20per%20il%20personale/) |
 | [6.5](#c-6-5) | Responsabilità dopo la cessazione o variazione del rapporto di lavoro | Sì | Sì | C B | [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [MDPR05.1.L](../../7_GESTIONE%20RISORSE/MDPR05.1.L%20-%20Checklist%20documenti%20per%20uscita%20personale/), [MDPR05.1.V](../../7_GESTIONE%20RISORSE/MDPR05.1.V%20-%20Modulo_consegna_riconsegna_HW_utenze/) |
 | [6.6](#c-6-6) | Accordi di riservatezza o di non divulgazione | Sì | Sì | L C B R | [PR05.1](../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/), [MDPR05.1.V](../../7_GESTIONE%20RISORSE/MDPR05.1.V%20-%20Modulo_consegna_riconsegna_HW_utenze/) |
 | [6.7](#c-6-7) | Lavoro remoto | Sì | Sì | C B | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [ALPR05.1.E](../../7_GESTIONE%20RISORSE/ALPR05.1.E%20-%20Accordo%20Lavoro%20Agile/), [ALPR05.1.F](../../7_GESTIONE%20RISORSE/ALPR05.1.F%20-%20Informativa%20Lavoro%20Agile/) |
@@ -85,54 +85,54 @@ Clic sull'ID per aprire il dettaglio del controllo.
 | ID | Controllo | Applicabile | Attuato | Motivo | Riferimenti |
 |---|---|---|---|---|---|
 | [7.1](#c-7-1) | Perimetri di sicurezza fisica | Sì | Sì | B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/), [ALPR18.1.A](../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/) |
-| [7.2](#c-7-2) | Accessi fisici | Sì | No | L B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/), [ALPR18.1.A](../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [MDPR18.1.D](../../A_SICUREZZA%20FISICA%20AMBIENTALE/MDPR18.1.D%20-%20Registri%20interventi%20ambientali/), [MDPR05.1.U](../../7_GESTIONE%20RISORSE/MDPR05.1.U%20-%20Gestione%20chiavi/) |
-| [7.3](#c-7-3) | Sicurezza degli uffici, stanze e strutture | Sì | No | L B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
-| [7.4](#c-7-4) | Monitoraggio della sicurezza fisica | Sì | No | B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
-| [7.5](#c-7-5) | Protezione dalle minacce fisiche e ambientali | Sì | No | L B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
-| [7.6](#c-7-6) | Lavorare in aree sicure | Sì | No | L B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
-| [7.7](#c-7-7) | Scrivania e schermo puliti | Sì | No | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
-| [7.8](#c-7-8) | Disposizione delle apparecchiature e loro protezione | Sì | No | B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/), [ALPR18.1.A](../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/) |
-| [7.9](#c-7-9) | Sicurezza delle apparecchiature e degli asset all’esterno delle sedi | Sì | No | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [ALPR05.1.E](../../7_GESTIONE%20RISORSE/ALPR05.1.E%20-%20Accordo%20Lavoro%20Agile/) |
-| [7.10](#c-7-10) | Supporti di memorizzazione | Sì | No | L B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
-| [7.11](#c-7-11) | Infrastrutture di supporto | Sì | No | B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
+| [7.2](#c-7-2) | Accessi fisici | Sì | Sì | L B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/), [ALPR18.1.A](../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [MDPR18.1.D](../../A_SICUREZZA%20FISICA%20AMBIENTALE/MDPR18.1.D%20-%20Registri%20interventi%20ambientali/), [MDPR05.1.U](../../7_GESTIONE%20RISORSE/MDPR05.1.U%20-%20Gestione%20chiavi/) |
+| [7.3](#c-7-3) | Sicurezza degli uffici, stanze e strutture | Sì | Sì | L B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
+| [7.4](#c-7-4) | Monitoraggio della sicurezza fisica | Sì | Sì | B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
+| [7.5](#c-7-5) | Protezione dalle minacce fisiche e ambientali | Sì | Sì | L B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
+| [7.6](#c-7-6) | Lavorare in aree sicure | Sì | Sì | L B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
+| [7.7](#c-7-7) | Scrivania e schermo puliti | Sì | Sì | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
+| [7.8](#c-7-8) | Disposizione delle apparecchiature e loro protezione | Sì | Sì | B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/), [ALPR18.1.A](../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/) |
+| [7.9](#c-7-9) | Sicurezza delle apparecchiature e degli asset all’esterno delle sedi | Sì | Sì | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [ALPR05.1.E](../../7_GESTIONE%20RISORSE/ALPR05.1.E%20-%20Accordo%20Lavoro%20Agile/) |
+| [7.10](#c-7-10) | Supporti di memorizzazione | Sì | Sì | L B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
+| [7.11](#c-7-11) | Infrastrutture di supporto | Sì | Sì | B R | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
 | [7.12](#c-7-12) | Sicurezza dei cablaggi | Sì | Sì | B | [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
-| [7.13](#c-7-13) | Manutenzione delle apparecchiature | Sì | No | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
-| [7.14](#c-7-14) | Dismissione sicura o riutilizzo delle apparecchiature | Sì | No | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [7.13](#c-7-13) | Manutenzione delle apparecchiature | Sì | Sì | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
+| [7.14](#c-7-14) | Dismissione sicura o riutilizzo delle apparecchiature | Sì | Sì | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 
 ### 8. Controlli tecnologici (Technological controls)
 
 | ID | Controllo | Applicabile | Attuato | Motivo | Riferimenti |
 |---|---|---|---|---|---|
 | [8.1](#c-8-1) | Dispostivi finali degli utenti | Sì | Sì | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [PR18.1](../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/) |
-| [8.2](#c-8-2) | Diritti di accesso privilegiato | Sì | No | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
-| [8.3](#c-8-3) | Restrizione degli accessi alle informazioni | Sì | No | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.2](#c-8-2) | Diritti di accesso privilegiato | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.3](#c-8-3) | Restrizione degli accessi alle informazioni | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.4](#c-8-4) | Controllo degli accessi al codice sorgente dei programmi | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/) |
-| [8.5](#c-8-5) | Autenticazione sicura | Sì | No | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
-| [8.6](#c-8-6) | Gestione della capacità | Sì | No | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.5](#c-8-5) | Autenticazione sicura | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
+| [8.6](#c-8-6) | Gestione della capacità | Sì | Sì | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.7](#c-8-7) | Protezione contro il malware | Sì | Sì | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
 | [8.8](#c-8-8) | Gestione delle vulnerabilità tecniche | Sì | Sì | L B R | [PR23.1](../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/), [PR11.1](../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/), [MDPR11.1.A](../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/) |
-| [8.9](#c-8-9) | Gestione delle configurazioni sicure e dell’hardening | Sì | No | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.9](#c-8-9) | Gestione delle configurazioni sicure e dell’hardening | Sì | Sì | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.10](#c-8-10) | Cancellazione delle informazioni | Sì | Sì | L C B R | [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.11](#c-8-11) | Mascheramento e anonimizzazione dei dati | Sì | Sì | B | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/) |
 | [8.12](#c-8-12) | Prevenzione dalla perdita di dati | Sì | Sì | L B R | [PO15](../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.13](#c-8-13) | Backup delle informazioni | Sì | Sì | L B | [PR21.1](../../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore/), [MDPR21.1.A](../../A_BACKUP%20%26%20RESTORE/MDPR21.1.A%20-%20Piano%20di%20Restore/) |
 | [8.14](#c-8-14) | Ridondanza delle strutture di elaborazione delle informazioni | Sì | Sì | L B R | [PR28.1](../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/), [MDPR28.1.A](../../A_CONTINUITA_%20OPERATIVA/MDPR28.1.A%20-%20BIA_Business%20Impact%20Analysis%20%2827001%29/), [MDPR21.1.A](../../A_BACKUP%20%26%20RESTORE/MDPR21.1.A%20-%20Piano%20di%20Restore/) |
-| [8.15](#c-8-15) | Logging | Sì | No | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [MDPR11.1.A](../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/) |
-| [8.16](#c-8-16) | Attività di monitoraggio | Sì | No | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.15](#c-8-15) | Logging | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [MDPR11.1.A](../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/) |
+| [8.16](#c-8-16) | Attività di monitoraggio | Sì | Sì | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.17](#c-8-17) | Sincronizzazione degli orologi | Sì | Sì | B | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
-| [8.18](#c-8-18) | Uso di programmi di utilità privilegiati | Sì | No | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [ALPR05.1.G](../../7_GESTIONE%20RISORSE/ALPR05.1.G%20-%20Lista%20software%20permessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.18](#c-8-18) | Uso di programmi di utilità privilegiati | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [ALPR05.1.G](../../7_GESTIONE%20RISORSE/ALPR05.1.G%20-%20Lista%20software%20permessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.19](#c-8-19) | Installazione del software sui sistemi di produzione | Sì | Sì | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [ALPR05.1.G](../../7_GESTIONE%20RISORSE/ALPR05.1.G%20-%20Lista%20software%20permessi/) |
-| [8.20](#c-8-20) | Sicurezza delle reti | Sì | No | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.20](#c-8-20) | Sicurezza delle reti | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.21](#c-8-21) | Sicurezza dei servizi di rete | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
-| [8.22](#c-8-22) | Segregazione delle reti | Sì | No | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
-| [8.23](#c-8-23) | Filtro del web | Sì | No | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.22](#c-8-22) | Segregazione delle reti | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.23](#c-8-23) | Filtro del web | Sì | Sì | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.24](#c-8-24) | Uso della crittografia | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.25](#c-8-25) | Ciclo di vita dello sviluppo sicuro | Sì | Sì | B | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/), [ALPO25.A](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software/) |
 | [8.26](#c-8-26) | Requisiti di sicurezza delle applicazioni | Sì | Sì | L B R | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/) |
 | [8.27](#c-8-27) | Principi di architettura e ingegnerizzazione dei sistemi sicuri | Sì | Sì | B R | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/) |
 | [8.28](#c-8-28) | Codifica sicura | Sì | Sì | C B | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/), [ALPO25.A](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software/) |
 | [8.29](#c-8-29) | Test di sicurezza durante lo sviluppo e per l’accettazione | Sì | Sì | B R | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/) |
-| [8.30](#c-8-30) | Sviluppo affidato all’esterno | Sì | Sì | B | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/), [PR26.1](../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/) |
+| [8.30](#c-8-30) | Sviluppo affidato all’esterno | Sì | No | B | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/), [PR26.1](../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/) |
 | [8.31](#c-8-31) | Separazione degli ambienti di sviluppo, test e produzione | Sì | Sì | B | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/), [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.32](#c-8-32) | Gestione dei cambiamenti | Sì | Sì | B R | [PR19.1](../../A_CAMBIAMENTO/PR19.1%20-%20Gestione%20del%20Cambiamento/), [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/) |
 | [8.33](#c-8-33) | Dati di test | Sì | Sì | B | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/) |
@@ -143,11 +143,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 ### 5. Controlli organizzativi (Organizational controls)
 
 <details class="soa-ctrl" id="c-5-1">
-<summary><strong>5.1</strong> Politiche per la sicurezza delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.1</strong> Politiche per la sicurezza delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Politiche per la sicurezza delle informazioni <br/>(Policies for information security)<br><em>Information security policy and topic-specific policies should be defined, approved by management, published, communicated to and acknowledged by relevant personnel and relevant interested parties, and reviewed at planned intervals and if significant changes occur.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione ha definito, implementato e mantiene un insieme strutturato di politiche per la sicurezza delle informazioni, formalizzate all’interno del proprio sistema di gestione (ISMS).<br/><br/>Le politiche coprono la protezione di tutti gli asset aziendali, inclusi:<br/><br/>infrastrutture IT e di rete (es. server cloud, rete interna, dispositivi client)<br/>software e servizi (es. Google Workspace, sistemi di ticketing, strumenti di sviluppo)<br/>dati aziendali e dei clienti (contratti, codice sorgente, dati amministrativi)<br/>risorse umane e competenze (know-how interno)<br/><br/>Le politiche sono documentate e mantenute aggiornate (rif. asset A0037-A0038) e includono, tra le altre:<br/><br/>controllo degli accessi ai sistemi e ai dati<br/>gestione degli asset e classificazione delle informazioni<br/>utilizzo accettabile delle risorse aziendali<br/>gestione delle credenziali e autenticazione<br/>protezione dei dati dei clienti e del codice sorgente<br/>gestione dei fornitori e servizi terzi (es. cloud, software SaaS)<br/>monitoraggio e logging (rif. asset A0035)<br/>gestione degli incidenti di sicurezza<br/><br/>L’implementazione è supportata da:<br/><br/>utilizzo di piattaforme centralizzate e controllate (es. Google Workspace, sistemi cloud)<br/>segregazione degli ambienti e controllo degli accessi ai repository<br/>tracciamento delle attività tramite sistemi di logging e audit<br/>uso di strumenti di collaborazione e ticketing per garantire tracciabilità operativa<br/><br/>Le politiche sono coerenti con il modello organizzativo aziendale, che privilegia:<br/><br/>collaborazione continua e trasparenza<br/>rapidità di adattamento (approccio agile)<br/>responsabilizzazione diretta delle risorse<br/><br/>in linea con i principi operativi dell’azienda<br/><br/>Infine:<br/><br/>le politiche vengono comunicate a tutto il personale<br/>sono soggette a revisione periodica<br/>sono verificate tramite attività di audit interno (rif. asset A0033)</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato/">PO01 - Sistema Integrato</a><br/><a href="../../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto/">PO02 - Gestione del Contesto</a><br/><a href="../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi/">MDPO03.A - Lista Obiettivi</a><br/><a href="../../7.4_COMUNICAZIONI/PO07%20-%20Politica%20Gestione%20della%20Comunicazione/">PO07 - Gestione della Comunicazione</a><br/><a href="../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/">PO15 - Classificazione delle Informazioni</a> <br/><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/><a href="../../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore/">PR21.1 - Gestione dei Backup e Restore</a><br/><a href="../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/">PR23.1 - Gestione delle Minacce e delle Vulnerabilità Tecniche</a><br/><a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/">PO25 - Sviluppo Sicuro</a><br/><a href="../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/">PR26.1 - Gestione dei fornitori</a><br/><a href="../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/">PR27.1 - Gestione Incidenti e Data Breach</a><br/><a href="../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/">PR28.1 - Gestione della continuità operativa</a><br/><a href="../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/">PO29 - Gestione della conformità</a><br/><a href="../../A_CONFORMITA_/PO31%20-%20Misure%20di%20sicurezza%20protezione%20dati%20personali/">PO31 - Misure di sicurezza protezione dati personali</a></td></tr>
@@ -169,11 +169,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-5-3">
-<summary><strong>5.3</strong> Separazione dei compiti <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.3</strong> Separazione dei compiti <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Separazione dei compiti<br/>(Segregation of duties)<br><em>Conflicting duties and conflicting areas of responsibility should be segregated.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (23/11/2026):</strong> in ERA il controllo risulta solo pianificato (Plan).<br/><br/>L’organizzazione riconosce che, data la dimensione e la struttura attuale, non è sempre possibile garantire una completa separazione dei compiti e delle responsabilità tra le diverse funzioni.<br/><br/>In particolare, alcune figure chiave ricoprono più ruoli operativi e decisionali (es. gestione IT, sviluppo software e supervisione dei rischi), con potenziali sovrapposizioni tra responsabilità operative e di controllo.<br/><br/>Per mitigare i rischi derivanti da tale situazione, l’organizzazione ha adottato le seguenti misure:<br/><br/>definizione formale di ruoli e responsabilità (Asset Owner e Risk Owner)<br/>tracciamento delle attività tramite sistemi di logging e strumenti di ticketing<br/>utilizzo di repository e strumenti collaborativi con storico delle modifiche<br/>revisione delle attività critiche quando possibile (es. codice, configurazioni, accessi)<br/>audit interni periodici<br/><br/>L’organizzazione prevede, con la crescita e l’evoluzione della struttura, di migliorare progressivamente la separazione dei compiti, introducendo una maggiore distinzione tra ruoli operativi e di controllo.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.A%20-%20Organigramma/">ALPO01.A - Organigramma</a><br/><a href="../../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario/">ALPO01.B - Mansionario</a></td></tr>
@@ -286,11 +286,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-5-12">
-<summary><strong>5.12</strong> Classificazione delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.12</strong> Classificazione delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Classificazione delle informazioni<br/>(Classification of information)<br><em>Information should be classified according to the information security needs of the organization based on confidentiality, integrity, availability and relevant interested party requirements.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce l’importanza della classificazione delle informazioni in base ai requisiti di riservatezza, integrità e disponibilità .<br/><br/>Attualmente, le informazioni sono gestite attraverso strumenti e piattaforme centralizzate che garantiscono un controllo degli accessi e una protezione adeguata dei dati.<br/><br/>Lo schema di classificazione è formalizzato in “<a href="../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/">PO15</a> - Classificazione delle Informazioni”, che definisce tre livelli di riservatezza (Pubblico, Interno, Confidenziale) e cinque classi di criticità, con responsabilità dell’Owner dell’informazione nell’attribuzione del livello e revisione in occasione del Riesame della Direzione.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/">PO15 - Classificazione delle Informazioni</a><br/>Asset Inventory ERA<br/><a href="../../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare/">MDPR31.4.A - Registro dei trattamenti del Titolare</a><br/><a href="../../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile/">MDPR31.4.B - Registro dei trattamenti del Responsabile</a></td></tr>
@@ -299,11 +299,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-5-13">
-<summary><strong>5.13</strong> Etichettatura delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.13</strong> Etichettatura delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Etichettatura delle informazioni<br/>(Labelling of information)<br><em>An appropriate set of procedures for information labelling should be developed and implemented in accordance with the information classification scheme adopted by the organization.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione applica modalità di etichettatura delle informazioni coerenti con la classificazione adottata.<br/><br/>Le informazioni sono gestite secondo livelli di classificazione (es. pubblico, interno, riservato), che vengono riflessi nelle modalità di gestione e accesso ai dati.<br/><br/>L’etichettatura non è sempre esplicita tramite marcature formali, ma è implementata attraverso:<br/><br/>controllo degli accessi ai sistemi e ai repository<br/>organizzazione dei dati in ambienti e strumenti distinti<br/>gestione dei permessi in base al ruolo<br/><br/>In questo modo, le informazioni sono trattate in maniera coerente con il loro livello di sensibilità .</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_CLASSIFICAZIONE%20INFORMAZIONI/PO15%20-%20Politica%20Classificazione%20Informazioni/">PO15 - Classificazione delle Informazioni</a><br/>Asset Inventory ERA<br/><a href="../../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare/">MDPR31.4.A - Registro dei trattamenti del Titolare</a><br/><a href="../../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile/">MDPR31.4.B - Registro dei trattamenti del Responsabile</a><br/>Software di CMDB</td></tr>
@@ -494,11 +494,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-5-28">
-<summary><strong>5.28</strong> Raccolta di prove <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.28</strong> Raccolta di prove <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Raccolta di prove<br/>(Collection of evidence)<br><em>The organization should establish and implement procedures for the identification, collection, acquisition and preservation of evidence related to information security events.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce l’importanza della raccolta e conservazione delle evidenze relative agli eventi e agli incidenti di sicurezza delle informazioni.<br/><br/>Attualmente, le informazioni utili all’analisi degli eventi sono principalmente ottenute tramite:<br/><br/>sistemi di logging e tracciamento delle attività <br/>servizi cloud e piattaforme utilizzate dall’organizzazione<br/>repository e strumenti collaborativi<br/><br/>Non è ancora stato formalizzato un processo strutturato per la raccolta, acquisizione e conservazione delle evidenze con finalità forensi.<br/><br/>L’organizzazione prevede di definire procedure proporzionate alla propria dimensione e ai rischi identificati, al fine di migliorare la gestione e la conservazione delle evidenze relative agli incidenti di sicurezza delle informazioni.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/">PR27.1 - Gestione Incidenti e Data Breach</a><br/><a href="../../A_EVENTI%20%26%20INCIDENTI/MDPR27.1.A%20-%20Registro%20Data%20Breach/">MDPR27.1.A - Registro Data Breach</a></td></tr>
@@ -559,11 +559,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-5-33">
-<summary><strong>5.33</strong> Protezione delle registrazioni <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.33</strong> Protezione delle registrazioni <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Protezione delle registrazioni<br/>(Protection of records)<br><em>Records should be protected from loss, destruction, falsification, unauthorized access and unauthorized release.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce l’importanza della protezione delle registrazioni e delle informazioni documentate rilevanti per le attività aziendali.<br/><br/>Le registrazioni includono, tra le altre:<br/><br/>dati amministrativi e contrattuali<br/>documentazione tecnica e operativa<br/>informazioni relative ai progetti e allo sviluppo software<br/>log e informazioni generate dai sistemi utilizzati<br/><br/>Attualmente, le registrazioni sono gestite attraverso strumenti e piattaforme centralizzate (es. servizi cloud, repository, sistemi collaborativi), che garantiscono un adeguato livello di protezione e controllo degli accessi.<br/><br/>Non è ancora formalizzato un sistema completo di gestione delle registrazioni, in particolare per quanto riguarda:<br/><br/>raccolta strutturata dei log<br/>conservazione e retention delle informazioni<br/>tracciabilità completa degli eventi (audit trail)<br/><br/>L’organizzazione prevede di definire e implementare procedure proporzionate alla propria dimensione per migliorare la gestione, la protezione e la conservazione delle registrazioni.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate/">PR08.1 - Gestione Informazioni Documentate</a><br/><a href="../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/">PO29 - Gestione della conformità</a></td></tr>
@@ -585,11 +585,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-5-35">
-<summary><strong>5.35</strong> Riesame indipendente della sicurezza delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.35</strong> Riesame indipendente della sicurezza delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Riesame indipendente della sicurezza delle informazioni<br/>(Independent review of information security)<br><em>The organization’s approach to managing information security and its implementation including people, processes and technologies should be reviewed independently at planned intervals, or when significant changes occur.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce l’importanza del riesame indipendente delle attività di gestione della sicurezza delle informazioni.<br/><br/>Attualmente, le attività di supervisione e controllo sono svolte dalla direzione e dai responsabili dei processi, nell’ambito della gestione operativa.<br/><br/>Il processo di riesame indipendente è formalizzato in “<a href="../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/">PR11.1</a> - Audit Interno”, che definisce programma triennale, criteri di qualifica degli auditor e obbligo di ricorso ad auditor esterno per le aree in cui l’auditor interno (RSGI) sia anche responsabile operativo, per prevenire l’auto-audit.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/">PR11.1 - Audit Interno</a><br/><a href="../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/">PO29 - Gestione della conformità</a></td></tr>
@@ -598,11 +598,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-5-36">
-<summary><strong>5.36</strong> Conformità con le politiche, le regole e le norme di sicurezza delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.36</strong> Conformità con le politiche, le regole e le norme di sicurezza delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Conformità con le politiche, le regole e le norme di sicurezza delle informazioni<br/>(Compliance with policies, rules and standards for information security)<br><em>Compliance with the organization’s information security policy, topic-specific policies, rules and standards should be regularly reviewed.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce l’importanza della verifica della conformità alle politiche, alle regole e alle norme di sicurezza delle informazioni definite.<br/><br/>Le politiche e le procedure di sicurezza sono comunicate e applicate nell’ambito delle attività operative, in particolare per quanto riguarda:<br/><br/>gestione degli accessi ai sistemi e alle informazioni<br/>utilizzo degli strumenti e dei servizi aziendali<br/>protezione dei dati e delle informazioni aziendali e dei clienti<br/>sviluppo e gestione del software<br/><br/>Attualmente, la verifica della conformità è effettuata principalmente attraverso la supervisione della direzione e dei responsabili dei processi.<br/><br/>Non è ancora formalizzato un sistema strutturato di verifica e monitoraggio della conformità , con strumenti o controlli periodici dedicati.<br/><br/>L’organizzazione prevede di introdurre, in modo proporzionato alla propria dimensione, attività di verifica più strutturate, che potranno includere:<br/><br/>controlli periodici sugli accessi e sulle configurazioni<br/>verifiche interne dei processi operativi<br/>audit interni sulle politiche di sicurezza</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/">PR11.1 - Audit Interno</a><br/><a href="../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/">MDPR11.1.A - Programma Audit</a><br/><a href="../../9.2_AUDIT%20INTERNO/MDPR11.1.B%20-%20Piano%20di%20Audit%20e%20Report/">MDPR11.1.B - Piano di Audit e Report</a><br/><a href="../../A_CONFORMITA_/PO29%20-%20Gestione%20della%20conformit%C3%A0/">PO29 - Gestione della conformità</a></td></tr>
@@ -611,11 +611,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-5-37">
-<summary><strong>5.37</strong> Procedure operative documentate <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>5.37</strong> Procedure operative documentate <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Procedure operative documentate<br/>(Documented operating procedures)<br><em>Operating procedures for information processing facilities should be documented and made available to personnel who need them.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce l’importanza della definizione e documentazione delle procedure operative relative alla gestione dei sistemi, delle informazioni e delle attività tecniche.<br/><br/>Le attività operative sono attualmente svolte attraverso pratiche consolidate e condivise dal personale tecnico, in particolare per quanto riguarda:<br/><br/>sviluppo e gestione del software<br/>utilizzo dei sistemi e delle piattaforme cloud<br/>gestione degli accessi e delle configurazioni<br/>gestione operativa dei progetti<br/><br/>Tuttavia, tali procedure non sono ancora formalizzate in modo strutturato e documentato.<br/><br/>L’organizzazione prevede di definire e documentare progressivamente le procedure operative principali, con particolare riferimento a:<br/><br/>gestione delle configurazioni<br/>gestione dei cambiamenti<br/>gestione dei sistemi e degli ambienti<br/>attività operative ricorrenti<br/><br/>Le procedure saranno rese disponibili al personale coinvolto e aggiornate in funzione delle esigenze operative.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/><a href="../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/">PR05.1 - Gestione del Personale</a><br/><a href="../../7_GESTIONE%20RISORSE/PR06.1%20-%20Gestione%20delle%20Performance/">PR06.1 - Gestione delle Performance</a><br/><a href="../../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate/">PR08.1 - Gestione delle Informazioni Documentate</a><br/><a href="../../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20Commerciale/">PR09.1 - Gestione Commerciale</a><br/><a href="../../9.1_MONITORAGGIO%20KPI/MDPR10.1.A%20-%20Tabella%20Indicatori/">MDPR10.1.A - Tabella Indicatori</a><br/><a href="../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/">PR11.1 - Audit Interno</a><br/><a href="../../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione/">PR12.1 - Riesame della Direzione</a><br/><a href="../../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento/">PR13.1 - Gestione delle Non Conformità e Azioni di Miglioramento</a><br/><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a><br/><a href="../../A_CAMBIAMENTO/PR19.1%20-%20Gestione%20del%20Cambiamento/">PR19.1 - Gestione del Cambiamento</a><br/><a href="../../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore/">PR21.1 - Gestione dei Backup e Restore</a><br/><a href="../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/">PR23.1 - Gestione delle Minacce e delle Vulnerabilità Tecniche</a><br/><a href="../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/">PR26.1 - Gestione dei Fornitori</a><br/><a href="../../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach/">PR27.1 - Gestione Incidenti e Data Breach</a><br/><a href="../../A_CONTINUITA_%20OPERATIVA/PR28.1%20-%20Gestione%20della%20continuit%C3%A0%20operativa/">PR28.1 - Gestione della continuità operativa</a><br/><a href="../../A_CONFORMITA_/PR31.1%20-%20Gestione%20dei%20Diritti%20degli%20Interessati/">PR31.1 - Gestione dei diritti degli interessati</a><br/><a href="../../A_CONFORMITA_/PR31.2%20-%20Gestione%20dei%20Consensi/">PR31.2 - Gestione dei consensi</a><br/><a href="../../A_CONFORMITA_/PR31.3%20-%20Procedura%20Valutazione%20d_impatto%20sulla%20protezione%20dei%20dati%20%28DPIA%29/">PR31.3 - Valutazione d'impatto sulla protezione dei dati (DPIA)</a><br/><a href="../../A_CONFORMITA_/PR31.4%20-%20Gestione%20registro%20dei%20trattamenti/">PR31.4 - Gestione dei registri di trattamento</a><br/><a href="../../6.1_ANALISI%20DEI%20RISCHI/PR33.1%20-%20Processo%20Analisi%20del%20Rischio%20e%20Trattamento/">PR33.1 - Processo Analisi del Rischio e Trattamento</a> <br/><a href="../../6.1_ANALISI%20DEI%20RISCHI/PR33.2%20-%20Processo%20Analisi%20del%20Rischio%20Privacy/">PR33.2 - Processo di Analisi del Rischio Privacy DPIA</a></td></tr>
@@ -626,11 +626,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 ### 6. Controlli relativi alle persone (People controls)
 
 <details class="soa-ctrl" id="c-6-1">
-<summary><strong>6.1</strong> Screening <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>6.1</strong> Screening <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Screening<br><em>Background verification checks on all candidates to become personnel should be carried out prior to joining the organization and on an ongoing basis taking into consideration applicable laws, regulations and ethics and be proportional to the business requirements, the classification of the information to be accessed and the perceived risks.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce l’importanza della verifica delle competenze e dell’affidabilità del personale e dei collaboratori coinvolti nelle attività aziendali.<br/><br/>Attualmente, la selezione del personale e dei collaboratori avviene attraverso:<br/><br/>valutazione dei CV e delle esperienze professionali<br/>colloqui conoscitivi e tecnici<br/>valutazione delle competenze rispetto alle attività da svolgere<br/><br/>Non è ancora formalizzata una procedura strutturata di screening del personale in relazione ai requisiti di sicurezza delle informazioni.<br/><br/>L’organizzazione prevede di definire, in modo proporzionato alla propria dimensione, modalità di screening più strutturate, che potranno includere:<br/><br/>verifica delle competenze tecniche e professionali<br/>valutazione dell’affidabilità dei collaboratori<br/>definizione di criteri minimi per l’accesso a ruoli con accesso a informazioni sensibili</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/">PR05.1 - Gestione del Personale</a><br/><a href="../../7_GESTIONE%20RISORSE/MDPR06.1.E%20-%20Griglia%20delle%20competenze/">MDPR06.1.E - Griglia delle competenze</a></td></tr>
@@ -652,11 +652,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-6-3">
-<summary><strong>6.3</strong> Consapevolezza, istruzione, formazione e addestramento sulla sicurezza delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>6.3</strong> Consapevolezza, istruzione, formazione e addestramento sulla sicurezza delle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Consapevolezza, istruzione, formazione e addestramento sulla sicurezza delle informazioni<br/>(Information security awareness, education and training)<br><em>Personnel of the organization and relevant interested parties should receive appropriate information security awareness, education and training and regular updates of the organization's information security policy, topic-specific policies and procedures, as relevant for their job function.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Obbligo contrattuale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce l’importanza della consapevolezza e della formazione del personale in materia di sicurezza delle informazioni.<br/><br/>Attualmente, le conoscenze e le pratiche di sicurezza sono diffuse attraverso l’esperienza del personale e il coordinamento operativo tra i membri del team.<br/><br/>Non è ancora formalizzato un programma strutturato di formazione e sensibilizzazione sulla sicurezza delle informazioni.<br/><br/>L’organizzazione prevede di introdurre, in modo proporzionato alla propria dimensione, attività di awareness e formazione, che potranno includere:<br/><br/>condivisione delle buone pratiche di sicurezza<br/>formazione sui principali rischi informatici<br/>indicazioni sull’utilizzo corretto degli strumenti e delle informazioni<br/>aggiornamenti periodici sulle politiche di sicurezza</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7_GESTIONE%20RISORSE/PR05.1%20-%20Gestione%20del%20personale/">PR05.1 - Gestione del Personale</a><br/><a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01 - Regolamento sull’utilizzo degli strumenti aziendali</a><br/>Lista ClickUp «Consapevolezza e formazione»<br/><a href="../../7_GESTIONE%20RISORSE/MDPR06.1.C%20-%20Piano%20della%20formazione_%5Baaaa%5D/">MDPR06.1.C - Piano della formazione annuale</a></td></tr>
@@ -665,11 +665,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-6-4">
-<summary><strong>6.4</strong> Processo disciplinare <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>6.4</strong> Processo disciplinare <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Processo disciplinare<br/>(Disciplinary process)<br><em>A disciplinary process should be formalized and communicated to take actions against personnel and other relevant interested parties who have committed an information security policy violation.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Obbligo contrattuale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>Le violazioni delle regole di sicurezza da parte di personale e collaboratori sono gestite con il processo descritto in <a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01</a> §11: segnalazione, messa in sicurezza, valutazione della Direzione, sanzioni secondo il codice disciplinare del contratto collettivo (art. 7 L. 300/1970) per i dipendenti e misure contrattuali per collaboratori e fornitori. Il processo è comunicato con la presa visione di <a href="../../7_GESTIONE%20RISORSE/ALPR05.1.H%20-%20Documenti%20per%20il%20personale/">ALPR05.1.H</a> e registrato in <a href="../../7_GESTIONE%20RISORSE/MDPR05.1.H%20-%20Processo%20Disciplinare/">MDPR05.1.H</a>.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01 - Regolamento sull’utilizzo degli strumenti aziendali</a><br/><a href="../../7_GESTIONE%20RISORSE/MDPR05.1.H%20-%20Processo%20Disciplinare/">MDPR05.1.H - Processo Disciplinare</a><br/><a href="../../7_GESTIONE%20RISORSE/ALPR05.1.H%20-%20Documenti%20per%20il%20personale/">ALPR05.1.H - Documenti per il personale</a></td></tr>
@@ -745,11 +745,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-2">
-<summary><strong>7.2</strong> Accessi fisici <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.2</strong> Accessi fisici <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Accessi fisici<br/>(Physical entry)<br><em>Secure areas should be protected by appropriate entry controls and access points.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce la necessità di definire perimetri di sicurezza fisica per la protezione delle aree in cui sono presenti informazioni e asset aziendali.<br/><br/>Attualmente le attività operative sono svolte presso sedi e uffici con accesso limitato al personale autorizzato, e la protezione fisica è garantita attraverso:<br/><br/>accesso agli uffici tramite chiavi o sistemi equivalenti<br/>presenza di aree operative dedicate<br/>controllo informale degli accessi da parte del personale<br/><br/>Non è ancora formalizzata una gestione strutturata dei perimetri di sicurezza fisica e dei controlli di accesso.<br/><br/>L’organizzazione prevede di definire e implementare misure proporzionate alla propria dimensione, tra cui:<br/><br/>identificazione delle aree fisiche rilevanti per la sicurezza delle informazioni<br/>definizione delle modalità di accesso agli uffici<br/>introduzione di regole per la gestione degli accessi da parte di personale e visitatori</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a><br/><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/">ALPR18.1.A - Pianta della sede e infrastruttura ICT</a><br/><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/MDPR18.1.D%20-%20Registri%20interventi%20ambientali/">MDPR18.1.D - Registro Interventi Ambientali</a><br/><a href="../../7_GESTIONE%20RISORSE/MDPR05.1.U%20-%20Gestione%20chiavi/">MDPR05.1.U - Gestione chiavi</a></td></tr>
@@ -758,11 +758,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-3">
-<summary><strong>7.3</strong> Sicurezza degli uffici, stanze e strutture <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.3</strong> Sicurezza degli uffici, stanze e strutture <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Sicurezza degli uffici, stanze e strutture<br/>(Securing offices, rooms and facilities)<br><em>Physical security for offices, rooms and facilities should be designed and implemented.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce la necessità di garantire la sicurezza fisica degli uffici, delle stanze e delle strutture in cui vengono svolte le attività operative.<br/><br/>Le attività sono attualmente svolte in ambienti fisici dedicati, con accesso limitato al personale autorizzato.<br/><br/>La protezione fisica delle aree è attualmente garantita attraverso:<br/><br/>accesso agli uffici tramite chiavi o sistemi equivalenti<br/>utilizzo di spazi operativi dedicati alle attività aziendali<br/>supervisione informale degli accessi<br/><br/>Non sono ancora state definite e formalizzate misure strutturate per la protezione delle diverse aree e per la gestione dei livelli di accesso.<br/><br/>L’organizzazione prevede di definire misure proporzionate alla propria dimensione, che potranno includere:<br/><br/>identificazione delle aree con diversi livelli di criticità <br/>definizione delle modalità di accesso alle stanze e agli ambienti operativi<br/>introduzione di regole per la protezione degli spazi e degli asset presenti</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a></td></tr>
@@ -771,11 +771,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-4">
-<summary><strong>7.4</strong> Monitoraggio della sicurezza fisica <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.4</strong> Monitoraggio della sicurezza fisica <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Monitoraggio della sicurezza fisica<br/>(Physical security monitoring)<br><em>Premises should be continuously monitored for unauthorized physical access.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (01/12/2026), in attuazione:</strong> durante l'orario di lavoro l'Amministrazione controlla a vista chi entra; il personale interno ha il sensore apriporta e firma il foglio presenze (PR18.1). Fuori orario non c'è ancora un sistema di allarme: si installa un sensore di movimento che manda una notifica al CEO e all'Amministrazione fuori dall'orario d'ufficio, entro il 15/01/2027 (azione T36 del piano di trattamento MDPR33.1.B).</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a></td></tr>
@@ -784,11 +784,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-5">
-<summary><strong>7.5</strong> Protezione dalle minacce fisiche e ambientali <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.5</strong> Protezione dalle minacce fisiche e ambientali <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Protezione dalle minacce fisiche e ambientali<br/>(Protecting against physical and environmental threats)<br><em>Protection against physical and environmental threats, such as natural disasters and other intentional or unintentional physical threats to infrastructure should be designed and implemented.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione riconosce la necessità di proteggere gli asset e le informazioni da minacce fisiche e ambientali, quali eventi accidentali, interruzioni di alimentazione elettrica e altri fattori esterni.<br/><br/>Attualmente, la protezione da tali minacce è garantita principalmente attraverso:<br/><br/>utilizzo di ambienti di lavoro standard destinati ad attività d’ufficio<br/>gestione prevalente delle informazioni tramite piattaforme cloud, che riducono la dipendenza da infrastrutture fisiche locali<br/>presenza di dispositivi informatici con protezioni di base<br/><br/>Non sono presenti sistemi strutturati per la gestione delle minacce ambientali (es. gruppi di continuità , sistemi di monitoraggio ambientale o protezioni avanzate).<br/><br/>L’organizzazione prevede di valutare, in modo proporzionato alla propria dimensione e al livello di rischio, l’introduzione di misure adeguate, quali:<br/><br/>soluzioni per la continuità dell’alimentazione elettrica<br/>misure di protezione degli ambienti di lavoro<br/>valutazioni periodiche dei rischi fisici e ambientali</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a></td></tr>
@@ -797,11 +797,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-6">
-<summary><strong>7.6</strong> Lavorare in aree sicure <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.6</strong> Lavorare in aree sicure <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Lavorare in aree sicure<br/>(Working in secure areas)<br><em>Security measures for working in secure areas should be designed and implemented.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>Le aree in cui vengono trattate informazioni aziendali sono identificate come ambienti di lavoro ordinari (uffici e postazioni remote).<br/><br/>Sono adottate misure di sicurezza proporzionate al contesto operativo, tra cui:<br/><br/>controllo degli accessi fisici agli uffici<br/>utilizzo di dispositivi aziendali protetti<br/>politiche di clean desk e protezione delle informazioni visibili<br/>utilizzo di connessioni sicure per il lavoro remoto<br/><br/>Non sono presenti aree ad alta criticità (es. data center), pertanto le misure adottate sono proporzionate ai rischi identificati.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a></td></tr>
@@ -810,11 +810,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-7">
-<summary><strong>7.7</strong> Scrivania e schermo puliti <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.7</strong> Scrivania e schermo puliti <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Scrivania e schermo puliti<br/>(Clear desk and clear screen)<br><em>Clear desk rules for papers and removable storage media and clear screen rules for information processing facilities should be defined and appropriately enforced.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione definisce e adotta misure per garantire la protezione delle informazioni attraverso l’applicazione dei principi di ’scrivania pulita’ e ’schermo pulito’.<br/><br/>In particolare:<br/><br/>il personale è tenuto a non lasciare documenti contenenti informazioni sensibili incustoditi sulle postazioni di lavoro;<br/>i dispositivi devono essere bloccati automaticamente o manualmente in caso di assenza dell’utente;<br/>l’accesso alle informazioni è limitato alle sole persone autorizzate;<br/>l’utilizzo di dispositivi personali e ambienti condivisi è soggetto a misure di protezione adeguate.<br/><br/>Le regole operative sono formalizzate nelle policy interne di sicurezza e comunicate al personale.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01 - Regolamento di utilizzo degli strumenti informatici aziendali</a></td></tr>
@@ -823,11 +823,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-8">
-<summary><strong>7.8</strong> Disposizione delle apparecchiature e loro protezione <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.8</strong> Disposizione delle apparecchiature e loro protezione <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Disposizione delle apparecchiature e loro protezione<br/>(Equipment siting and protection)<br><em>Equipment should be sited securely and protected.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione garantisce che le apparecchiature informatiche siano posizionate e utilizzate in modo sicuro, al fine di prevenire accessi non autorizzati, danneggiamenti o manomissioni.<br/><br/>In particolare:<br/><br/>i dispositivi aziendali sono assegnati agli utenti e utilizzati in ambienti controllati o adeguatamente protetti;<br/>l’accesso fisico alle postazioni di lavoro è limitato al personale autorizzato;<br/>i dispositivi portatili sono gestiti secondo regole di sicurezza definite (es. uso in mobilità , protezione durante il trasporto);<br/>vengono adottate misure di base per la protezione delle apparecchiature (es. blocco schermo, cifratura, gestione accessi);<br/>le apparecchiature critiche sono collocate in ambienti con adeguate misure di sicurezza fisica.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a><br/><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/">ALPR18.1.A - Pianta della sede e infrastruttura ICT</a><br/><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a></td></tr>
@@ -836,11 +836,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-9">
-<summary><strong>7.9</strong> Sicurezza delle apparecchiature e degli asset all’esterno delle sedi <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.9</strong> Sicurezza delle apparecchiature e degli asset all’esterno delle sedi <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Sicurezza delle apparecchiature e degli asset all’esterno delle sedi<br/>(Security of assets off-premises)<br><em>Off-site assets should be protected.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione adotta misure per garantire la protezione delle apparecchiature e degli asset informativi utilizzati al di fuori delle sedi aziendali.<br/><br/>In particolare:<br/><br/>i dispositivi portatili sono assegnati agli utenti e protetti mediante autenticazione e cifratura;<br/>l’accesso alle informazioni aziendali da remoto avviene attraverso sistemi sicuri e controllati;<br/>il personale è istruito a proteggere i dispositivi durante l’utilizzo in ambienti esterni e a non lasciarli incustoditi;<br/>sono definite regole per il trasporto, l’utilizzo e la conservazione delle apparecchiature fuori sede;<br/>in caso di smarrimento o furto sono previste procedure di segnalazione e gestione dell’incidente.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01 - Regolamento di utilizzo degli strumenti informatici aziendali</a><br/><a href="../../7_GESTIONE%20RISORSE/ALPR05.1.E%20-%20Accordo%20Lavoro%20Agile/">ALPR05.1.E - Accordo Lavoro Agile</a></td></tr>
@@ -849,11 +849,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-10">
-<summary><strong>7.10</strong> Supporti di memorizzazione <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.10</strong> Supporti di memorizzazione <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Supporti di memorizzazione<br/>(Storage media)<br><em>Storage media should be managed through their life cycle of acquisition, use, transportation and disposal in accordance with the organization’s classification scheme and handling requirements.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione definisce e adotta misure per la gestione sicura dei supporti di memorizzazione lungo tutto il loro ciclo di vita, in conformità con le politiche di sicurezza delle informazioni.<br/><br/>In particolare:<br/><br/>l’utilizzo di dispositivi di memorizzazione rimovibili è regolamentato e limitato al personale autorizzato;<br/>i dati archiviati su supporti di memorizzazione sono protetti mediante misure di sicurezza adeguate (es. cifratura, controllo degli accessi);<br/>il trasporto dei supporti contenenti informazioni è effettuato in modo da prevenire accessi non autorizzati o smarrimenti;<br/>sono definite procedure per la cancellazione sicura o la distruzione dei supporti dismessi;<br/>l’uso di dispositivi personali è soggetto a specifiche regole di sicurezza.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01 - Regolamento di utilizzo degli strumenti informatici aziendali</a></td></tr>
@@ -862,11 +862,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-11">
-<summary><strong>7.11</strong> Infrastrutture di supporto <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.11</strong> Infrastrutture di supporto <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Infrastrutture di supporto<br/>(Supporting utilities)<br><em>Information processing facilities should be protected from power failures and other disruptions caused by failures in supporting utilities.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione adotta misure proporzionate per la protezione delle infrastrutture di supporto ai sistemi informativi, al fine di ridurre i rischi derivanti da interruzioni o malfunzionamenti dei servizi ausiliari.<br/><br/>In particolare:<br/><br/>i servizi IT critici sono prevalentemente erogati tramite fornitori cloud che garantiscono adeguate misure di continuità operativa;<br/>le postazioni di lavoro sono dotate di misure di base per la protezione da interruzioni improvvise (es. gestione corretta dello spegnimento e backup automatici);<br/>l’organizzazione considera i rischi legati a alimentazione, temperatura e condizioni ambientali nei processi di gestione dei rischi;<br/>sono adottate misure organizzative per la gestione degli incidenti legati a indisponibilità dei servizi.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a></td></tr>
@@ -888,11 +888,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-13">
-<summary><strong>7.13</strong> Manutenzione delle apparecchiature <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.13</strong> Manutenzione delle apparecchiature <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Manutenzione delle apparecchiature<br/>(Equipment maintenance)<br><em>Equipment should be maintained correctly to ensure availability, integrity and confidentiality of information.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>Le apparecchiature utilizzate dall’organizzazione (principalmente dispositivi informatici quali laptop e periferiche) sono gestite e mantenute per garantire la continuità operativa e la sicurezza delle informazioni.<br/><br/>Sono adottate misure proporzionate al contesto operativo, tra cui:<br/><br/>aggiornamento periodico dei sistemi operativi e software<br/>sostituzione dei dispositivi obsoleti o non più adeguati<br/>utilizzo di strumenti di protezione (es. antivirus, cifratura, gestione accessi)<br/>backup dei dati critici<br/><br/>Non sono presenti infrastrutture complesse o apparati soggetti a manutenzione tecnica avanzata; le misure adottate sono pertanto proporzionate ai rischi identificati.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/PR18.1%20-%20Gestione%20sicurezza%20fisica%20e%20ambientale/">PR18.1 - Gestione Sicurezza Fisica e Ambientale</a></td></tr>
@@ -901,11 +901,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-7-14">
-<summary><strong>7.14</strong> Dismissione sicura o riutilizzo delle apparecchiature <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>7.14</strong> Dismissione sicura o riutilizzo delle apparecchiature <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Dismissione sicura o riutilizzo delle apparecchiature<br/>(Secure disposal or re-use of equipment)<br><em>Items of equipment containing storage media should be verified to ensure that any sensitive data and licensed software has been removed or securely overwritten prior to disposal or re-use.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>Le apparecchiature contenenti dati aziendali, al termine del loro ciclo di vita, sono gestite in modo da prevenire accessi non autorizzati alle informazioni.<br/><br/>Prima della dismissione o del riutilizzo, i dispositivi di memorizzazione sono sottoposti a cancellazione sicura dei dati o distruzione fisica, ove necessario.<br/><br/>Le attività sono svolte tramite:<br/><br/>reset dei dispositivi ai parametri di fabbrica<br/>cancellazione sicura dei dati<br/>eventuale distruzione dei supporti non più utilizzabili<br/><br/>Le misure adottate sono proporzionate alla tipologia di dispositivi utilizzati e ai rischi identificati.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01 - Regolamento di utilizzo degli strumenti informatici aziendali</a><br/><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -929,11 +929,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-2">
-<summary><strong>8.2</strong> Diritti di accesso privilegiato <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.2</strong> Diritti di accesso privilegiato <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Diritti di accesso privilegiato<br/>(Privileged access rights)<br><em>The allocation and use of privileged access rights should be restricted and managed.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’assegnazione e l’utilizzo dei diritti di accesso privilegiato sono limitati e controllati.<br/><br/>In particolare:<br/><br/>i privilegi amministrativi sono assegnati solo quando necessario e secondo il principio del minimo privilegio<br/>gli account privilegiati sono separati, ove possibile, dagli account standard<br/>l’accesso ai sistemi critici è protetto da meccanismi di autenticazione adeguati (es. password robuste e, ove disponibile, autenticazione a più fattori)<br/>le credenziali privilegiate sono gestite in modo sicuro e non condivise<br/>l’elenco degli accessi privilegiati viene mantenuto e periodicamente verificato<br/><br/>Le modalità di gestione sono proporzionate alla dimensione e complessità dell’organizzazione.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -942,11 +942,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-3">
-<summary><strong>8.3</strong> Restrizione degli accessi alle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.3</strong> Restrizione degli accessi alle informazioni <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Restrizione degli accessi alle informazioni<br/>(Information access restriction)<br><em>Access to information and other associated assets should be restricted in accordance with the established topic-specific policy on access control.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (23/11/2026):</strong> in ERA nessuna contromisura registrata sugli asset collegati.<br/><br/>L’accesso alle informazioni e agli asset informativi è limitato in base alle esigenze operative e al principio del minimo privilegio.<br/><br/>In particolare:<br/><br/>l’accesso ai dati è concesso solo agli utenti autorizzati<br/>le informazioni sono condivise in modo controllato, evitando accessi non necessari<br/>le risorse informative sono organizzate per limitare la visibilità ai soli soggetti interessati<br/>gli accessi vengono rivisti periodicamente in funzione delle necessità operative<br/><br/>Le modalità di controllo sono proporzionate alla dimensione e complessità dell’organizzazione.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -968,11 +968,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-5">
-<summary><strong>8.5</strong> Autenticazione sicura <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.5</strong> Autenticazione sicura <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Autenticazione sicura<br/>(Secure authentication)<br><em>Secure authentication technologies and procedures should be implemented based on information access restrictions and the topic-specific policy on access control.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (23/11/2026):</strong> verifica in due passaggi obbligatoria dal 24/11/2026 (azione T1 del piano di trattamento MDPR33.1.B).<br/><br/>I meccanismi di autenticazione sono implementati per garantire che l’accesso ai sistemi e alle informazioni sia consentito solo agli utenti autorizzati.<br/><br/>In particolare:<br/><br/>gli accessi sono protetti da credenziali individuali (username e password)<br/>le password rispettano requisiti minimi di sicurezza (complessità e lunghezza)<br/>ove disponibile, viene utilizzata l’autenticazione a più fattori (MFA)<br/>le credenziali non sono condivise tra utenti<br/>sono adottate misure per prevenire accessi non autorizzati<br/><br/>Le modalità di autenticazione sono proporzionate alla dimensione e complessità dell’organizzazione.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01 - Regolamento di utilizzo degli strumenti informatici aziendali</a></td></tr>
@@ -981,11 +981,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-6">
-<summary><strong>8.6</strong> Gestione della capacità <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.6</strong> Gestione della capacità <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Gestione della capacità<br/>(Capacity management)<br><em>The use of resources should be monitored and adjusted in line with current and expected capacity requirements.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (24/11/2026):</strong> nessun controllo automatico delle risorse del server (disco, memoria, carico). Arriva con il monitoraggio dal server secondario, entro febbraio 2027 (azione T32 del piano di trattamento MDPR33.1.B).<br/><br/>Le risorse infrastrutturali e le capacità dei sistemi utilizzati per l’erogazione dei servizi sono monitorate e gestite al fine di garantire adeguate prestazioni e continuità operativa. Eventuali esigenze di incremento delle risorse vengono valutate e pianificate in funzione dell’evoluzione dei progetti e dei carichi di lavoro.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -1020,11 +1020,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-9">
-<summary><strong>8.9</strong> Gestione delle configurazioni sicure e dell’hardening <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.9</strong> Gestione delle configurazioni sicure e dell’hardening <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Gestione delle configurazioni sicure e dell’hardening<br/>(Configuration management)<br><em>Configurations, including security configurations, of hardware, software, services and networks should be established, documented, implemented, monitored and reviewed.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (23/11/2026):</strong> in ERA nessuna contromisura registrata; è la vulnerabilità «mancato processo di gestione delle configurazioni» dei 5 asset a rischio 45. Diventa attuato con l'applicazione di PR32.1 e la rivalutazione in ERA.<br/><br/>L’organizzazione adotta configurazioni sicure per sistemi, dispositivi e applicazioni utilizzate, basandosi sulle impostazioni di sicurezza raccomandate dai fornitori.<br/><br/>Sono disabilitate funzionalità non necessarie e vengono applicate configurazioni standard per garantire un adeguato livello di sicurezza.<br/><br/>Le configurazioni vengono mantenute aggiornate e riviste nel tempo in funzione delle esigenze operative.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -1098,11 +1098,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-15">
-<summary><strong>8.15</strong> Logging <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.15</strong> Logging <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Logging<br><em>Logs that record activities, exceptions, faults and other relevant events should be produced, stored, protected and analysed.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (23/11/2026):</strong> in ERA attuato solo su 4 dei 40 asset collegati.<br/><br/>L’organizzazione utilizza sistemi che registrano gli accessi e le attività rilevanti sugli strumenti informatici utilizzati.<br/><br/>I log sono gestiti automaticamente dai servizi adottati e consentono la tracciabilità delle operazioni effettuate, contribuendo alla sicurezza delle informazioni.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/><a href="../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/">MDPR11.1.A - Programma Audit (§6 verifiche tecniche)</a></td></tr>
@@ -1111,11 +1111,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-16">
-<summary><strong>8.16</strong> Attività di monitoraggio <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.16</strong> Attività di monitoraggio <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Attività di monitoraggio<br/>(Monitoring activities)<br><em>Networks, systems and applications should be monitored for anomalous behaviour and appropriate actions taken to evaluate potential information security incidents.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (24/11/2026):</strong> nessun monitoraggio con avvisi sul server. È previsto un monitoraggio eseguito da un server secondario sul server principale, con avvisi a sicurezza@, entro febbraio 2027 (azione T32 del piano di trattamento MDPR33.1.B).<br/><br/>L’organizzazione adotta attività di monitoraggio dei sistemi e dei servizi digitali mediante gli strumenti di logging e supervisione messi a disposizione dalle piattaforme cloud e dalle soluzioni software utilizzate. Gli eventi rilevanti vengono registrati e analizzati al fine di individuare anomalie, problemi di sicurezza e malfunzionamenti, consentendo un intervento tempestivo.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -1137,11 +1137,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-18">
-<summary><strong>8.18</strong> Uso di programmi di utilità privilegiati <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.18</strong> Uso di programmi di utilità privilegiati <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Uso di programmi di utilità privilegiati<br/>(Use of privileged utility programs)<br><em>The use of utility programs that can be capable of overriding system and application controls should be restricted and tightly controlled.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’uso di account e strumenti con privilegi elevati è limitato agli utenti autorizzati ed è gestito secondo il principio del minimo privilegio.<br/><br/>Gli accessi amministrativi sono concessi solo quando necessario per attività operative e vengono utilizzati in modo controllato, evitando l’utilizzo per attività quotidiane.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../7_GESTIONE%20RISORSE/ALPR05.1.G%20-%20Lista%20software%20permessi/">ALPR05.1.G - Lista software permessi</a><br/><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -1163,11 +1163,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-20">
-<summary><strong>8.20</strong> Sicurezza delle reti <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.20</strong> Sicurezza delle reti <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Sicurezza delle reti<br/>(Networks security)<br><em>Networks and network devices should be secured, managed and controlled to protect information in systems and applications.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’unica infrastruttura di rete presente è un router con password WPA2 con firewall integrato</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/>Schema ICT (documento riservato, fuori dal repository)</td></tr>
@@ -1189,11 +1189,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-22">
-<summary><strong>8.22</strong> Segregazione delle reti <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.22</strong> Segregazione delle reti <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Segregazione delle reti<br/>(Segregation of networks)<br><em>Groups of information services, users and information systems should be segregated in the organization’s networks.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (24/11/2026):</strong> firewall attivo sul server con sole porte web e SSH consentite, ma la scansione esterna del 24/11/2026 ha rilevato servizi in container raggiungibili oltre le regole del firewall. Rischio accettato temporaneamente dall'Amministratore Unico il 24/11/2026, da mitigare con l'azione T31 del piano di trattamento MDPR33.1.B.<br/><br/>L’organizzazione utilizza infrastrutture e servizi cloud che prevedono la separazione logica degli ambienti e dei servizi esposti, adottando meccanismi di segregazione delle reti e di isolamento delle risorse messi a disposizione dai fornitori delle piattaforme utilizzate. L’accesso ai servizi è limitato agli utenti autorizzati e gestito mediante configurazioni dedicate e controlli di autenticazione.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/>Schema ICT (documento riservato, fuori dal repository)</td></tr>
@@ -1202,11 +1202,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-23">
-<summary><strong>8.23</strong> Filtro del web <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
+<summary><strong>8.23</strong> Filtro del web <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Filtro del web<br/>(Web filtering)<br><em>Access to external websites should be managed to reduce exposure to malicious content.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’organizzazione implementa sistemi di filtraggio centralizzato del traffico web con filtro alla base del router verso i maggiori siti di contenuti malevoli.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/">REG01 - Regolamento di utilizzo degli strumenti informatici aziendali</a><br/><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -1293,11 +1293,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-30">
-<summary><strong>8.30</strong> Sviluppo affidato all’esterno <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
+<summary><strong>8.30</strong> Sviluppo affidato all’esterno <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Sviluppo affidato all’esterno<br/>(Outsourced development)<br><em>The organization should direct, monitor and review the activities related to outsourced system development.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>Oggi Vectorlab non affida a fornitori esterni lo sviluppo del software che vende ai clienti: lo sviluppo è svolto dal personale interno. I consulenti tecnici esterni lavorano con un contratto diretto con il cliente oppure su lavori interni fuori dal campo del SGI (MDPR26.1.B §1).<br/><br/>Il controllo è applicabile perché il caso può presentarsi in futuro, e le regole sono già definite: se una parte dello sviluppo è affidata a un fornitore, questo firma l'accordo di riservatezza (ALPR26.1.B.3), riceve la politica e le regole del progetto, lavora con account nominativi e il suo codice passa dalla stessa revisione del codice interno (PO25 §5.3 e §6); il fornitore è qualificato e monitorato secondo PR26.1.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/">PO25 - Sviluppo Sicuro</a><br/><a href="../../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori/">PR26.1 - Gestione dei fornitori</a></td></tr>

@@ -52,11 +52,11 @@ paragrafi seguenti.
 
 ### 1.3 Riferimenti e Allegati
 
-> [MDPO07.A](MDPO07.A%20-%20Piano%20della%20Comunicazione.md) – Piano della Comunicazione
+[MDPO07.A](MDPO07.A%20-%20Piano%20della%20Comunicazione.md) – Piano della Comunicazione
 
-> [PO01](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md) - Politica del sistema di gestione integrato
+[PO01](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md) - Politica del sistema di gestione integrato
 
-> [REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento sull’utilizzo degli strumenti aziendali.
+[REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento sull’utilizzo degli strumenti aziendali.
 
 ### 1.4 Definizioni, Acronimi, Abbreviazioni
 
@@ -77,9 +77,9 @@ che la presente Politica sia correttamente applicata.
 
 I responsabili dell’attuazione della presente politica sono:
 
-  - > Direzione;
+  - Direzione;
 
-  - > Responsabile Tecnico (CTO);
+  - Responsabile Tecnico (CTO);
 
 ### 1.6 Violazione della Politica
 
@@ -125,18 +125,18 @@ procedure.
 
 Elementi essenziali per le comunicazioni sia interne che esterne sono:
 
-  - > cosa comunicare;
+  - cosa comunicare;
 
-  - > chi deve comunicare;
+  - chi deve comunicare;
 
-  - > con chi comunicare;
+  - con chi comunicare;
 
-  - > come comunicare;
+  - come comunicare;
 
-  - > quando comunicare;
+  - quando comunicare;
 
-  - > i processi attraverso i quali deve essere effettuata la
-    > comunicazione.
+  - i processi attraverso i quali deve essere effettuata la
+    comunicazione.
 
 ### 2.1 Cosa comunicare
 
@@ -151,27 +151,27 @@ aziendali che prevedono fasi di comunicazione.
 I principali argomenti di comunicazione riguardano, elenco indicativo e
 non esaustivo:
 
-  - > politica aziendale del sistema integrato
+  - politica aziendale del sistema integrato
 
-  - > politiche e procedure inerenti all’implementazione, la gestione ed
-    > il mantenimento del SGI
+  - politiche e procedure inerenti all’implementazione, la gestione ed
+    il mantenimento del SGI
 
-  - > obiettivi e programmi aziendali
+  - obiettivi e programmi aziendali
 
-  - > le potenziali conseguenze di scostamenti dalle politiche e
-    > procedure operative specificate
+  - le potenziali conseguenze di scostamenti dalle politiche e
+    procedure operative specificate
 
-  - > le situazioni non conformi e le azioni correttive
+  - le situazioni non conformi e le azioni correttive
 
-  - > le situazioni di pericolo e di emergenza
+  - le situazioni di pericolo e di emergenza
 
-  - > vulnerabilità e rischi rilevati
+  - vulnerabilità e rischi rilevati
 
-  - > gestione degli incidenti e data breach
+  - gestione degli incidenti e data breach
 
-  - > marketing
+  - marketing
 
-  - > ecc.
+  - ecc.
 
 ### 2.2 Autorizzati
 
@@ -235,25 +235,25 @@ scelta dei mezzi di comunicazione più efficaci tra quelli disponibili
 viene effettuata da chi è responsabile della specifica comunicazione e
 può includere:
 
-  - > incontri plenari di tutti i lavoratori;
+  - incontri plenari di tutti i lavoratori;
 
-  - > riunioni di settore;
+  - riunioni di settore;
 
-  - > messaggi e lettere personali ai lavoratori;
+  - messaggi e lettere personali ai lavoratori;
 
-  - > bollettini interni;
+  - bollettini interni;
 
-  - > mezzi audiovisivi ed elettronici, come la posta elettronica ed i
-    > siti web;
+  - mezzi audiovisivi ed elettronici, come la posta elettronica ed i
+    siti web;
 
-  - > comunicazioni nei luoghi di lavoro a cura dei responsabili;
+  - comunicazioni nei luoghi di lavoro a cura dei responsabili;
 
-  - > inchieste tra il personale e suggerimenti da parte dei dipendenti;
+  - inchieste tra il personale e suggerimenti da parte dei dipendenti;
 
-  - > survey atte a monitorare eventuali esperienze negative o di
-    > disagio;
+  - survey atte a monitorare eventuali esperienze negative o di
+    disagio;
 
-  - > utilizzo di brochure, poster, manifesti.
+  - utilizzo di brochure, poster, manifesti.
 
 #### 2.4.2 Comunicazione esterna
 
@@ -264,25 +264,25 @@ ecc.
 L’organizzazione può utilizzare diversi mezzi per comunicare o per
 rispondere alle richieste delle parti, tra cui:
 
-  - > lettere;
+  - lettere;
 
-  - > telefono, fax e posta elettronica;
+  - telefono, fax e posta elettronica;
 
-  - > bollettini della società;
+  - bollettini della società;
 
-  - > attività di help desk;
+  - attività di help desk;
 
-  - > trasmissione della documentazione relativa al sistema di gestione
-    > integrato;
+  - trasmissione della documentazione relativa al sistema di gestione
+    integrato;
 
-  - > partecipazione a convegni, conferenze, riunioni pubbliche;
+  - partecipazione a convegni, conferenze, riunioni pubbliche;
 
-  - > partecipazione a incontri tecnici o politici con le
-    > amministrazioni o gli organismi di controllo;
+  - partecipazione a incontri tecnici o politici con le
+    amministrazioni o gli organismi di controllo;
 
-  - > incontri formali o informali con fornitori, partner, clienti, ecc.
+  - incontri formali o informali con fornitori, partner, clienti, ecc.
 
-  - > pubblicazioni periodiche sui social media e sul sito aziendale.
+  - pubblicazioni periodiche sui social media e sul sito aziendale.
 
 #### 2.4.3 Social Network
 
@@ -351,56 +351,56 @@ l’interno e da/verso l’esterno. In particolare, nel documento
 “*[MDPO07.A](MDPO07.A%20-%20Piano%20della%20Comunicazione.md) – Piano della Comunicazione*” sono stati identificati i
 seguenti processi:
 
-  - > comunicazione interna:
+  - comunicazione interna:
 
-      - > comunicazione ruolo e responsabilità
+      - comunicazione ruolo e responsabilità
 
-      - > consegna documentazione di sistema
+      - consegna documentazione di sistema
 
-      - > aggiornamento documentazione di sistema
+      - aggiornamento documentazione di sistema
 
-      - > piani di BC
+      - piani di BC
 
-      - > asset e accessi
+      - asset e accessi
 
-      - > incidenti/problemi IT
+      - incidenti/problemi IT
 
-      - > data breach
+      - data breach
 
-      - > ecc.
+      - ecc.
 
-  - > comunicazione esterna:
+  - comunicazione esterna:
 
-      - > offerte/ordini/fatturazione
+      - offerte/ordini/fatturazione
 
-      - > documenti del sistema SGI o parti di essi
+      - documenti del sistema SGI o parti di essi
 
-      - > documentazione tecnica
+      - documentazione tecnica
 
-      - > monitoraggio SLA
+      - monitoraggio SLA
 
-      - > richiesta per visita ispettiva per mantenimento certificazione
+      - richiesta per visita ispettiva per mantenimento certificazione
 
-      - > data breach
+      - data breach
 
-      - > help desk
+      - help desk
 
-      - > ecc.
+      - ecc.
 
 Per ciascuno dei processi presi in esame sono stati indicati i seguenti
 elementi:
 
-  - > responsabile della comunicazione
+  - responsabile della comunicazione
 
-  - > destinatario
+  - destinatario
 
-  - > tematica oggetto della comunicazione
+  - tematica oggetto della comunicazione
 
-  - > tipo di comunicazione (interna/esterna)
+  - tipo di comunicazione (interna/esterna)
 
-  - > metodo
+  - metodo
 
-  - > frequenza
+  - frequenza
 
-  - > eventuale indicazione delle informazioni documentate di
-    > riferimento.
+  - eventuale indicazione delle informazioni documentate di
+    riferimento.

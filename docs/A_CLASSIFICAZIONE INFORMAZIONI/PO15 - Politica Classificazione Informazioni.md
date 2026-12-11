@@ -57,55 +57,55 @@ dovere di agire in conformità con quanto definito in questo documento.
 
 #  Riferimenti e Allegati
 
-> [MDPO15.A](MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) - Data Retention
+[MDPO15.A](MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) - Data Retention
 
-> [MDPR31.4.A](../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare.md) - Registro dei Trattamenti del Titolare
+[MDPR31.4.A](../A_CONFORMITA_/MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare.md) - Registro dei Trattamenti del Titolare
 
-> [MDPR31.4.B](../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile.md) - Registro dei Trattamenti del Responsabile
+[MDPR31.4.B](../A_CONFORMITA_/MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile.md) - Registro dei Trattamenti del Responsabile
 
-> [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) - Gestione degli Accessi
+[PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) - Gestione degli Accessi
 
-> [PR32.1](../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT.md) - Gestione delle Configurazioni e dell'Infrastruttura IT
+[PR32.1](../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT.md) - Gestione delle Configurazioni e dell'Infrastruttura IT
 
-> [PO31](../A_CONFORMITA_/PO31%20-%20Misure%20di%20sicurezza%20protezione%20dati%20personali.md) - Misure di sicurezza protezione dati personali
+[PO31](../A_CONFORMITA_/PO31%20-%20Misure%20di%20sicurezza%20protezione%20dati%20personali.md) - Misure di sicurezza protezione dati personali
 
-> [PR32.1](../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT.md) - Gestione delle Configurazioni e dell'Infrastruttura IT
+[PR32.1](../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT.md) - Gestione delle Configurazioni e dell'Infrastruttura IT
 
-> [PR33.1](../6.1_ANALISI%20DEI%20RISCHI/PR33.1%20-%20Processo%20Analisi%20del%20Rischio%20e%20Trattamento.md) - Processo Analisi del Rischio e Trattamento
+[PR33.1](../6.1_ANALISI%20DEI%20RISCHI/PR33.1%20-%20Processo%20Analisi%20del%20Rischio%20e%20Trattamento.md) - Processo Analisi del Rischio e Trattamento
 
-> *[REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento sull’utilizzo degli strumenti aziendali*
+*[REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento sull’utilizzo degli strumenti aziendali*
 
-> SOA - Statement of Applicability - Dichiarazione di Applicabilità.
+SOA - Statement of Applicability - Dichiarazione di Applicabilità.
 
 # Definizioni, Acronimi, Abbreviazioni
 
-> Anonimizzazione - Operazione di de-identificazione mirata a
-> trasformare irreversibilmente i dati personali in dati anonimi
+Anonimizzazione - Operazione di de-identificazione mirata a
+trasformare irreversibilmente i dati personali in dati anonimi
 
-> CDA – Funzioni dell'organo di amministrazione, esercitate dall'Amministratore Unico (società a socio unico e amministratore unico)
+CDA – Funzioni dell'organo di amministrazione, esercitate dall'Amministratore Unico (società a socio unico e amministratore unico)
 
-> DLP – Data Loss Prevention
+DLP – Data Loss Prevention
 
-> GDPR - General Data Protection Regulation
+GDPR - General Data Protection Regulation
 
-> Informazioni sensibili - Informazioni che devono essere protette
-> dall’indisponibilità, dall'accesso non autorizzato, dalla modifica o
-> dalla divulgazione pubblica a causa di potenziali effetti negativi su
-> un individuo, un'organizzazione, la sicurezza nazionale o la sicurezza
-> pubblica
+Informazioni sensibili - Informazioni che devono essere protette
+dall’indisponibilità, dall'accesso non autorizzato, dalla modifica o
+dalla divulgazione pubblica a causa di potenziali effetti negativi su
+un individuo, un'organizzazione, la sicurezza nazionale o la sicurezza
+pubblica
 
-> NDA – Non Disclosure Agreement
+NDA – Non Disclosure Agreement
 
-> Pseudonimizzazione – Tecnica di sicurezza reversibile per la quale i
-> dati direttamente identificativi, come cognome e nome, vengono
-> sostituiti con dati indirettamente identificativi (alias, numero di
-> classificazione, ecc.)
+Pseudonimizzazione – Tecnica di sicurezza reversibile per la quale i
+dati direttamente identificativi, come cognome e nome, vengono
+sostituiti con dati indirettamente identificativi (alias, numero di
+classificazione, ecc.)
 
-> RID - Riservatezza, Integrità, Disponibilità
+RID - Riservatezza, Integrità, Disponibilità
 
-> RSGI - Responsabile del Sistema di Gestione Integrato
+RSGI - Responsabile del Sistema di Gestione Integrato
 
-> SGI - Sistema di Gestione Integrato.
+SGI - Sistema di Gestione Integrato.
 
 # Responsabilità
 

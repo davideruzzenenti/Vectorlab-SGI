@@ -125,23 +125,23 @@ principale al Committente.
 **Art. 8** Il Fornitore dichiara e garantisce che attualmente e per
 tutta la durata del Contratto:
 
-  - > possiede e possiederà i requisiti tecnici, le necessarie
-    > conoscenze e risorse adeguate per eseguire le attività previste
-    > dal Contratto;
+  - possiede e possiederà i requisiti tecnici, le necessarie
+    conoscenze e risorse adeguate per eseguire le attività previste
+    dal Contratto;
 
-  - > possiede e possiederà tutte le autorizzazioni eventualmente
-    > necessarie per l'esecuzione delle prestazioni;
+  - possiede e possiederà tutte le autorizzazioni eventualmente
+    necessarie per l'esecuzione delle prestazioni;
 
-  - > che ha ed avrà adeguata copertura assicurativa per la
-    > responsabilità civile professionale;
+  - che ha ed avrà adeguata copertura assicurativa per la
+    responsabilità civile professionale;
 
-  - > applicherà i requisiti di sicurezza eventualmente previsti dal
-    > Contratto e dagli Allegati (incluse esemplificativamente le
-    > eventuali Condizioni particolari di fornitura) e sarà parte attiva
-    > nel Sistema di Gestione della Sicurezza delle Informazioni e
-    > Protezione dei dati personali secondo quanto declinato in
-    > “[ALPR26.1.A](ALPR26.1.A%20-%20Comunicazione%20e%20requisiti%20di%20sicurezza%20per%20i%20fornitori.md) - Comunicazione e requisiti di sicurezza per i
-    > fornitori” allegata al Contratto.
+  - applicherà i requisiti di sicurezza eventualmente previsti dal
+    Contratto e dagli Allegati (incluse esemplificativamente le
+    eventuali Condizioni particolari di fornitura) e sarà parte attiva
+    nel Sistema di Gestione della Sicurezza delle Informazioni e
+    Protezione dei dati personali secondo quanto declinato in
+    “[ALPR26.1.A](ALPR26.1.A%20-%20Comunicazione%20e%20requisiti%20di%20sicurezza%20per%20i%20fornitori.md) - Comunicazione e requisiti di sicurezza per i
+    fornitori” allegata al Contratto.
 
 Il Fornitore si impegna a fornire al Committente la seguente
 documentazione: […]
@@ -172,25 +172,25 @@ essenziale per lo svolgimento delle prestazioni e quindi per la
 realizzazione del Progetto sopra indicato, nel rispetto dei tempi e
 delle condizioni concordati:
 
-  - > disponibilità a partecipare a riunioni di analisi e di Progetto
-    > con il Committente, con l’eventuale Committente principale e con
-    > altri fornitori coinvolti nel Progetto;
+  - disponibilità a partecipare a riunioni di analisi e di Progetto
+    con il Committente, con l’eventuale Committente principale e con
+    altri fornitori coinvolti nel Progetto;
 
-  - > completa fornitura di documenti, testi, contenuti multimediali e
-    > informazioni sorgenti nel formato eventualmente indicato nel
-    > Progetto;
+  - completa fornitura di documenti, testi, contenuti multimediali e
+    informazioni sorgenti nel formato eventualmente indicato nel
+    Progetto;
 
-  - > fornitura di tutto il materiale hardware e software necessario per
-    > la fornitura delle prestazioni per integrazione, prove e test per
-    > tutta la durata richiesta dal Progetto;
+  - fornitura di tutto il materiale hardware e software necessario per
+    la fornitura delle prestazioni per integrazione, prove e test per
+    tutta la durata richiesta dal Progetto;
 
-  - > comunicazione tempestiva di ogni situazione rilevante che possa
-    > incidere sull’espletamento della prestazione che dovesse emergere
-    > nel corso del Progetto. Questo non implica alcun impegno del
-    > Fornitore allo svolgimento di ulteriori attività necessarie in
-    > conseguenza di variazioni o modifiche del Progetto a ciò
-    > conseguenti. Tali ulteriori eventuali attività dovranno essere
-    > esaminate, concordate ed eventualmente quotate a parte.
+  - comunicazione tempestiva di ogni situazione rilevante che possa
+    incidere sull’espletamento della prestazione che dovesse emergere
+    nel corso del Progetto. Questo non implica alcun impegno del
+    Fornitore allo svolgimento di ulteriori attività necessarie in
+    conseguenza di variazioni o modifiche del Progetto a ciò
+    conseguenti. Tali ulteriori eventuali attività dovranno essere
+    esaminate, concordate ed eventualmente quotate a parte.
 
 **Art. 12** Il Fornitore si impegna a mantenere - ed a far sì che i suoi
 collaboratori ed ausiliari mantengano - la più assoluta riservatezza e

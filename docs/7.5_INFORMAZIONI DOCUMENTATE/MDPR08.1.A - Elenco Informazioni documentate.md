@@ -1,6 +1,6 @@
 # MDPR08.1.A - Elenco Informazioni documentate
 
-Elenco generato automaticamente dal repository del Sistema di Gestione Integrato (script `tools/genera_elenco.py`, PR08.1 §2.9). Ultima generazione: 10/12/2026.
+Elenco generato automaticamente dal repository del Sistema di Gestione Integrato (script `tools/genera_elenco.py`, PR08.1 §2.9). Ultima generazione: 11/12/2026.
 
 Per ogni documento sono riportati i dati dell'ultima riga della tabella «Revisioni». «Da approvare» indica una revisione non ancora approvata dalla Direzione; «n.d.» indica un documento senza tabella «Revisioni» (allegato o modulo). Lo storico completo di ogni documento è nella cronologia del repository.
 
@@ -111,7 +111,7 @@ Per ogni documento sono riportati i dati dell'ultima riga della tabella «Revisi
 <tr><td>Modulo</td><td><a href="../../B_REGISTRAZIONI/Gestione minacce/2026/MDPR23.1.B - Monitoraggio delle minacce - 2026/">MDPR23.1.B</a></td><td>Monitoraggio delle minacce - 2026</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>B_REGISTRAZIONI/Gestione minacce/2026</td></tr>
 </table>
 
-## Documenti di origine esterna (8)
+## Documenti di origine esterna (6)
 
 Documenti prodotti da altri che incidono sul SGI (PR08.1 §2.9). L'elenco si aggiorna nel file `tools/esterni.csv` quando arriva un documento nuovo (per esempio un contratto).
 
@@ -119,8 +119,6 @@ Documenti prodotti da altri che incidono sul SGI (PR08.1 §2.9). L'elenco si agg
 <tr><th>Riferimento</th><th>Titolo</th><th>Origine</th><th>Versione</th><th>Dove si conserva</th><th>Note</th></tr>
 <tr><td>ISO 9001:2026</td><td>Sistemi di gestione per la qualità - Requisiti</td><td>ISO</td><td>2026</td><td><a href="https://drive.google.com/file/d/1b08TAwrir8PYhbwx18dyE6Nj9Oj6QUhV/view" target="_blank" rel="noopener">Drive «Vectorlab SGI» › C_DOCUMENTI ORIGINE ESTERNA › Norme ISO («UNI EN ISO 9001:09-2026»)</a></td><td>Testo della norma; requisiti elencati in MDPO29.C</td></tr>
 <tr><td>ISO/IEC 27001:2024+A1:2024</td><td>Sicurezza delle informazioni - Sistemi di gestione - Requisiti</td><td>ISO/IEC</td><td>2024 + A1:2024</td><td><a href="https://drive.google.com/file/d/1SrHfUBdzQ5Dt_nfb35AiBEZVIHQofjet/view" target="_blank" rel="noopener">Drive «Vectorlab SGI» › C_DOCUMENTI ORIGINE ESTERNA › Norme ISO («UNI CEI EN ISO/IEC 27001:2024+A1: 10-2024.pdf»)</a></td><td>Testo della norma</td></tr>
-<tr><td>Regolamento (UE) 2016/679</td><td>Regolamento generale sulla protezione dei dati (GDPR)</td><td>Unione Europea</td><td>Testo vigente</td><td>Fonte pubblica (eur-lex.europa.eu)</td><td>Elencato in MDPO29.C</td></tr>
-<tr><td>D.Lgs. 196/2003</td><td>Codice in materia di protezione dei dati personali</td><td>Repubblica Italiana</td><td>Testo vigente (modificato dal D.Lgs. 101/2018)</td><td>Fonte pubblica (normattiva.it)</td><td>Elencato in MDPO29.C</td></tr>
 <tr><td>Metodologia ERA</td><td>Metodologia di analisi del rischio e strumento ERA</td><td>Nextage (consulente SGI)</td><td>Rev. 0.0 del 24/02/2026</td><td><a href="https://drive.google.com/file/d/1Kz6whzv7cKih4jQTwDeWxARxpJGxw3nE/view" target="_blank" rel="noopener">Drive «Vectorlab SGI» › C_DOCUMENTI ORIGINE ESTERNA («ERA - Metodologia analisi del rischio multifattore (Nextage, rev 0.0 24-02-2026).pdf»); sintesi nel repository in ALPR33.1.A</a></td><td>Documento del consulente, non modificabile da Vectorlab</td></tr>
 <tr><td>Visura camerale</td><td>Visura camerale di Vectorlab (dati societari: sede, oggetto sociale, cariche)</td><td>Registro delle imprese (Camera di Commercio)</td><td>20/10/2026</td><td><a href="https://drive.google.com/file/d/1yvVJqi9-cAXXNfFzItxEmAjGU93NLkLq/view" target="_blank" rel="noopener">Drive «Vectorlab SGI» › C_DOCUMENTI ORIGINE ESTERNA («Visura camerale Vectorlab - 2026.10.20.pdf»)</a></td><td>Si aggiorna quando cambiano i dati societari</td></tr>
 <tr><td>Offerta RINA 2026 CITGE 749</td><td>Offerta dell&#x27;ente di certificazione, compilata e firmata</td><td>RINA (ente di certificazione)</td><td>2026</td><td><a href="https://drive.google.com/file/d/1FkvUuxS-xZ3-ivyCM7_fy4syne7B1qb7/view" target="_blank" rel="noopener">Drive «Vectorlab SGI» › C_DOCUMENTI ORIGINE ESTERNA › RINA («RINA_offerta_2026_CITGE_749_compilata e firmata.pdf»)</a></td><td>Contratto con l&#x27;ente di certificazione</td></tr>

@@ -73,10 +73,9 @@
 <tr class="even">
 <td>Scelta per la destinazione del Trattamento di Fine Rapporto e Modulo contenente le informazioni sulla destinazione del TFR</td>
 <td><p>Modulo_TRF.pdf</p>
-<blockquote>
 <p>TRF in azienda</p>
 <p>Altra destinazione</p>
-</blockquote></td>
+</td>
 <td>HR</td>
 <td></td>
 <td></td>

@@ -2,7 +2,7 @@
 
 **Politica per le misure di sicurezza protezione dati personali**
 
-> Revisioni
+Revisioni
 
 |          |            |                 |             |               |  |
 | -------- | ---------- | --------------- | ----------- | ------------- |---|
@@ -10,7 +10,7 @@
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
 | 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
-> Indice
+Indice
 
 # 
 
@@ -29,43 +29,43 @@ trattamento di dati personali.
 
 # Riferimenti e Allegati
 
-> ENISA - Handbook on Security of Personal Data Processing – Annex A:
-> Organizational and Technical Measures
+ENISA - Handbook on Security of Personal Data Processing – Annex A:
+Organizational and Technical Measures
 
-> Linee guida 4/2019 sull’articolo 25 “Protezione dei dati fin dalla
-> progettazione e per impostazione predefinita” v.02
+Linee guida 4/2019 sull’articolo 25 “Protezione dei dati fin dalla
+progettazione e per impostazione predefinita” v.02
 
-> OWASP – Best Practices per lo sviluppo sicuro del software
+OWASP – Best Practices per lo sviluppo sicuro del software
 
-> REGOLAMENTO (UE) 2016/679 DEL PARLAMENTO EUROPEO E DEL CONSIGLIO del
-> 27 aprile 2016 relativo alla protezione delle persone fisiche con
-> riguardo al trattamento dei dati personali, nonché alla libera
-> circolazione di tali dati e che abroga la direttiva 95/46/CE
-> (Regolamento Generale sulla Protezione dei Dati).
+REGOLAMENTO (UE) 2016/679 DEL PARLAMENTO EUROPEO E DEL CONSIGLIO del
+27 aprile 2016 relativo alla protezione delle persone fisiche con
+riguardo al trattamento dei dati personali, nonché alla libera
+circolazione di tali dati e che abroga la direttiva 95/46/CE
+(Regolamento Generale sulla Protezione dei Dati).
 
-> [PR33.2](../6.1_ANALISI%20DEI%20RISCHI/PR33.2%20-%20Processo%20Analisi%20del%20Rischio%20Privacy.md) - Processo Analisi del Rischio Privacy
+[PR33.2](../6.1_ANALISI%20DEI%20RISCHI/PR33.2%20-%20Processo%20Analisi%20del%20Rischio%20Privacy.md) - Processo Analisi del Rischio Privacy
 
-> [MDPR31.4.A](MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare.md) - Registro trattamenti Titolare
+[MDPR31.4.A](MDPR31.4.A%20-%20Registro%20dei%20Trattamenti%20Titolare.md) - Registro trattamenti Titolare
 
-> [MDPR31.4.B](MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile.md) - Registro trattamenti Responsabile
+[MDPR31.4.B](MDPR31.4.B%20-%20Registro%20dei%20Trattamenti%20Responsabile.md) - Registro trattamenti Responsabile
 
-> [PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md) - Gestione Data Breach
+[PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md) - Gestione Data Breach
 
-> [PR31.1](PR31.1%20-%20Gestione%20dei%20Diritti%20degli%20Interessati.md) - Gestione dei diritti degli interessati
+[PR31.1](PR31.1%20-%20Gestione%20dei%20Diritti%20degli%20Interessati.md) - Gestione dei diritti degli interessati
 
-> [PR31.2](PR31.2%20-%20Gestione%20dei%20Consensi.md) - Gestione dei consensi
+[PR31.2](PR31.2%20-%20Gestione%20dei%20Consensi.md) - Gestione dei consensi
 
-> [PR31.3](PR31.3%20-%20Procedura%20Valutazione%20d_impatto%20sulla%20protezione%20dei%20dati%20%28DPIA%29.md) - Valutazione d'impatto sulla protezione dei dati (DPIA)
+[PR31.3](PR31.3%20-%20Procedura%20Valutazione%20d_impatto%20sulla%20protezione%20dei%20dati%20%28DPIA%29.md) - Valutazione d'impatto sulla protezione dei dati (DPIA)
 
-> [REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento sull’utilizzo degli strumenti aziendali.
+[REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento sull’utilizzo degli strumenti aziendali.
 
 # Definizioni, Acronimi, Abbreviazioni
 
-> DPIA – Data Privacy Impact Assessment
+DPIA – Data Privacy Impact Assessment
 
-> EDPB – European Data Protection Board
+EDPB – European Data Protection Board
 
-> GDPR – General Data Protection Regulation
+GDPR – General Data Protection Regulation
 
 # Responsabilità
 

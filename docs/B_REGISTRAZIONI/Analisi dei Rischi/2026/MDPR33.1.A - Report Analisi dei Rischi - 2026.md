@@ -292,7 +292,7 @@ Di seguito verranno analizzati:
 
 **Livello di Rischio: 41 - 45**
 
-> Gli asset riportati di seguito presentano un rischio compreso tra 41 e 45: 5 asset per un totale di 22 record.
+Gli asset riportati di seguito presentano un rischio compreso tra 41 e 45: 5 asset per un totale di 22 record.
 
 | ID Asset                                         | Valore di rischio MAX |
 |--------------------------------------------------|-----------------------|

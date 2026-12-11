@@ -29,37 +29,37 @@ ed altre norme applicabili
   - che il Codice in materia di protezione dei dati personali (in
     prosieguo “Codice”):
 
-      - > definisce Incaricati le persone fisiche autorizzate a compiere
-        > operazioni di trattamento dal Titolare;
+      - definisce Incaricati le persone fisiche autorizzate a compiere
+        operazioni di trattamento dal Titolare;
 
-      - > stabilisce che le operazioni di trattamento possono essere
-        > effettuate solo da Incaricati, che operano sotto la diretta
-        > autorità del Titolare o del Responsabile, designate per
-        > iscritto, con individuazione puntuale dell’ambito del
-        > trattamento;
+      - stabilisce che le operazioni di trattamento possono essere
+        effettuate solo da Incaricati, che operano sotto la diretta
+        autorità del Titolare o del Responsabile, designate per
+        iscritto, con individuazione puntuale dell’ambito del
+        trattamento;
 
   - che il Regolamento Europeo 679/2016 (GDPR) relativo alla protezione
     delle persone fisiche con riguardo al trattamento dei dati
     personali, nonché alla libera circolazione di tali dati stabilisce:
 
-      - > all’art. 32 rubricato Sicurezza del trattamento che il
-        > Titolare fa sì che chiunque agisca sotto la sua autorità non
-        > tratti dati personali se non istruito in tal senso;
+      - all’art. 32 rubricato Sicurezza del trattamento che il
+        Titolare fa sì che chiunque agisca sotto la sua autorità non
+        tratti dati personali se non istruito in tal senso;
 
-      - > che il Titolare deve mettere in atto misure tecniche e
-        > organizzative adeguate volte ad attuare in modo efficace i
-        > principi del GDPR e a tutelare i diritti degli interessati;
+      - che il Titolare deve mettere in atto misure tecniche e
+        organizzative adeguate volte ad attuare in modo efficace i
+        principi del GDPR e a tutelare i diritti degli interessati;
 
-      - > che quando un tipo di trattamento prevede in particolare l'uso
-        > di nuove tecnologie, e può presentare un rischio elevato per i
-        > diritti e le libertà delle persone fisiche, il Titolare deve
-        > effettuare preliminarmente una valutazione dell'impatto dei
-        > trattamenti previsti sulla protezione dei dati personali;
+      - che quando un tipo di trattamento prevede in particolare l'uso
+        di nuove tecnologie, e può presentare un rischio elevato per i
+        diritti e le libertà delle persone fisiche, il Titolare deve
+        effettuare preliminarmente una valutazione dell'impatto dei
+        trattamenti previsti sulla protezione dei dati personali;
 
-      - > che il Titolare deve mettere in atto misure tecniche e
-        > organizzative adeguate per garantire che siano trattati, per
-        > impostazione predefinita, solo i dati personali necessari per
-        > ogni specifica finalità del trattamento;
+      - che il Titolare deve mettere in atto misure tecniche e
+        organizzative adeguate per garantire che siano trattati, per
+        impostazione predefinita, solo i dati personali necessari per
+        ogni specifica finalità del trattamento;
 
   - che il Garante per la protezione dei dati personali (in prosieguo
     “Garante”) con Provvedimento n. 13 del 1° marzo 2007 ha rilevato
@@ -74,39 +74,39 @@ ed altre norme applicabili
   - che il Provvedimento del Garante del 27 novembre 2008, e ss.mm.ii.,
     fra l’altro:
 
-      - > segnala a tutti i Titolari la particolare criticità del ruolo
-        > degli Amministratori di sistema e la necessità di adottare
-        > idonee cautele;
+      - segnala a tutti i Titolari la particolare criticità del ruolo
+        degli Amministratori di sistema e la necessità di adottare
+        idonee cautele;
 
-      - > richiama l'attenzione sull'esigenza di valutare con cura
-        > l'attribuzione di funzioni tecniche di Amministratore di
-        > sistema;
+      - richiama l'attenzione sull'esigenza di valutare con cura
+        l'attribuzione di funzioni tecniche di Amministratore di
+        sistema;
 
-      - > prescrive al riguardo ai Titolari accorgimenti e misure ai
-        > sensi dell'art. 154, comma 1, lett. c) del Codice e fra
-        > l’altro che;
+      - prescrive al riguardo ai Titolari accorgimenti e misure ai
+        sensi dell'art. 154, comma 1, lett. c) del Codice e fra
+        l’altro che;
 
-          - > l'attribuzione delle funzioni di Amministratore di sistema
-            > deve avvenire previa valutazione dell'esperienza, della
-            > capacità e dell'affidabilità del soggetto designato, che
-            > deve fornire idonea garanzia del pieno rispetto delle
-            > norme in materia di trattamento di dati, compreso il
-            > profilo relativo alla sicurezza;
+          - l'attribuzione delle funzioni di Amministratore di sistema
+            deve avvenire previa valutazione dell'esperienza, della
+            capacità e dell'affidabilità del soggetto designato, che
+            deve fornire idonea garanzia del pieno rispetto delle
+            norme in materia di trattamento di dati, compreso il
+            profilo relativo alla sicurezza;
 
-          - > la designazione deve essere in ogni caso individuale e
-            > recare l'elencazione analitica degli ambiti di operatività
-            > consentiti;
+          - la designazione deve essere in ogni caso individuale e
+            recare l'elencazione analitica degli ambiti di operatività
+            consentiti;
 
-          - > anche quando le funzioni di Amministratore di sistema o
-            > assimilate sono attribuite ad un Incaricato, il Titolare e
-            > il Responsabile devono attenersi comunque a criteri di
-            > valutazione equipollenti a quelli richiesti per la
-            > designazione dei responsabili;
+          - anche quando le funzioni di Amministratore di sistema o
+            assimilate sono attribuite ad un Incaricato, il Titolare e
+            il Responsabile devono attenersi comunque a criteri di
+            valutazione equipollenti a quelli richiesti per la
+            designazione dei responsabili;
 
-          - > siano previste forme per consentire la conoscibilità
-            > dell’identità degli Amministratori di sistema, per
-            > registrarne gli accessi e per verificarne periodicamente
-            > l’operato;
+          - siano previste forme per consentire la conoscibilità
+            dell’identità degli Amministratori di sistema, per
+            registrarne gli accessi e per verificarne periodicamente
+            l’operato;
 
   - il disposto dell’art. 4 della Legge n. 300/1970;
 
@@ -180,42 +180,42 @@ relativo alla sicurezza,
     Titolare e/o dal Responsabile nonché alle disposizioni, procedure e
     istruzioni aziendali;
 
-> **designa inoltre**
+**designa inoltre**
 
   - il predetto/la predetta Sig./Sig.ra Nome Cognome, **Amministratore
     di sistema** **interno** ed indica analiticamente l’ambito di
     operatività consentito allo stesso in base al profilo di
     autorizzazione assegnato e precisamente:
 
-      - > assegnare e gestire il sistema di autenticazione informatica
-        > secondo le modalità indicate nelle politiche aziendali del
-        > sistema di gestione della sicurezza informatica di VECTORLAB
-        > e quindi, fra le altre, generare, sostituire ed
-        > invalidare, in relazione agli strumenti ed alle applicazioni
-        > informatiche utilizzate, le password ed i Codici
-        > identificativi personali da assegnare agli incaricati del
-        > trattamento dati;
+      - assegnare e gestire il sistema di autenticazione informatica
+        secondo le modalità indicate nelle politiche aziendali del
+        sistema di gestione della sicurezza informatica di VECTORLAB
+        e quindi, fra le altre, generare, sostituire ed
+        invalidare, in relazione agli strumenti ed alle applicazioni
+        informatiche utilizzate, le password ed i Codici
+        identificativi personali da assegnare agli incaricati del
+        trattamento dati;
 
-      - > disattivazione dei Codici identificativi personali, in caso di
-        > perdita della qualità che consentiva all’utente o incaricato
-        > l’accesso al sistema, oppure nel caso di mancato utilizzo
-        > dei Codici identificativi personali per oltre 6 (sei) mesi;
+      - disattivazione dei Codici identificativi personali, in caso di
+        perdita della qualità che consentiva all’utente o incaricato
+        l’accesso al sistema, oppure nel caso di mancato utilizzo
+        dei Codici identificativi personali per oltre 6 (sei) mesi;
 
-      - > attività di monitoraggio per log di sistema, log di
-        > infrastruttura di reti e firewall, di backup e audit log;
+      - attività di monitoraggio per log di sistema, log di
+        infrastruttura di reti e firewall, di backup e audit log;
 
-      - > predisporre ed implementare le eventuali ulteriori misure
-        > minime di sicurezza imposte dalle politiche aziendali del
-        > sistema di gestione della sicurezza informatica di VECTORLAB
-        > per il trattamento informatico dei dati sensibili (e
-        > giudiziari, se esistenti) e per la conseguente tutela degli
-        > strumenti elettronici;
+      - predisporre ed implementare le eventuali ulteriori misure
+        minime di sicurezza imposte dalle politiche aziendali del
+        sistema di gestione della sicurezza informatica di VECTORLAB
+        per il trattamento informatico dei dati sensibili (e
+        giudiziari, se esistenti) e per la conseguente tutela degli
+        strumenti elettronici;
 
-      - > gestire l’infrastruttura di rete aziendale;
+      - gestire l’infrastruttura di rete aziendale;
 
-      - > Inviare notifiche e avvisi agli utenti su possibili problemi
-        > dell'infrastruttura o possibili minacce che possano minare la
-        > sicurezza delle informazioni;
+      - Inviare notifiche e avvisi agli utenti su possibili problemi
+        dell'infrastruttura o possibili minacce che possano minare la
+        sicurezza delle informazioni;
 
   - con la sottoscrizione del presente atto il/la Sig./Sig.ra Nome
     Cognome si impegna a rispettare quanto sopra e accetta le
@@ -225,7 +225,7 @@ relativo alla sicurezza,
     Autorizzazioni del Garante, nonché dalle disposizioni, procedure e
     istruzioni aziendali e dalla presente.
 
-> **Informa il designato che**
+**Informa il designato che**
 
   - gli estremi identificativi delle persone fisiche Amministratori di
     sistema, con l'elenco delle funzioni ad essi attribuite, sono resi
@@ -383,20 +383,20 @@ Il designato dovrà inoltre:
 
 12. proteggere gli elaboratori dal rischio di intrusione;
 
-13. > effettuare la distruzione e lo smaltimento dei supporti
-    > informatici di memorizzazione logica nel rispetto delle norme e
-    > dei Provvedimenti del Garante;
+13. effettuare la distruzione e lo smaltimento dei supporti
+    informatici di memorizzazione logica nel rispetto delle norme e
+    dei Provvedimenti del Garante;
 
-14. > aggiornare periodicamente, con frequenza almeno semestrale, i
-    > programmi volti a prevenire la vulnerabilità degli strumenti
-    > elettronici e a correggerne i difetti;
+14. aggiornare periodicamente, con frequenza almeno semestrale, i
+    programmi volti a prevenire la vulnerabilità degli strumenti
+    elettronici e a correggerne i difetti;
 
-15. > suggerire l’adozione e l’aggiornamento delle più ampie misure di
-    > sicurezza atte a realizzare quanto previsto dal GDPR, dai
-    > Provvedimenti/Autorizzazioni del Garante;
+15. suggerire l’adozione e l’aggiornamento delle più ampie misure di
+    sicurezza atte a realizzare quanto previsto dal GDPR, dai
+    Provvedimenti/Autorizzazioni del Garante;
 
-16. > adempiere ogni altro compito previsto dalla normativa, dai
-    > Provvedimenti del Garante, ecc.
+16. adempiere ogni altro compito previsto dalla normativa, dai
+    Provvedimenti del Garante, ecc.
 
 Il designato dovrà garantire quindi il corretto e tempestivo adempimento
 di quanto sopra elencato ed inoltre in modo da ridurre al minimo,
@@ -423,24 +423,24 @@ specificato *supra* ed *infra*, il designato dichiara di aver ricevuto,
 esaminato e compreso le istruzioni impartitegli dal Titolare e, in
 particolare, quelle relative a:
 
-1.  > misure idonee a garantire l’esercizio da parte degli interessati
-    > dei diritti previsti dal Capo III Artt 12-23 del GDPR;
+1.  misure idonee a garantire l’esercizio da parte degli interessati
+    dei diritti previsti dal Capo III Artt 12-23 del GDPR;
 
-2.  > modalità e precauzioni da seguire affinché il trattamento avvenga
-    > secondo correttezza, esattezza, completezza e congruità rispetto
-    > alle finalità determinate ed esplicitate;
+2.  modalità e precauzioni da seguire affinché il trattamento avvenga
+    secondo correttezza, esattezza, completezza e congruità rispetto
+    alle finalità determinate ed esplicitate;
 
-3.  > adozione delle più idonee ed efficaci misure per garantire la
-    > sicurezza dei dati personali;
+3.  adozione delle più idonee ed efficaci misure per garantire la
+    sicurezza dei dati personali;
 
-4.  > misure e precauzioni idonee a garantire che l’eventuale
-    > comunicazione dei dati avvenga nel rispetto delle condizioni
-    > previste dal Codice;
+4.  misure e precauzioni idonee a garantire che l’eventuale
+    comunicazione dei dati avvenga nel rispetto delle condizioni
+    previste dal Codice;
 
-5.  > misure e precauzioni necessarie e utili ai fini di consentire, nel
-    > caso sia previsto il trattamento di dati sensibili, o giudiziari,
-    > il rispetto delle prescrizioni del Codice, del GDPR, ivi comprese
-    > le Autorizzazioni del Garante.
+5.  misure e precauzioni necessarie e utili ai fini di consentire, nel
+    caso sia previsto il trattamento di dati sensibili, o giudiziari,
+    il rispetto delle prescrizioni del Codice, del GDPR, ivi comprese
+    le Autorizzazioni del Garante.
 
 Il Titolare, comunque, in qualsiasi momento, attraverso Responsabili e/o
 Incaricati, potrà verificare la puntuale osservanza da parte del
@@ -468,7 +468,7 @@ Titolare.
 
 **Il Titolare Incaricato di trattamento e Amministratore di sistema**
 
-> Per ricevuta e per piena ed integrale accettazione
+Per ricevuta e per piena ed integrale accettazione
 
 **..............................................
 .....................................................................................**

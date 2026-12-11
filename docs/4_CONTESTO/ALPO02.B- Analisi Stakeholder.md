@@ -17,21 +17,21 @@ ed esterni all’Organizzazione, e sistematicamente aggiornati.
 Il modello utilizzato consente la classificazione degli stakeholder in
 quattro “fasce”: essenziali, interessanti, deboli e non rilevanti:
 
-  - > *Stakeholder essenziali*: coloro che è necessario coinvolgere
-    > perché hanno alta influenza rispetto alle performance di Vectorlab
-    > e ne sono a loro volta altamente influenzati;
+  - *Stakeholder essenziali*: coloro che è necessario coinvolgere
+    perché hanno alta influenza rispetto alle performance di Vectorlab
+    e ne sono a loro volta altamente influenzati;
 
-  - > *Stakeholder interessanti*: coloro che è opportuno coinvolgere,
-    > poiché avrebbero un alto potere di influenza sulle performance di
-    > Vectorlab, ma ne sono scarsamente influenzati;
+  - *Stakeholder interessanti*: coloro che è opportuno coinvolgere,
+    poiché avrebbero un alto potere di influenza sulle performance di
+    Vectorlab, ma ne sono scarsamente influenzati;
 
-  - > *Stakeholder deboli*: coloro sui quali le attività di Vectorlab
-    > hanno un impatto significativo ma che hanno scarsa capacità di
-    > influenzarne le performance;
+  - *Stakeholder deboli*: coloro sui quali le attività di Vectorlab
+    hanno un impatto significativo ma che hanno scarsa capacità di
+    influenzarne le performance;
 
-  - > *Stakeholder non rilevanti*: coloro che non impattano
-    > significativamente sulle performance di Vectorlab e che a loro
-    > volta non ne risultano influenzati.
+  - *Stakeholder non rilevanti*: coloro che non impattano
+    significativamente sulle performance di Vectorlab e che a loro
+    volta non ne risultano influenzati.
 
 L’analisi delle terze parti e loro aspettative viene rivista annualmente
 durante il Riesame della Direzione.

@@ -38,13 +38,13 @@ le persone che operano sotto la propria autorità diretta*”
 Ciò premesso, la scrivente Società Vectorlab SRL in qualità di Titolare
 del trattamento dei dati personali:
 
-  - > valutata la necessità di processare e trattare dati personali e
-    > quindi garantire il rispetto alla normativa vigente;
+  - valutata la necessità di processare e trattare dati personali e
+    quindi garantire il rispetto alla normativa vigente;
 
-  - > valutata la competenza e l’affidabilità del dipendente;
+  - valutata la competenza e l’affidabilità del dipendente;
 
-  - > valutata la formazione ricevuta dal dipendente e le risorse messe
-    > a disposizione.
+  - valutata la formazione ricevuta dal dipendente e le risorse messe
+    a disposizione.
 
 in ottemperanza a quanto previsto dal Regolamento (UE) n. 679/2916,
 nonché di interventi legislativi europei o nazionali e/o provvedimenti
@@ -62,78 +62,78 @@ D.lgs. 101/2018, ove applicabili.
 In particolare, e a tali fini, spetta al Referente Privacy supportare il
 Titolare nelle seguenti attività:
 
-  - > nominare per iscritto gli Autorizzati al trattamento, fornendo
-    > loro istruzioni operative e vigilando sul rispetto di dette
-    > istruzioni;
+  - nominare per iscritto gli Autorizzati al trattamento, fornendo
+    loro istruzioni operative e vigilando sul rispetto di dette
+    istruzioni;
 
-  - > individuare i Responsabili (esterni) del trattamento ai sensi
-    > dell’art. 28 GDPR e proporre al Titolare la stipula del relativo
-    > Accordo/contratto;
+  - individuare i Responsabili (esterni) del trattamento ai sensi
+    dell’art. 28 GDPR e proporre al Titolare la stipula del relativo
+    Accordo/contratto;
 
-  - > classificare le banche dati e proporre al Titolare un sistema
-    > complessivo di trattamento dei dati personali, comuni e
-    > “particolari”, della Società;
+  - classificare le banche dati e proporre al Titolare un sistema
+    complessivo di trattamento dei dati personali, comuni e
+    “particolari”, della Società;
 
-  - > ai sensi dell’art. 25 GDPR, e in relazione alla natura, ambito di
-    > applicazione, contesto e finalità dei trattamenti, nonché in
-    > considerazione dei rischi per i diritti e le libertà delle persone
-    > fisiche, proporre al Titolare, anche in collaborazione con un
-    > esperto informatico, l’adozione di misure tecniche e organizzative
-    > adeguate al fine di garantire, ed essere in grado di dimostrare,
-    > che il trattamento è effettuato conformemente al GDPR, nonché al
-    > fine di garantire che siano trattati, per impostazione
-    > predefinita, solo i dati personali necessari per ogni specifica
-    > finalità del trattamento; se del caso proporre al Titolare
-    > l'adesione ai codici di condotta di cui all’art. 40 GDPR o a un
-    > meccanismo di certificazione di cui all'art. 42 GDPR;
+  - ai sensi dell’art. 25 GDPR, e in relazione alla natura, ambito di
+    applicazione, contesto e finalità dei trattamenti, nonché in
+    considerazione dei rischi per i diritti e le libertà delle persone
+    fisiche, proporre al Titolare, anche in collaborazione con un
+    esperto informatico, l’adozione di misure tecniche e organizzative
+    adeguate al fine di garantire, ed essere in grado di dimostrare,
+    che il trattamento è effettuato conformemente al GDPR, nonché al
+    fine di garantire che siano trattati, per impostazione
+    predefinita, solo i dati personali necessari per ogni specifica
+    finalità del trattamento; se del caso proporre al Titolare
+    l'adesione ai codici di condotta di cui all’art. 40 GDPR o a un
+    meccanismo di certificazione di cui all'art. 42 GDPR;
 
-  - > collaborare con la ditta incaricata della manutenzione e
-    > aggiornamento delle banche dati informatiche e del sistema
-    > informatico al fine di assicurare, ai sensi dell’art. 32 GDPR,
-    > l’adozione e la conservazione di misure e procedure informatiche
-    > adeguate e vigilare sul rispetto di dette misure da parte degli
-    > Autorizzati, al fine di impedire trattamenti non autorizzati o
-    > illeciti o la perdita, la distruzione o il danno accidentale delle
-    > banche dati o dei dati personali (principio di integrità e
-    > riservatezza);
+  - collaborare con la ditta incaricata della manutenzione e
+    aggiornamento delle banche dati informatiche e del sistema
+    informatico al fine di assicurare, ai sensi dell’art. 32 GDPR,
+    l’adozione e la conservazione di misure e procedure informatiche
+    adeguate e vigilare sul rispetto di dette misure da parte degli
+    Autorizzati, al fine di impedire trattamenti non autorizzati o
+    illeciti o la perdita, la distruzione o il danno accidentale delle
+    banche dati o dei dati personali (principio di integrità e
+    riservatezza);
 
-  - > attuare e far eseguire gli obblighi di informativa ex art. 13 e 14
-    > GDPR e di acquisizione del consenso degli interessati ex art. 7,
-    > 8, 9 e 10 GDPR;
+  - attuare e far eseguire gli obblighi di informativa ex art. 13 e 14
+    GDPR e di acquisizione del consenso degli interessati ex art. 7,
+    8, 9 e 10 GDPR;
 
-  - > garantire all’interessato l’effettivo esercizio dei diritti
-    > previsti dagli artt. 15, 16, 17, 18, 20, 21, 22 GDPR;
+  - garantire all’interessato l’effettivo esercizio dei diritti
+    previsti dagli artt. 15, 16, 17, 18, 20, 21, 22 GDPR;
 
-  - > assicurare, in caso di violazione dei dati personali, l’esecuzione
-    > degli obblighi di notifica di cui all’art. 33 GDPR e di
-    > comunicazione di cui all’art. 34 GDPR;
+  - assicurare, in caso di violazione dei dati personali, l’esecuzione
+    degli obblighi di notifica di cui all’art. 33 GDPR e di
+    comunicazione di cui all’art. 34 GDPR;
 
-  - > svolgere ogni iniziativa e attività più opportuna per l’attuazione
-    > di eventuali prescrizioni del Garante per
-    > la Protezione dei Dati Personali;
+  - svolgere ogni iniziativa e attività più opportuna per l’attuazione
+    di eventuali prescrizioni del Garante per
+    la Protezione dei Dati Personali;
 
-  - > redigere e tenere aggiornato il Registro dei Trattamenti di cui
-    > all’art. 30 GDPR;
+  - redigere e tenere aggiornato il Registro dei Trattamenti di cui
+    all’art. 30 GDPR;
 
-  - > valutare l’opportunità di
-    > svolgere una valutazione di impatto ai sensi dell’art. 35 GDPR e/o
-    > una
-    > consultazione preventiva ai sensi dell’art. 36 GDPR e, in caso
-    > positivo, collaborare con il Titolare e altri eventuali Referenti
-    > nello svolgimento di dette operazioni;
+  - valutare l’opportunità di
+    svolgere una valutazione di impatto ai sensi dell’art. 35 GDPR e/o
+    una
+    consultazione preventiva ai sensi dell’art. 36 GDPR e, in caso
+    positivo, collaborare con il Titolare e altri eventuali Referenti
+    nello svolgimento di dette operazioni;
 
-  - > assicurare che qualunque trasferimento di dati personali verso un
-    > paese terzo o un'organizzazione internazionale avvenga nel
-    > rispetto dei principi e prescrizioni di cui agli artt. 44ss GDPR;
+  - assicurare che qualunque trasferimento di dati personali verso un
+    paese terzo o un'organizzazione internazionale avvenga nel
+    rispetto dei principi e prescrizioni di cui agli artt. 44ss GDPR;
 
-  - > dare immediata comunicazione al Titolare e all’eventuale esperto
-    > informatico o ditta incaricata nel caso sospetti o riscontri un
-    > problema di sicurezza relativamente al trattamento dei dati
-    > personali;
+  - dare immediata comunicazione al Titolare e all’eventuale esperto
+    informatico o ditta incaricata nel caso sospetti o riscontri un
+    problema di sicurezza relativamente al trattamento dei dati
+    personali;
 
-  - > assicurare che il trattamento dei dati all’interno della Società
-    > avvenga nel rispetto dei principi e delle disposizioni di cui al
-    > Capo II del GDPR, ed in particolare assicurare che:
+  - assicurare che il trattamento dei dati all’interno della Società
+    avvenga nel rispetto dei principi e delle disposizioni di cui al
+    Capo II del GDPR, ed in particolare assicurare che:
 
       - i dati siano trattati in modo lecito, corretto e trasparente;
 
@@ -154,26 +154,26 @@ Titolare nelle seguenti attività:
         eventuali ulteriori istruzioni in ordine alla cancellazione o
         alla anonimizzazione/minimizzazione;
 
-  - > organizzare la formazione degli Autorizzati in materia di
-    > protezione dei dati personali;
+  - organizzare la formazione degli Autorizzati in materia di
+    protezione dei dati personali;
 
-  - > garantire la massima riservatezza e discrezione circa le
-    > caratteristiche generali e i dettagli particolari delle mansioni
-    > affidategli in ordine ai trattamenti di dati e non divulgare,
-    > neanche dopo la cessazione dell’incarico, alcuna delle
-    > informazioni di cui è venuto a conoscenza;
+  - garantire la massima riservatezza e discrezione circa le
+    caratteristiche generali e i dettagli particolari delle mansioni
+    affidategli in ordine ai trattamenti di dati e non divulgare,
+    neanche dopo la cessazione dell’incarico, alcuna delle
+    informazioni di cui è venuto a conoscenza;
 
-  - > eseguire ogni altra istruzione che sia eventualmente impartita dal
-    > Titolare;
+  - eseguire ogni altra istruzione che sia eventualmente impartita dal
+    Titolare;
 
-  - > adottare, per ogni operazione di trattamento svolta in prima
-    > persona, le misure di sicurezza a cui è tenuto ciascun
-    > Autorizzato, che si specificano qui di seguito:
+  - adottare, per ogni operazione di trattamento svolta in prima
+    persona, le misure di sicurezza a cui è tenuto ciascun
+    Autorizzato, che si specificano qui di seguito:
 
-> **<span class="underline">MISURE DI SICUREZZA</span>**
+**<span class="underline">MISURE DI SICUREZZA</span>**
 
-> <span class="underline">In caso di trattamenti senza l’ausilio di
-> strumenti elettronici è necessario</span>:
+<span class="underline">In caso di trattamenti senza l’ausilio di
+strumenti elettronici è necessario</span>:
 
   - controllare e custodire gli atti ed i documenti contenenti dati
     personali durante la sessione di lavoro;
@@ -211,8 +211,8 @@ Titolare nelle seguenti attività:
     effettuate con qualunque modalità e verso qualunque supporto,
     custodendo le copie con le stesse modalità degli originali.
 
-> <span class="underline">In caso di trattamenti effettuati con
-> l’ausilio di strumenti elettronici è necessario:</span>
+<span class="underline">In caso di trattamenti effettuati con
+l’ausilio di strumenti elettronici è necessario:</span>
 
   - utilizzare le proprie credenziali di autenticazione (username e
     password) in modo diligente, evitando di lasciare aperta e senza il

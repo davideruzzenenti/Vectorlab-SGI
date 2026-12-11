@@ -38,18 +38,18 @@
 </tr>
 <tr class="even">
 <td></td>
-<td><blockquote>
+<td>
 <p>L'organizzazione ha determinato i fattori esterni e interni rilevanti per il proprio sistema di gestione per la qualità?</p>
-</blockquote></td>
+</td>
 <td></td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
 <td></td>
-<td><blockquote>
+<td>
 <p>L'organizzazione monitora e riesamina le relative informazioni?</p>
-</blockquote></td>
+</td>
 <td></td>
 <td></td>
 <td></td>
