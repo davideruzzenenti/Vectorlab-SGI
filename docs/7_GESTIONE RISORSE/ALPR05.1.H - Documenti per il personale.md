@@ -68,5 +68,5 @@ personale». Lo schermo lo blocchi tu ogni volta che ti allontani
   istruzione, formazione e addestramento sulla sicurezza delle
   informazioni; A.5.10 Uso accettabile delle informazioni e degli altri
   asset relativi; A.8.1 Endpoint degli utenti
-- ISO 9001:2015 (sistema impostato sulla 2026), 7.3 Consapevolezza
+- ISO 9001:2015, 7.3 Consapevolezza
 - Regolamento UE 2016/679, art. 13 (informativa ai dipendenti)

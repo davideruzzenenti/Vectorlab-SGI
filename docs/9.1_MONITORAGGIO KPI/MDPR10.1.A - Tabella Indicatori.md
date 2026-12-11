@@ -135,4 +135,4 @@ accettati).
 
 ## Riferimenti
 
-- ISO 9001:2026 e UNI CEI EN ISO/IEC 27001:2024+A1:2024, 9.1 Monitoraggio, misurazione, analisi e valutazione; ISO 9001:2026, 9.1.2 Soddisfazione del cliente
+- ISO 9001:2015 e UNI CEI EN ISO/IEC 27001:2024+A1:2024, 9.1 Monitoraggio, misurazione, analisi e valutazione; ISO 9001:2015, 9.1.2 Soddisfazione del cliente

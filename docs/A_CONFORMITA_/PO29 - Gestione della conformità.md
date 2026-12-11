@@ -20,7 +20,7 @@ applicazione del Sistema di Gestione.
 
 ## 3 Riferimenti
 
-- ISO 9001:2026 e ISO/IEC 27001:2024+A1, 4.2 Comprendere le esigenze e
+- ISO 9001:2015 e ISO/IEC 27001:2024+A1, 4.2 Comprendere le esigenze e
   le aspettative delle parti interessate
 - 27001:2024+A1, Allegato A: 5.28 Raccolta di prove, 5.31 Requisiti
   legali, statutari, regolamentari e contrattuali, 5.32 Diritti di

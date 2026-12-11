@@ -10,7 +10,7 @@
 > **Tipo di documento:** Registro. Si aggiorna direttamente in questo file quando cambia una comunicazione prevista. Lo aggiorna RSGI.
 
 Piano delle comunicazioni rilevanti per il Sistema di Gestione Integrato
-(ISO 9001:2026 e ISO/IEC 27001:2024+A1, 7.4 Comunicazione; [PO07](PO07%20-%20Politica%20Gestione%20della%20Comunicazione.md)). Per
+(ISO 9001:2015 e ISO/IEC 27001:2024+A1, 7.4 Comunicazione; [PO07](PO07%20-%20Politica%20Gestione%20della%20Comunicazione.md)). Per
 ogni comunicazione indica cosa si comunica, chi, a chi, quando, come e
 dove ne resta traccia. Le comunicazioni operative di commessa seguono
 [PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md); quelle commerciali e di marketing la politica [PO07](PO07%20-%20Politica%20Gestione%20della%20Comunicazione.md).

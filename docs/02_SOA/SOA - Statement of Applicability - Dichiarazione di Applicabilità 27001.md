@@ -20,7 +20,7 @@
 
 ## Riepilogo
 
-**93 controlli**: 93 applicabili, di cui 92 attuati e 1 non ancora attuati; 0 non applicabili.
+**93 controlli**: 93 applicabili, di cui 91 attuati e 2 non ancora attuati; 0 non applicabili.
 
 Motivo di inclusione: **L** = Requisito legale · **C** = Obbligo contrattuale · **B** = Requisito business / best practice · **R** = Risultato analisi dei rischi.
 Clic sull'ID per aprire il dettaglio del controllo.
@@ -108,7 +108,7 @@ Clic sull'ID per aprire il dettaglio del controllo.
 | [8.3](#c-8-3) | Restrizione degli accessi alle informazioni | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.4](#c-8-4) | Controllo degli accessi al codice sorgente dei programmi | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/) |
 | [8.5](#c-8-5) | Autenticazione sicura | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
-| [8.6](#c-8-6) | Gestione della capacità | Sì | Sì | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.6](#c-8-6) | Gestione della capacità | Sì | No | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.7](#c-8-7) | Protezione contro il malware | Sì | Sì | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/) |
 | [8.8](#c-8-8) | Gestione delle vulnerabilità tecniche | Sì | Sì | L B R | [PR23.1](../../A_MINACCE%20%26%20VULNERABILITA_/PR23.1%20-%20Gestione%20delle%20Minacce%20e%20delle%20Vulnerabilit%C3%A0%20Tecniche/), [PR11.1](../../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno/), [MDPR11.1.A](../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/) |
 | [8.9](#c-8-9) | Gestione delle configurazioni sicure e dell’hardening | Sì | Sì | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
@@ -122,9 +122,9 @@ Clic sull'ID per aprire il dettaglio del controllo.
 | [8.17](#c-8-17) | Sincronizzazione degli orologi | Sì | Sì | B | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.18](#c-8-18) | Uso di programmi di utilità privilegiati | Sì | Sì | L B R | [PR16.1](../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/), [ALPR05.1.G](../../7_GESTIONE%20RISORSE/ALPR05.1.G%20-%20Lista%20software%20permessi/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.19](#c-8-19) | Installazione del software sui sistemi di produzione | Sì | Sì | B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [ALPR05.1.G](../../7_GESTIONE%20RISORSE/ALPR05.1.G%20-%20Lista%20software%20permessi/) |
-| [8.20](#c-8-20) | Sicurezza delle reti | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
-| [8.21](#c-8-21) | Sicurezza dei servizi di rete | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
-| [8.22](#c-8-22) | Segregazione delle reti | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
+| [8.20](#c-8-20) | Sicurezza delle reti | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [ALPR18.1.A](../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/) |
+| [8.21](#c-8-21) | Sicurezza dei servizi di rete | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [ALPR18.1.A](../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/) |
+| [8.22](#c-8-22) | Segregazione delle reti | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/), [ALPR18.1.A](../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/) |
 | [8.23](#c-8-23) | Filtro del web | Sì | Sì | B R | [REG01](../../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali/), [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.24](#c-8-24) | Uso della crittografia | Sì | Sì | L B R | [PR32.1](../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/) |
 | [8.25](#c-8-25) | Ciclo di vita dello sviluppo sicuro | Sì | Sì | B | [PO25](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/PO25%20-%20Sviluppo%20Sicuro/), [ALPO25.A](../../A_PROGETTAZIONE%20%26%20SVILUPPO%20SICURO/ALPO25.A%20-%20Linee%20guida%20per%20lo%20sviluppo%20software/) |
@@ -981,11 +981,11 @@ Clic sull'ID per aprire il dettaglio del controllo.
 </details>
 
 <details class="soa-ctrl" id="c-8-6">
-<summary><strong>8.6</strong> Gestione della capacità <span class="soa-stato">Applicabile: Sì · Attuato: Sì</span></summary>
+<summary><strong>8.6</strong> Gestione della capacità <span class="soa-stato">Applicabile: Sì · Attuato: No</span></summary>
 <table class="soa-scheda">
 <tr><th>Controllo</th><td>Gestione della capacità<br/>(Capacity management)<br><em>The use of resources should be monitored and adjusted in line with current and expected capacity requirements.</em></td></tr>
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
-<tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
+<tr><th>Applicabile / Attuato</th><td>Sì / No</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (24/11/2026):</strong> nessun controllo automatico delle risorse del server (disco, memoria, carico). Arriva con il monitoraggio dal server secondario, entro febbraio 2027 (azione T32 del piano di trattamento MDPR33.1.B).<br/><br/>Le risorse infrastrutturali e le capacità dei sistemi utilizzati per l’erogazione dei servizi sono monitorate e gestite al fine di garantire adeguate prestazioni e continuità operativa. Eventuali esigenze di incremento delle risorse vengono valutate e pianificate in funzione dell’evoluzione dei progetti e dei carichi di lavoro.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a></td></tr>
@@ -1104,7 +1104,7 @@ Clic sull'ID per aprire il dettaglio del controllo.
 <tr><th>Set di controlli</th><td>ISO27001 - Annex A</td></tr>
 <tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
-<tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (23/11/2026):</strong> in ERA attuato solo su 4 dei 40 asset collegati.<br/><br/>L’organizzazione utilizza sistemi che registrano gli accessi e le attività rilevanti sugli strumenti informatici utilizzati.<br/><br/>I log sono gestiti automaticamente dai servizi adottati e consentono la tracciabilità delle operazioni effettuate, contribuendo alla sicurezza delle informazioni.</td></tr>
+<tr><th>Descrizione dell'attuazione</th><td>Sui server nessuno accede a mano: ogni modifica è un commit nel repository dell’infrastruttura, applicato da una GitHub Action con Ansible. La cronologia dei commit e lo storico delle esecuzioni delle GitHub Action valgono come registro degli accessi amministrativi ai server; RSGI lo controlla una volta l’anno (PR32.1 §9).<br/><br/>L’organizzazione utilizza sistemi che registrano gli accessi e le attività rilevanti sugli strumenti informatici utilizzati.<br/><br/>I log sono gestiti automaticamente dai servizi adottati e consentono la tracciabilità delle operazioni effettuate, contribuendo alla sicurezza delle informazioni.</td></tr>
 <tr><th>Riferimenti documentali</th><td><a href="../../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi/">PR16.1 - Gestione degli Accessi</a><br/><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/><a href="../../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit/">MDPR11.1.A - Programma Audit (§6 verifiche tecniche)</a></td></tr>
 <tr><th>Attributi ISO/IEC 27002</th><td>Tipo di controllo: #Detective<br>Proprietà di sicurezza: #Confidentiality <br/>#Integrity <br/>#Availability<br>Concetti cybersecurity: #Detect<br>Capacità operative: #Information_security_event_management<br>Domini di sicurezza: #Protection <br/>#Defence<br>Processi: #Monitoraggio dei Sistemi e Logging</td></tr>
 </table>
@@ -1170,7 +1170,7 @@ Clic sull'ID per aprire il dettaglio del controllo.
 <tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>L’unica infrastruttura di rete presente è un router con password WPA2 con firewall integrato</td></tr>
-<tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/>Schema ICT (documento riservato, fuori dal repository)</td></tr>
+<tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/">ALPR18.1.A - Pianta della sede e infrastruttura ICT (§6.2 Schema di rete)</a></td></tr>
 <tr><th>Attributi ISO/IEC 27002</th><td>Tipo di controllo: #Preventive <br/>#Detective<br>Proprietà di sicurezza: #Confidentiality <br/>#Integrity <br/>#Availability<br>Concetti cybersecurity: #Protect <br/>#Detect<br>Capacità operative: #System_and_network_security<br>Domini di sicurezza: #Protection<br>Processi: #Sicurezza Sistemi e Reti</td></tr>
 </table>
 </details>
@@ -1183,7 +1183,7 @@ Clic sull'ID per aprire il dettaglio del controllo.
 <tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td>I servizi di rete utilizzati dall’organizzazione sono forniti da piattaforme cloud e SaaS che garantiscono adeguati livelli di sicurezza, inclusi autenticazione, autorizzazione e cifratura delle comunicazioni.<br/><br/>L’accesso è limitato agli utenti autorizzati e gestito</td></tr>
-<tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/>Schema ICT (documento riservato, fuori dal repository)</td></tr>
+<tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/">ALPR18.1.A - Pianta della sede e infrastruttura ICT (§6.2 Schema di rete)</a></td></tr>
 <tr><th>Attributi ISO/IEC 27002</th><td>Tipo di controllo: #Preventive<br>Proprietà di sicurezza: #Confidentiality #Integrity <br/>#Availability<br>Concetti cybersecurity: #Protect<br>Capacità operative: #System_and_network_security<br>Domini di sicurezza: #Protection<br>Processi: #Sicurezza Sistemi e Reti</td></tr>
 </table>
 </details>
@@ -1196,7 +1196,7 @@ Clic sull'ID per aprire il dettaglio del controllo.
 <tr><th>Applicabile / Attuato</th><td>Sì / Sì</td></tr>
 <tr><th>Motivo di inclusione</th><td>Requisito legale, Requisito business / best practice, Risultato analisi dei rischi</td></tr>
 <tr><th>Descrizione dell'attuazione</th><td><strong>Non ancora attuato (24/11/2026):</strong> firewall attivo sul server con sole porte web e SSH consentite, ma la scansione esterna del 24/11/2026 ha rilevato servizi in container raggiungibili oltre le regole del firewall. Rischio accettato temporaneamente dall'Amministratore Unico il 24/11/2026, da mitigare con l'azione T31 del piano di trattamento MDPR33.1.B.<br/><br/>L’organizzazione utilizza infrastrutture e servizi cloud che prevedono la separazione logica degli ambienti e dei servizi esposti, adottando meccanismi di segregazione delle reti e di isolamento delle risorse messi a disposizione dai fornitori delle piattaforme utilizzate. L’accesso ai servizi è limitato agli utenti autorizzati e gestito mediante configurazioni dedicate e controlli di autenticazione.</td></tr>
-<tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/>Schema ICT (documento riservato, fuori dal repository)</td></tr>
+<tr><th>Riferimenti documentali</th><td><a href="../../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell%27Infrastruttura%20IT/">PR32.1 - Gestione delle Configurazioni e dell'Infrastruttura IT</a><br/><a href="../../A_SICUREZZA%20FISICA%20AMBIENTALE/ALPR18.1.A%20-%20Pianta%20della%20sede%20e%20infrastruttura%20ICT/">ALPR18.1.A - Pianta della sede e infrastruttura ICT (§6.2 Schema di rete)</a></td></tr>
 <tr><th>Attributi ISO/IEC 27002</th><td>Tipo di controllo: #Preventive<br>Proprietà di sicurezza: #Confidentiality <br/>#Integrity <br/>#Availability<br>Concetti cybersecurity: #Protect<br>Capacità operative: #System_and_network_security<br>Domini di sicurezza: #Protection<br>Processi: #Sicurezza Sistemi e Reti</td></tr>
 </table>
 </details>

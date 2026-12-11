@@ -260,10 +260,8 @@ organizzazioni esterne.
 
 **Sistema di Gestione Integrato Qualità e Sicurezza delle Informazioni**
 
-Norme di riferimento: ISO 9001:2026 e UNI CEI EN ISO/IEC
+Norme di riferimento: ISO 9001:2015 e UNI CEI EN ISO/IEC
 27001:2024+A1:2024.
-La certificazione è sulla ISO 9001:2015: il sistema è impostato sulla
-ISO 9001:2026, che ne copre i requisiti.
 
 *“Progettazione, sviluppo software e consulenza in particolare in
 ambito deep tech”*

@@ -8,30 +8,22 @@
 <tr><td>1.0</td><td>30/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
 </table>
 
-> **Tipo di documento:** Registro. Si aggiorna direttamente in questo file: il piano si prepara ogni anno (gennaio) e ogni corso svolto si registra nella tabella di verifica. Lo aggiorna RSGI.
+> **Tipo di documento:** Modello. Non si compila: ogni anno (gennaio) RSGI lo copia in B_REGISTRAZIONI/Formazione/[aaaa] (oppure [aaaa]-[aaaa] se il piano è a cavallo di due anni) con il nome «MDPR06.1.C - Piano della formazione - [aaaa]», compila la copia e vi registra ogni corso svolto nella tabella di verifica. Questo file resta vuoto. Piano in corso: [2026-2027](../B_REGISTRAZIONI/Formazione/2026-2027/MDPR06.1.C%20-%20Piano%20della%20formazione%20-%202026-2027.md).
 
-## Piano 2026–2027
+## Piano [aaaa]
 
-Il piano si aggiorna durante l'anno ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md)): ogni corso svolto si
-consuntiva nella tabella di verifica. L'efficacia si verifica oralmente
-a fine corso, con un unico esito per tutti i partecipanti, registrato
-nella colonna «Esito della verifica». Fa eccezione F06, che ha un test
-individuale con un esito per ogni persona.
+Il piano si aggiorna durante l'anno ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md), [PR06.1](PR06.1%20-%20Gestione%20delle%20Performance.md) §4): ogni corso svolto si
+consuntiva nella tabella di verifica. [Indicare come si verifica l'efficacia dei corsi del piano, per esempio
+verifica orale a fine corso con un esito unico per tutti i partecipanti, oppure test individuale.]
 
 ### Pianificazione
 
 | Codice | Formazione da effettuare | Obiettivi della formazione | Rilascio certificazione | A cura di | Partecipanti | Modalità | Periodo previsto | Durata |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| F01 | Tecniche di sviluppo agentico | Uso di agenti e strumenti di IA nello sviluppo, limitato a GitHub Copilot, unico strumento autorizzato ([PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) §2.3) | No | CTO (interno) | Team di sviluppo | Online | 2026–2027 | 4 ore |
-| F02 | Tecniche di sviluppo e coding | Aggiornamento sulle tecniche di sviluppo e sulla qualità del codice | No | CTO (interno) | Team di sviluppo | Online | 2026–2027 | 4 ore |
-| F04 | Motori 3D e di gioco | Competenze 3D e di sviluppo con motori di gioco per i progetti dei clienti | No | CTO (interno) | Team di sviluppo | Online | 2026–2027 | 8 ore |
-| F06 | Sicurezza delle informazioni e privacy | Consapevolezza del 100% del team ([MDPO03.A](../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md), obiettivo 5; 27001 7.3 e A.6.3) | No | CISO, Referente Privacy (contenuti) | Tutto il personale, compreso l'IT esterno | In sede, con lo strumento «Sicurezza in gioco», con la supervisione di RSGI, del CEO o dell'Amministrazione | Entro il 15/01/2027 | Circa 1 ora |
+| F01 | | | | | | | | |
 
 ### Verifica dell'efficacia e consuntivo
 
 | Codice | Verifica dell'efficacia: data pianificata | Verifica dell'efficacia: metodologia | Data di svolgimento o motivo della non erogazione | Esito della verifica |
 | --- | --- | --- | --- | --- |
-| F01 | Fine corso | Verifica orale a fine corso, un esito unico per il corso | | |
-| F02 | Fine corso | Verifica orale a fine corso, un esito unico per il corso | | |
-| F04 | Fine corso | Verifica orale a fine corso, un esito unico per il corso | | |
-| F06 | Fine corso | Test individuale nello strumento «Sicurezza in gioco»: soglia 80% in ogni tema e sul totale; l'esito di ogni persona è nella mail inviata a RSGI e nel PDF | | |
+| F01 | | | | |

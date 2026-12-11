@@ -18,7 +18,7 @@ l'Amministratore Unico nella valutazione annuale ([PR06.1](PR06.1%20-%20Gestione
 competenze dell'Amministratore Unico e dell'Amministrazione sono
 descritte nel Mansionario ([ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario.md)).
 
-| Persona | Ruolo | Competenze tecniche | Livello | Formazione prevista ([MDPR06.1.C](MDPR06.1.C%20-%20Piano%20della%20formazione_%5Baaaa%5D.md)) |
+| Persona | Ruolo | Competenze tecniche | Livello | Formazione prevista ([MDPR06.1.C](../B_REGISTRAZIONI/Formazione/2026-2027/MDPR06.1.C%20-%20Piano%20della%20formazione%20-%202026-2027.md)) |
 | --- | --- | --- | --- | --- |
 | Alessandro Castrovillari | Sviluppatore senior | C/C++ (C++20), Qt, Unity, Unreal, VR/AR (HoloLens 2), WebGL/Three.js, Python, SQL | | |
 | Andrea Quidacciolu Turcatti | Sviluppatore | C++, Python, Unreal Engine 5, ottimizzazione numerica, NLP e LLM (PyTorch), Git; laurea in Matematica | | |
@@ -56,7 +56,7 @@ Per ogni persona l'Amministratore Unico scrive il livello da 1 a 3
 (legenda sopra) nella valutazione annuale ([PR06.1](PR06.1%20-%20Gestione%20delle%20Performance.md)). «—» indica un
 livello non ancora valutato. Nelle colonne «Obiettivi» e «Formazione» si
 scrivono le attività di miglioramento decise, collegate al piano della
-formazione [MDPR06.1.C](MDPR06.1.C%20-%20Piano%20della%20formazione_%5Baaaa%5D.md). Le competenze dell'Amministratore Unico sono
+formazione [MDPR06.1.C](../B_REGISTRAZIONI/Formazione/2026-2027/MDPR06.1.C%20-%20Piano%20della%20formazione%20-%202026-2027.md). Le competenze dell'Amministratore Unico sono
 descritte nel Mansionario ([ALPO01.B](../01_POLITICA%20SISTEMA%20INTEGRATO/ALPO01.B%20-%20Mansionario.md)).
 
 ## Soft Skills

@@ -23,7 +23,7 @@ La politica stabilisce i principi di Vectorlab per la qualità, la sicurezza del
 - [ALPO01.A](ALPO01.A%20-%20Organigramma.md) – Organigramma · [ALPO02.A](../4_CONTESTO/ALPO02.A%20-%20Contesto%20e%20Processi.md) – Contesto e Processi · [ALPO02.B](../4_CONTESTO/ALPO02.B-%20Analisi%20Stakeholder.md) – Analisi Stakeholder
 - [PO02](../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto.md) – Gestione del Contesto · [MDPO03.A](../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md) – Lista Obiettivi · [PO31](../A_CONFORMITA_/PO31%20-%20Misure%20di%20sicurezza%20protezione%20dati%20personali.md) – Misure di sicurezza protezione dati personali
 - [PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) – Digital · [PR09.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20Commerciale.md) – Gestione Commerciale
-- ISO 9001:2026 – Sistemi di gestione per la qualità; il sistema è conforme alla ISO 9001:2026; la certificazione è sulla ISO 9001:2015
+- ISO 9001:2015 – Sistemi di gestione per la qualità
 - UNI CEI EN ISO/IEC 27001:2024+A1:2024 – Sistemi di gestione per la sicurezza delle informazioni
 - Regolamento UE 2016/679 (GDPR)
 - [MDPO29.C](../A_CONFORMITA_/MDPO29.C%20-%20Elenco%20leggi%2C%20regolamenti%20e%20norme%20applicabili.md) – Elenco leggi, regolamenti e norme applicabili
@@ -76,7 +76,7 @@ Vectorlab si impegna a:
 
 - comprendere le esigenze dei clienti e fornire servizi che le soddisfino, nei tempi e con la qualità concordati;
 - proteggere le persone e il patrimonio informativo da minacce interne o esterne, intenzionali o accidentali, e svolgere il proprio business nel rispetto della sicurezza delle informazioni;
-- attuare, gestire, monitorare, riesaminare e migliorare il Sistema di Gestione Integrato secondo la UNI CEI EN ISO/IEC 27001:2024+A1:2024, la ISO 9001:2026 (certificazione sulla ISO 9001:2015, i cui requisiti sono coperti) e il Regolamento UE 2016/679;
+- attuare, gestire, monitorare, riesaminare e migliorare il Sistema di Gestione Integrato secondo la UNI CEI EN ISO/IEC 27001:2024+A1:2024, la ISO 9001:2015 e il Regolamento UE 2016/679;
 - garantire a clienti e dipendenti prodotti sicuri e di qualità;
 - valorizzare il capitale umano, suo asset fondamentale, con formazione continua e condivisione della conoscenza, allineate agli standard di sicurezza e qualità.
 

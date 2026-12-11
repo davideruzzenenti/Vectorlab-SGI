@@ -77,7 +77,7 @@ nell'offerta ([PR09.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR09.1%20-%20Gestione%20C
 | Riferimento | Contenuto in breve | Applicabilità | Come lo rispettiamo | Owner |
 | --- | --- | --- | --- | --- |
 | UNI CEI EN ISO/IEC 27001:2024 + A1:2024 | Sistema di gestione per la sicurezza delle informazioni | Applicabile (certificazione) | Intero SGI, SoA | RSGI |
-| ISO 9001:2026 (certificazione sulla ISO 9001:2015) | Sistema di gestione per la qualità | Applicabile (certificazione) | Intero SGI | RSGI |
+| ISO 9001:2015 | Sistema di gestione per la qualità | Applicabile (certificazione) | Intero SGI | RSGI |
 | ISO/IEC 27002:2022 | Linee guida per i controlli di sicurezza | Citata nella SoA per la descrizione e gli attributi dei controlli; norma non posseduta: i controlli applicati sono quelli dell'Allegato A della ISO/IEC 27001 | SoA | CISO |
 | ISO/IEC 27005:2022 e ISO 31000:2018 | Gestione del rischio | Riferimento per la metodologia | [PR33.1](../6.1_ANALISI%20DEI%20RISCHI/PR33.1%20-%20Processo%20Analisi%20del%20Rischio%20e%20Trattamento.md) | CISO |
 | ISO 19011:2018 | Linee guida per gli audit dei sistemi di gestione | Riferimento per gli audit interni | [PR11.1](../9.2_AUDIT%20INTERNO/PR11.1%20-%20Audit%20Interno.md) | RSGI |

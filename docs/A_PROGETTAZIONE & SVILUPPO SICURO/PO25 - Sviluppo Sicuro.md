@@ -31,7 +31,7 @@ descritto in [PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) -
 - ISO/IEC 27001 (UNI CEI EN ISO/IEC 27001:2024+A1:2024), Annex A:
   A.5.8, A.8.4, A.8.8, A.8.25, A.8.26, A.8.27, A.8.28, A.8.29, A.8.31,
   A.8.33; A.8.30 per lo sviluppo affidato all'esterno (§6)
-- ISO 9001:2026, 8.3 Progettazione e sviluppo di prodotti e servizi
+- ISO 9001:2015, 8.3 Progettazione e sviluppo di prodotti e servizi
 - [PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) - Digital; [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) - Gestione degli Accessi; [PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md) -
   Eventi e incidenti; [PR26.1](../A_FORNITORI/PR26.1%20-%20Gestione%20dei%20fornitori.md) - Fornitori; [REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) - Regolamento
   sull'utilizzo degli strumenti aziendali

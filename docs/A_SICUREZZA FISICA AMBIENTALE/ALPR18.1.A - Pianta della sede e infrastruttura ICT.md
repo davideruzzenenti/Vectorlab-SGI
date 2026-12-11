@@ -11,7 +11,7 @@
 
 ## 1 Scopo
 
-Questo documento mostra la sede di Vectorlab e la sua infrastruttura ICT: il perimetro fisico, gli accessi, le aree, i presidi e i collegamenti di rete. Serve per i controlli 7.1, 7.2 e 7.8 della SoA.
+Questo documento mostra la sede di Vectorlab e la sua infrastruttura ICT: il perimetro fisico, gli accessi, le aree, i presidi e i collegamenti di rete. Serve per i controlli 7.1, 7.2, 7.8 e 8.20 della SoA.
 
 ## 2 Sede
 
@@ -62,22 +62,29 @@ Il perimetro di sicurezza di Vectorlab è dato dai muri perimetrali dell'apparta
 
 | Dispositivo | Posizione | A cosa serve | Gestito da |
 | --- | --- | --- | --- |
-| Router con firewall integrato e Wi-Fi, modello FGA2130FWB (indicato come «Modem» nella pianta) | Open space, sulla scrivania lungo la parete finestrata | Collegamento a Internet, firewall e Wi-Fi dell'ufficio | System Administrator |
-| Portatili | Uno per persona | Lavoro quotidiano; dischi cifrati con BitLocker | Ogni persona ([REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) §3) |
+| Router Fastweb con firewall integrato e Wi-Fi (WPA2), modello FGA2130FWB (indicato come «Modem» nella pianta) | Open space, sulla scrivania lungo la parete finestrata | Collegamento a Internet (fibra Fastweb), firewall e Wi-Fi dell'ufficio. Oggi non è impostato alcun filtro di navigazione | System Administrator |
+| Portatili Windows | Uno per persona | Lavoro quotidiano; collegati in Wi-Fi; dischi cifrati con BitLocker; ora sincronizzata in automatico da Windows | Ogni persona ([REG01](../7_GESTIONE%20RISORSE/REG01%20-%20Regolamento%20sull%E2%80%99utilizzo%20degli%20strumenti%20aziendali.md) §3) |
 
 Non esiste una rete per gli ospiti ([PR32.1](../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell'Infrastruttura%20IT.md) §10).
 
-### 6.2 Collegamenti
+### 6.2 Schema di rete
 
-Internet (provider) → router con firewall integrato e Wi-Fi → portatili.
+![Schema di rete VectorLab](schema-rete-vectorlab.svg)
 
-In ufficio c'è un solo apparato di rete: non ci sono switch né firewall separati.
+Lo schema non contiene indirizzi IP né credenziali.
+
+- **Ufficio:** Internet (fibra Fastweb) → router Fastweb con firewall integrato → Wi-Fi → portatili. In ufficio c'è un solo apparato di rete: non ci sono switch, firewall separati né cavi di rete.
+- **Server:** i portatili raggiungono il server dedicato solo via web (HTTPS). Nessuno accede al server via SSH a mano: ogni modifica passa da una GitHub Action che applica la configurazione Ansible scritta nel repository dell'infrastruttura (infrastructure as code, [PR32.1](../A_ASSET%20%26%20CONFIGURAZIONE/PR32.1%20-%20Gestione%20delle%20Configurazioni%20e%20dell'Infrastruttura%20IT.md)).
+- **Backup:** il server virtuale, sempre presso Aruba, conserva le copie di backup del server dedicato ([PR21.1](../A_BACKUP%20%26%20RESTORE/PR21.1%20-%20Gestione%20dei%20Backup%20e%20Restore.md)).
+- **Servizi cloud:** Google Workspace, GitHub, ClickUp e Bitwarden si usano via HTTPS con MFA obbligatoria.
+- **In preparazione:** VPN aziendale con DNS filtrato.
 
 ### 6.3 Fuori sede
 
 | Componente | Dove | Note |
 | --- | --- | --- |
-| Server dedicato | Aruba (data center del fornitore) | Aperte solo le porte 22, 80 e 443 (firewall ufw); accesso SSH solo dalla pipeline CI con Ansible |
+| Server dedicato | Aruba (data center del fornitore) | Aperte solo le porte 22, 80 e 443 (firewall ufw); accesso SSH solo dalla GitHub Action con Ansible; si può spegnere dal pannello Aruba |
+| Server virtuale per i backup | Aruba (data center del fornitore) | Riceve le copie di backup del server dedicato |
 | Servizi cloud | Google Workspace, GitHub, ClickUp, Bitwarden | Accesso con MFA obbligatoria |
 
 ## 7 Aggiornamento
