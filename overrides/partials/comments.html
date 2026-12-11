@@ -1,24 +1,86 @@
 {#-
   Commenti Giscus (GitHub Discussions) su ogni pagina del sito SGI.
+  Pulsante "Commenti" fisso in basso a destra che apre un pannello laterale.
   Per spegnerli su una singola pagina: mettere "comments: false" nel front matter.
   Codici presi da https://giscus.app il 11/12/2026.
 -#}
 {% if page.meta.comments != false %}
-  <h2 id="__comments">{{ lang.t("meta.comments") }}</h2>
-  <script src="https://giscus.app/client.js"
-          data-repo="davideruzzenenti/Vectorlab-SGI"
-          data-repo-id="R_kgDOTS3kPg"
-          data-category="Announcements"
-          data-category-id="DIC_kwDOTS3kPs4DNL8S"
-          data-mapping="pathname"
-          data-strict="1"
-          data-reactions-enabled="0"
-          data-emit-metadata="0"
-          data-input-position="top"
-          data-theme="dark"
-          data-lang="it"
-          data-loading="lazy"
-          crossorigin="anonymous"
-          async>
+  <style>
+    .sgi-commenti-btn {
+      position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 6;
+      display: flex; align-items: center; gap: .4rem;
+      padding: .6rem 1rem; border: 0; border-radius: 2rem; cursor: pointer;
+      background: var(--md-accent-fg-color); color: var(--md-accent-bg-color);
+      font: inherit; font-size: .8rem; font-weight: 700;
+      box-shadow: 0 .2rem .6rem rgba(0,0,0,.4);
+    }
+    .sgi-commenti-btn svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
+    .sgi-commenti-pannello {
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 7;
+      width: min(30rem, 100vw); overflow-y: auto;
+      padding: 1rem 1.2rem 2rem;
+      background: var(--md-default-bg-color);
+      border-left: 1px solid var(--md-default-fg-color--lightest);
+      box-shadow: -.4rem 0 1rem rgba(0,0,0,.4);
+      transform: translateX(100%); transition: transform .25s ease;
+    }
+    .sgi-commenti-pannello.aperto { transform: none; }
+    .sgi-commenti-testa {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: .8rem;
+    }
+    .sgi-commenti-testa strong { font-size: .9rem; }
+    .sgi-commenti-chiudi {
+      border: 0; background: none; cursor: pointer; font-size: 1.4rem;
+      color: var(--md-default-fg-color); line-height: 1;
+    }
+  </style>
+
+  <button class="sgi-commenti-btn" type="button" aria-controls="sgi-commenti" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Z"/></svg>
+    Commenti
+  </button>
+
+  <aside id="sgi-commenti" class="sgi-commenti-pannello" aria-label="Commenti" aria-hidden="true">
+    <div class="sgi-commenti-testa">
+      <strong>Commenti su questa pagina</strong>
+      <button class="sgi-commenti-chiudi" type="button" aria-label="Chiudi">&times;</button>
+    </div>
+    <script src="https://giscus.app/client.js"
+            data-repo="davideruzzenenti/Vectorlab-SGI"
+            data-repo-id="R_kgDOTS3kPg"
+            data-category="Announcements"
+            data-category-id="DIC_kwDOTS3kPs4DNL8S"
+            data-mapping="pathname"
+            data-strict="1"
+            data-reactions-enabled="0"
+            data-emit-metadata="0"
+            data-input-position="top"
+            data-theme="dark"
+            data-lang="it"
+            crossorigin="anonymous"
+            async>
+    </script>
+  </aside>
+
+  <script>
+    (function () {
+      var btn = document.querySelector(".sgi-commenti-btn");
+      var pannello = document.getElementById("sgi-commenti");
+      var chiudi = pannello.querySelector(".sgi-commenti-chiudi");
+      function imposta(aperto) {
+        pannello.classList.toggle("aperto", aperto);
+        pannello.setAttribute("aria-hidden", String(!aperto));
+        btn.setAttribute("aria-expanded", String(aperto));
+        btn.style.display = aperto ? "none" : "";
+      }
+      btn.addEventListener("click", function () { imposta(true); });
+      chiudi.addEventListener("click", function () { imposta(false); });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") imposta(false);
+      });
+      /* Dopo l'accesso con GitHub si torna sulla pagina: riapre il pannello */
+      if (location.search.indexOf("giscus=") !== -1) imposta(true);
+    })();
   </script>
 {% endif %}
