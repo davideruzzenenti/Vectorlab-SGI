@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{#-
+  Hypothesis: annotazioni evidenziando il testo (barra a destra della pagina).
+  Si affianca ai commenti Giscus del pulsante "Commenti".
+-#}
+{% block extrahead %}
+  {{ super() }}
+  <script type="application/json" class="js-hypothesis-config">
+    { "openSidebar": false, "showHighlights": "always" }
+  </script>
+  <script src="https://hypothes.is/embed.js" async></script>
+{% endblock %}
