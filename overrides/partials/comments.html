@@ -1,10 +1,11 @@
 {#-
   Commenti Giscus (GitHub Discussions) su ogni pagina del sito SGI.
   Pulsante "Commenti" fisso in basso a destra che apre un pannello laterale.
+  Interruttore generale: "extra: giscus: true/false" in mkdocs.yml.
   Per spegnerli su una singola pagina: mettere "comments: false" nel front matter.
   Codici presi da https://giscus.app il 11/12/2026.
 -#}
-{% if page.meta.comments != false %}
+{% if config.extra.giscus and page.meta.comments != false %}
   <style>
     .sgi-commenti-btn {
       position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 6;
