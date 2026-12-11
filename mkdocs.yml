@@ -2,6 +2,7 @@ site_name: Vectorlab SGI
 site_description: Sistema di Gestione Integrato - Documentazione ISO
 theme:
   name: material
+  custom_dir: overrides
   language: it
   palette:
     scheme: slate
