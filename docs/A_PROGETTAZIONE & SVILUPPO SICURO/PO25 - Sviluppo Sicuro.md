@@ -107,12 +107,27 @@ compromesso: si cambia subito e si segnala come evento di sicurezza
 
 ### 5.1 Requisiti
 
-All'avvio della commessa il PM raccoglie con il cliente i requisiti,
-compresi quelli di sicurezza e privacy (ISO 9001 8.3; A.8.26).
-Requisiti, documentazione tecnica e piano di test li scrive il cliente
-nei propri strumenti; il team lavora su quella documentazione (deciso
-il 23/11/2026). Se il software tratta dati personali, i requisiti di privacy
-by design li indica il cliente, che è titolare del trattamento.
+All'avvio di ogni commessa il PM raccoglie con il cliente i requisiti,
+compresi quelli di sicurezza e privacy (ISO 9001 8.3; A.8.25, A.8.26).
+
+Quando il team lavora negli strumenti e secondo il processo del cliente,
+requisiti, documentazione tecnica e piano di test restano negli
+strumenti del cliente ([PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) §2.3).
+
+Quando Vectorlab progetta e sviluppa con strumenti propri
+([PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) §2.6), il progetto si gestisce con il **modello ClickUp
+«Gestione ISO del progetto»** (spazio PROGETTI › cartella TEMPLATE):
+all'avvio si crea la cartella del progetto da quel modello e si
+compilano i task di avvio, a partire dalla **Scheda di progetto**
+(obiettivo, requisiti funzionali, requisiti di sicurezza e privacy e
+come sono stati raccolti, accorgimenti di sicurezza adottati,
+architettura, piano, verifiche e validazione previste). Lo sviluppo
+inizia dopo il riesame di avvio con il CTO.
+
+Se il software tratta dati personali, i requisiti di privacy fin dalla
+progettazione li indica il cliente, che è titolare del trattamento;
+Vectorlab li scrive nella Scheda di progetto e li applica nel codice
+(§5.2, principio 8).
 
 ### 5.2 Scrittura del codice
 
@@ -167,6 +182,12 @@ del cliente. Il rilascio in produzione lo decide il cliente.
 Ambienti di sviluppo, test e produzione restano separati come previsto
 dal cliente (A.8.31).
 
+Nei progetti svolti con strumenti di Vectorlab, ogni rilascio in
+produzione si registra con un task «Rilascio [versione]» del modello
+«Gestione ISO del progetto»: test superati, revisione del codice del
+CTO e **ok del cliente allegato** (mail, commento o screenshot se arriva
+in chat). Il rilascio in produzione lo decide il cliente.
+
 ### 5.6 Problemi di sicurezza
 
 Chi scopre un problema di sicurezza (una vulnerabilità, un segreto
@@ -201,5 +222,7 @@ clienti.
 | --- | --- | --- |
 | Pull request con revisione del codice | Repository del cliente o di vectorlab-cg | Secondo il repository |
 | Requisiti e piano di test di progetto | Strumenti del cliente | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
+| Scheda di progetto, riesami, modifiche ai requisiti (progetti con strumenti di Vectorlab) | Cartella del progetto in ClickUp (PROGETTI), lista «Gestione ISO del progetto»; a cura di PM e CTO | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
+| Rilascio in produzione con l'ok del cliente | Task «Rilascio [versione]» della stessa lista; a cura del PM | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
 | Accessi all'organizzazione vectorlab-cg | GitHub; revisione annuale [PR16.1](../A_ACCESSI/PR16.1%20-%20Gestione%20degli%20Accessi.md) §6 | Secondo [MDPO15.A](../A_CLASSIFICAZIONE%20INFORMAZIONI/MDPO15.A%20-%20Data%20Retention%20informazioni%20aziendali.md) |
 | Segnalazioni di problemi di sicurezza | Lista ClickUp «Incidenti» ([PR27.1](../A_EVENTI%20%26%20INCIDENTI/PR27.1%20-%20Gestione%20Incidenti%20e%20Data%20Breach.md)) | Secondo [PR13.1](../10_GESTIONE%20NON%20CONFORMITA_%20E%20MIGLIORAMENTO/PR13.1%20-%20Gestione%20delle%20Non%20Conformit%C3%A0%20e%20Azioni%20di%20Miglioramento.md) |

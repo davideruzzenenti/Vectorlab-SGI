@@ -29,6 +29,19 @@ def tipo(code):
     return "Altro"
 
 
+def cella_esterno(r, k):
+    """Cella della tabella dei documenti esterni. La cella «Dove si conserva» diventa
+    un link cliccabile se la colonna «link» di esterni.csv ha un URL https://."""
+    testo = html.escape((r.get(k) or "").strip())
+    url = (r.get("link") or "").strip()
+    if k != "dove" or not url:
+        return testo
+    if not url.startswith("https://"):
+        print(f"AVVISO: link ignorato per «{r.get('riferimento')}» (serve un URL https://): {url}")
+        return testo
+    return f'<a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener">{testo}</a>'
+
+
 def clean(s):
     s = re.sub(r"<[^>]+>", " ", s)
     s = html.unescape(s).replace("*", "")
@@ -137,7 +150,7 @@ def main():
         "nel file `tools/esterni.csv` quando arriva un documento nuovo (per esempio un contratto).",
         "",
         "<table>\n<tr><th>Riferimento</th><th>Titolo</th><th>Origine</th><th>Versione</th><th>Dove si conserva</th><th>Note</th></tr>\n"
-        + "\n".join("<tr>" + "".join(f"<td>{html.escape((r.get(k) or '').strip())}</td>" for k in
+        + "\n".join("<tr>" + "".join(f"<td>{cella_esterno(r, k)}</td>" for k in
                                        ("riferimento", "titolo", "origine", "versione", "dove", "note")) + "</tr>"
                     for r in esterni)
         + "\n</table>",

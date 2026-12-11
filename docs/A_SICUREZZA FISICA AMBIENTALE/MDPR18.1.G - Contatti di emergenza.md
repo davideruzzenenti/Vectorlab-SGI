@@ -20,12 +20,12 @@ ufficio e nell'archivio dell'Amministrazione, che li tiene aggiornati.
 | --- | --- | --- |
 | Emergenze (polizia, vigili del fuoco, soccorso sanitario) | Numero unico europeo | **112** |
 | Datore di lavoro / gestione dell'emergenza | Amministratore Unico | Copia in ufficio |
-| Addetto antincendio | [DA CONFERMARE: nominativo designato] | Copia in ufficio |
-| Addetto primo soccorso | [DA CONFERMARE: nominativo designato] | Copia in ufficio |
+| Addetto antincendio | Andrea Ruzzenenti | Copia in ufficio |
+| Addetto primo soccorso | Andrea Ruzzenenti | Copia in ufficio |
 | RSPP | Fornitore incaricato ([MDPR26.1.B](../A_FORNITORI/MDPR26.1.B%20-%20Elenco%20fornitori%20qualificati.md)) | Copia in ufficio |
 | RLS | Marco Ottone Casagrande (eletto all'unanimità) | — |
 | RSGI (incidenti di sicurezza delle informazioni) | Davide Ruzzenenti | sicurezza@vectorlab-cg.com |
 | System Administrator (guasti informatici) | Fornitore esterno | Copia in ufficio |
-| Amministratore del condominio / proprietario dei locali | [DA CONFERMARE] | Copia in ufficio |
+| Amministratore del condominio / proprietario dei locali | Proprietario: Sangiorgio Immobiliare, tel. 347 4996134. Amministratore del condominio: Coordinamento Corte Lambruschini, tel. +39 010 561752 | Copia in ufficio |
 | Connettività internet | Fornitore della linea ([MDPR26.1.B](../A_FORNITORI/MDPR26.1.B%20-%20Elenco%20fornitori%20qualificati.md)) | Copia in ufficio |
 | Energia elettrica | Fornitore ([MDPR26.1.B](../A_FORNITORI/MDPR26.1.B%20-%20Elenco%20fornitori%20qualificati.md)) | Copia in ufficio |

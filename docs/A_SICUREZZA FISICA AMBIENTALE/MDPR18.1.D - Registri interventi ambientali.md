@@ -23,10 +23,10 @@ il condominio o il proprietario. Le schede che non servono si tolgono.</span>
 | Verifica | Periodicità | Chi la fa | Ultima | Prossima |
 | --- | --- | --- | --- | --- |
 | Cassetta di primo soccorso (contenuto e scadenze, D.M. 388/2003) | Ogni 6 mesi | Amministrazione | | |
-| Estintori [DA CONFERMARE: presenti nei locali o gestiti dal condominio] | Ogni 6 mesi | Ditta incaricata | | |
-| Luci di emergenza [DA CONFERMARE] | Ogni anno | Ditta incaricata o condominio | | |
-| Impianto di messa a terra [DA CONFERMARE] | Ogni 5 anni | Ditta incaricata o proprietario | | |
-| Filtri dei condizionatori [DA CONFERMARE: presenti] | Ogni anno | Ditta incaricata | | |
+| Estintori (di Vectorlab) | Ogni 6 mesi | Sicurnet | | |
+| Luci di emergenza | Ogni anno | Ditta incaricata o condominio | | |
+| Impianto elettrico e messa a terra (verifica certificata) | Ogni 5 anni | Tecnico abilitato incaricato | | |
+| Filtri dei condizionatori | Ogni anno | Ditta incaricata | | |
 | Prova di evacuazione | Ogni anno | Datore di lavoro con RSPP | | |
 
 ## 2 Cassetta di primo soccorso

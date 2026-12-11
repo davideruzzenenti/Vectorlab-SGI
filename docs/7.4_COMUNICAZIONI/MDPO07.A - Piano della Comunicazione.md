@@ -60,17 +60,54 @@ incidente).
 
 ## 3 Testo del promemoria su come segnalare
 
-Da copiare nella mail a comunicazioni@ (ogni 6 mesi, §1).
+Da copiare nella mail a comunicazioni@ (ogni 6 mesi, §1). Prima della
+spedizione RSGI aggiorna il testo se sono cambiati indirizzi, regole o
+formazione.
 
-> **Oggetto:** Promemoria: come segnalare un problema
+**Primo invio:** 09/12/2026, da Davide Ruzzenenti a
+comunicazioni@vectorlab-cg.com, con il testo qui sotto (chiude l'OSS 47
+dell'audit interno del 25-26/11/2026). Invii successivi: gennaio e
+luglio.
+
+> **Oggetto:** Sicurezza e segnalazioni: cosa sapere (comunicazione semestrale)
 >
-> Ciao a tutti, un breve promemoria su dove scrivere:
+> Ciao a tutti,
 >
-> - **qualcosa non va con la sicurezza** (mail sospetta, portatile perso,
->   accesso strano, dato finito nel posto sbagliato):
->   **sicurezza@vectorlab-cg.com** o telefono, **subito**;
-> - **dubbi o richieste sui dati personali**: **privacy@vectorlab-cg.com**;
-> - **un errore, un reclamo o un'idea per migliorare**: un task nella cartella
->   ClickUp «Non conformità e miglioramenti».
+> da oggi questa lista (comunicazioni@) raggiunge tutto il personale: la
+> useremo per gli avvisi importanti e, due volte l'anno, per un promemoria
+> come questo.
+>
+> **1. DOVE SEGNALARE**
+>
+> - Qualcosa non va con la sicurezza (mail sospetta, portatile perso o
+>   rubato, accesso strano, dato finito nel posto sbagliato):
+>   **sicurezza@vectorlab-cg.com** o telefono, **SUBITO**. Non serve essere
+>   sicuri: basta il dubbio.
+> - Dubbi o richieste sui dati personali (clienti, colleghi, candidati):
+>   **privacy@vectorlab-cg.com**.
+> - Un errore, un reclamo di un cliente o un'idea per migliorare: un task
+>   nella cartella ClickUp «Non conformità e miglioramenti».
+>
+> **2. LE REGOLE DA RICORDARE**
+>
+> - Il Regolamento sull'utilizzo degli strumenti aziendali (REG01) dice
+>   come usare portatile, account, mail e lavoro fuori sede.
+> - La verifica in due passaggi (MFA) è obbligatoria su Google, GitHub e
+>   Bitwarden: se non l'hai ancora attivata, fallo oggi.
+> - Le password stanno solo in Bitwarden, mai in file, chat o post-it.
+> - A fine giornata: commit e push del codice, documenti su Drive, niente
+>   lavoro solo sul proprio PC.
+> - Per chi sviluppa: le regole di sviluppo sicuro sono in PO25 e ALPO25.A.
+>
+> **3. FORMAZIONE**
+>
+> Se non l'hai ancora fatto, completa «Sicurezza in gioco»: lo trovi nel
+> Drive condiviso «Vectorlab - Formazione sicurezza». Scaricalo e aprilo
+> nel browser.
+>
+> Tutti i documenti del sistema di gestione sono consultabili sul sito
+> interno del SGI. Per qualsiasi dubbio scrivetemi.
 >
 > Nel dubbio, segnalate: meglio una segnalazione in più che una in meno.
+>
+> Davide

@@ -138,4 +138,4 @@ La politica è:
 
 - approvata dall'Amministratore Unico e riesaminata secondo il par. 1.6;
 - comunicata a tutto il personale e ai collaboratori all'inserimento e a ogni nuova revisione, e disponibile nell'archivio documentale del Sistema di Gestione Integrato;
-- resa disponibile alle parti interessate (clienti, fornitori, partner) su richiesta, secondo [MDPO07.A](../7.4_COMUNICAZIONI/MDPO07.A%20-%20Piano%20della%20Comunicazione.md) – Piano della Comunicazione.
+- pubblicata sul sito aziendale e disponibile su richiesta alle parti interessate (clienti, fornitori, partner), secondo [MDPO07.A](../7.4_COMUNICAZIONI/MDPO07.A%20-%20Piano%20della%20Comunicazione.md) – Piano della Comunicazione.
