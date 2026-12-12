@@ -58,7 +58,6 @@ Fonte: Parte B del Riesame dell'anno precedente.
 
 Contesto e parti interessate ancora validi? [sì / da aggiornare]
 ([PO02](../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto.md), [ALPO02.A](../4_CONTESTO/ALPO02.A%20-%20Contesto%20e%20Processi.md)).
-Politica ancora adeguata? [sì / da aggiornare] ([PO01](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md)).
 
 ## A3. Soddisfazione del cliente e reclami
 
@@ -85,8 +84,26 @@ Fonte: [MDPO03.A](../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md). Valore 
 
 | Processo | KPI | Valore anno | Obiettivo | Soglia | Esito | Anno precedente |
 | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | |
+| Contesto e rischi | AR2 Attuazione del piano di trattamento dei rischi | | 100% | ≥ 80% | | |
+| Politica e obiettivi | OB1 Obiettivi raggiunti | | ≥ 80% | ≥ 60% | | |
+| Commerciale | GC2 Efficacia del processo commerciale | | ≥ 30% | ≥ 20% | | |
+| Commerciale | GC3 Andamento del fatturato | | +5% | ≥ 0% | | |
+| Commessa | CM1 Commesse consegnate in tempo | | ≥ 90% | ≥ 75% | | |
+| Cliente | PS5 Soddisfazione del cliente | | ≥ 3 | ≥ 2,5 | | |
+| Cliente | PS4 Reclami clienti | | 0 | ≤ 2 | | |
+| Personale | RU1 Formazione sul sistema di gestione | | 100% | ≥ 90% | | |
+| Fornitori | RF6 Accordi di riservatezza con i fornitori critici | | 100% | 100% | | |
+| Fornitori | FO1 Fornitori critici affidabili | | 100% | ≥ 80% | | |
+| Infrastruttura IT | CN1 Portatili cifrati | | 100% | ≥ 90% | | |
+| Accessi e backup | DA1 Revisione dei diritti di accesso | | 1 | 1 | | |
+| Accessi e backup | SO3 Prove di ripristino | | 100% | 100% | | |
+| Privacy | IN4 Data breach | | 0 | 0 | | |
+| Audit interno | AU1 Audit svolti come previsto | | 100% | ≥ 80% | | |
+| NC e incidenti | PS1 Azioni di miglioramento chiuse in tempo | | ≥ 80% | ≥ 60% | | |
+| NC e incidenti | PS3 Rilievi chiusi in ritardo | | ≤ 20% | ≤ 40% | | |
+| NC e incidenti | IN1 Incidenti di sicurezza critici | | 0 | ≤ 1 | | |
 
+Elenco, obiettivi e soglie come in MDPR10.1.A: se cambiano lì, si aggiornano anche qui.
 Fonte: lista ClickUp «Raccolta KPI»; [MDPR10.1.A](../9.1_MONITORAGGIO%20KPI/MDPR10.1.A%20-%20Tabella%20Indicatori.md).
 KPI sotto soglia e azione aperta:
 
@@ -111,18 +128,7 @@ Fonte: cartella ClickUp «Non conformità e miglioramenti» ([PR13.1](../10_GEST
 
 Fonte: lista ClickUp «Incidenti»; [MDPR27.1.A](../A_EVENTI%20%26%20INCIDENTI/MDPR27.1.A%20-%20Registro%20Data%20Breach.md).
 
-## A8. Verifiche tecniche, prove e test
-
-| Verifica | Fatta (data) | Esito |
-| --- | --- | --- |
-| Prova di ripristino del backup (SO3) | | |
-| Revisione degli accessi (DA1) | | |
-| Scansione delle vulnerabilità | | |
-| Prova del piano di continuità | | |
-
-Fonte: [MDPR11.1.A](../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit.md) §6; [MDPR21.1.A](../A_BACKUP%20%26%20RESTORE/MDPR21.1.A%20-%20Piano%20di%20Restore.md).
-
-## A9. Audit interni
+## A8. Audit interni
 
 | Audit | Data | Rilievi (NC / osservazioni / opportunità) | Stato delle azioni |
 | --- | --- | --- | --- |
@@ -130,13 +136,13 @@ Fonte: [MDPR11.1.A](../9.2_AUDIT%20INTERNO/MDPR11.1.A%20-%20Programma%20Audit.md
 
 Audit svolti / pianificati (AU1). Fonte: [MDPR11.1.B](../9.2_AUDIT%20INTERNO/MDPR11.1.B%20-%20Piano%20di%20Audit%20e%20Report.md), registrazioni in `B_REGISTRAZIONI/Audit Interno/`.
 
-## A10. Audit di terza parte (ente di certificazione, clienti, autorità)
+## A9. Audit di terza parte (ente di certificazione, clienti, autorità)
 
 | Audit | Data | Esito e rilievi | Stato delle azioni |
 | --- | --- | --- | --- |
 | | | | |
 
-## A11. Fornitori
+## A10. Fornitori
 
 | Voce | Valore |
 | --- | --- |
@@ -147,22 +153,56 @@ Audit svolti / pianificati (AU1). Fonte: [MDPR11.1.B](../9.2_AUDIT%20INTERNO/MDP
 
 Fonte: [MDPR26.1.B](../A_FORNITORI/MDPR26.1.B%20-%20Elenco%20fornitori%20qualificati.md) §6.
 
-## A12. Rischi e opportunità
+## A11. Rischi e opportunità
 
-- Stato del piano di trattamento (AR2):
-- Rischi nuovi o cambiati nell'anno:
 - Efficacia delle azioni su rischi e opportunità dell'anno:
-- Rischio residuo da far accettare alla Direzione (Parte B, B3):
+- Opportunità nuove o cambiate nell'anno:
 
-Fonte: [MDPR33.1.A](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026.md), [MDPR33.1.B](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.B%20-%20Piano%20di%20Trattamento%20dei%20Rischi%20-%202026.md), [MDPR33.1.D](../6.1_ANALISI%20DEI%20RISCHI/MDPR33.1.D%20-%20Analisi%20Rischi%20Opportunit%C3%A0.md).
+Fonte: [MDPR33.1.D](../6.1_ANALISI%20DEI%20RISCHI/MDPR33.1.D%20-%20Analisi%20Rischi%20Opportunit%C3%A0.md).
 
-## A13. Risorse e competenze
+## A12. Risultati della valutazione del rischio per la sicurezza delle informazioni
+
+Rischi emersi dall'ultima analisi (report) e stato del piano di trattamento.
+
+| Voce | Valore | Note |
+| --- | --- | --- |
+| Data dell'ultima analisi dei rischi | | |
+| Rischi valutati | | |
+| Rischi sopra la soglia di accettabilità | | |
+| Azioni del piano di trattamento: previste / fatte (AR2) | | |
+| Rischi nuovi o cambiati nell'anno | | |
+
+| # | Rischio sopra soglia | Valore | Trattamento deciso | Stato | Rischio residuo |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+Rischio residuo da far accettare alla Direzione (Parte B, B3):
+
+Fonte: [MDPR33.1.A](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026.md), [MDPR33.1.B](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.B%20-%20Piano%20di%20Trattamento%20dei%20Rischi%20-%202026.md).
+
+## A13. Politiche del Sistema di Gestione
+
+Revisioni delle politiche approvate dalla Direzione nel periodo esaminato.
+
+| Politica | Revisione e data | Cosa è cambiato | Approvata dalla Direzione (sì/no) |
+| --- | --- | --- | --- |
+| PO01 – Sistema Integrato | | | |
+| PO02 – Gestione del Contesto | | | |
+| PO07 – Politica Gestione della Comunicazione | | | |
+| PO15 – Politica Classificazione Informazioni | | | |
+| PO25 – Sviluppo Sicuro | | | |
+| PO29 – Gestione della conformità | | | |
+| PO31 – Misure di sicurezza protezione dati personali | | | |
+
+Politiche ancora adeguate? [sì / da aggiornare] ([PO01](../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md) e altre politiche PO del SGI).
+
+## A14. Risorse e competenze
 
 - Persone e competenze (formazione fatta, RU1; lacune nella griglia delle competenze):
 - Strumenti e infrastruttura:
 - Necessità emerse:
 
-## A14. Opportunità di miglioramento proposte da RSGI
+## A15. Opportunità di miglioramento proposte da RSGI
 
 | # | Proposta | Da dove nasce (audit, KPI, cliente, personale…) |
 | --- | --- | --- |

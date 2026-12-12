@@ -79,8 +79,11 @@ Regole d'uso:
 - fuori sede il portatile non si lascia incustodito, né in auto in
   vista.
 
-All'uscita dall'azienda il portatile si restituisce; l'IT cancella i
-dati prima di riassegnarlo o dismetterlo ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md)).
+All'uscita dall'azienda il portatile si restituisce. Prima di
+riassegnarlo o dismetterlo l'IT fa il ripristino di fabbrica con la
+cancellazione completa del disco, e chi lo fa annota data e nome nel
+modulo di riconsegna ([MDPR05.1.V](MDPR05.1.V%20-%20Modulo_consegna_riconsegna_HW_utenze.md), sezione G) ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md)). Lo stesso vale
+per il cellulare aziendale.
 
 ### 3.1 Lavoro fuori sede
 
@@ -166,6 +169,10 @@ usano altre app di messaggistica per il lavoro.
    gli accessi quando non servono più.
 6. A fine commessa si cancellano copie locali, ambienti e demo con
    dati del cliente, salvo diverso accordo ([PR35.1](../8.2_PRODOTTI%20%26%20SERVIZI/PR35.1%20-%20Digital.md) §2.5).
+7. Chiavette USB e dischi esterni: oggi Vectorlab non li usa. Se
+   servono, si usano solo per lavoro e senza dati dei clienti, a meno
+   che non siano cifrati. Per scambiare i file si preferisce Google
+   Drive.
 
 ## 8 Incidenti, perdita o furto
 

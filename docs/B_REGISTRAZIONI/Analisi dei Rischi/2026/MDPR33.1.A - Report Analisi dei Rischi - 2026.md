@@ -172,7 +172,7 @@ Ad ogni asset sono state associate le seguenti informazioni (Figura 1):
 
 - *Processi*: processi su cui l’asset impatta.
 
-<img src="MDPR33.1.A - Report Analisi dei Rischi - 2026/media/image1.png" style="width:6.6in;height:4.73472in" />
+![Figura 1](MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026/media/image1.png)
 
 Figura - Esempio di asset e relative informazioni
 
@@ -182,7 +182,7 @@ A seguito di una precedente analisi su un sub-set di asset ritenuti sicuri in te
 
 Il rischio accettabile della presente analisi è riportato nella Tabella 1 e viene riportato nel piano di Trattamento dei Rischi dove viene espressamente accettato dalla Direzione (Tabella 3).
 
-<img src="MDPR33.1.A - Report Analisi dei Rischi - 2026/media/image2.png" style="width:5.30879in;height:2.72524in" />
+![Figura 2](MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026/media/image2.png)
 
 Figura - Valore RA
 
@@ -202,7 +202,7 @@ Tabella 3 – Piano di rischio accettabile
 
 Sulla base degli input definiti al punto 4 è stata definita una istanza di analisi del rischio identificata dal codice “**Agosto 2026**”.
 
-<img src="MDPR33.1.A - Report Analisi dei Rischi - 2026/media/image3.png" style="width:6.6in;height:0.44722in" />
+![Figura 3](MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026/media/image3.png)
 
 Figura - Istanza di Analisi di Rischio
 
@@ -224,13 +224,13 @@ Nella pagina di configurazione di ogni asset, ed in funzione delle minacce assoc
 
   - *Vulnerabilità, Vulnerabilità associate all'asset. Il “Livello di vulnerabilità” valore scelto dal Process Owner in base a quanto tale vulnerabilità risulta insita nell'asset, al netto di eventuali contromisure già in atto per mitigare il rischio.*
 
-<img src="MDPR33.1.A - Report Analisi dei Rischi - 2026/media/image4.png" style="width:6.6in;height:3.09792in" />
+![Figura 4](MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026/media/image4.png)
 
 Figura - Esempio Asset-Minaccia-Vulnerabilità
 
 Le informazioni inserite riportano automaticamente il livello di rischio associato alla terna.
 
-<img src="MDPR33.1.A - Report Analisi dei Rischi - 2026/media/image5.png" style="width:3.8917in;height:3.54873in" />
+![Figura 5](MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026/media/image5.png)
 
 Figura - Livello rischio
 
@@ -252,7 +252,7 @@ I risultati sono rappresentati in un grafico a barre contenente:
 
   - superiori al rischio accettabile -\> valore rischio alto.
 
-<img src="MDPR33.1.A - Report Analisi dei Rischi - 2026/media/image6.png" style="width:6.6in;height:1.75556in" />
+![Figura 6](MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026/media/image6.png)
 
 Figura - Distribuzione rischio
 
@@ -262,7 +262,7 @@ E in un grafico a torta contenente:
 
 - La distribuzione dei record secondo i livelli di rischio basso-medio-alto.
 
-<img src="MDPR33.1.A - Report Analisi dei Rischi - 2026/media/image7.png" style="width:6.6in;height:1.75556in" />
+![Figura 7](MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026/media/image7.png)
 
 Figura - Distribuzione rilievi e asset
 
@@ -276,7 +276,7 @@ Similmente per ogni per ogni asset è rappresentato il colore della fascia più 
 
 - Verde: valore accettabile;
 
-<img src="MDPR33.1.A - Report Analisi dei Rischi - 2026/media/image8.png" style="width:4.72541in;height:0.98342in" />
+![Figura 8](MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026/media/image8.png)
 
 Figura - Colore rischio asset
 

@@ -340,6 +340,9 @@
 <td></td>
 <td></td>
 </tr>
+<tr>
+<td colspan="10"><strong>Cancellazione sicura alla restituzione</strong> (ripristino di fabbrica con cancellazione completa del disco, prima di riassegnare o dismettere il computer o il cellulare; REG01 §3) – Data: ________ Fatta da: ________</td>
+</tr>
 <tr class="even">
 <td><strong>I - ACCESSORI</strong></td>
 <td></td>

@@ -48,6 +48,13 @@
 <td></td>
 </tr>
 <tr class="odd">
+<td>Verifica del CV e dei titoli dichiarati, prima dell'assunzione ed entro i limiti di legge (es. telefonata a un'esperienza precedente, copia del titolo di studio)</td>
+<td></td>
+<td>HR</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
 <td>Contratto</td>
 <td></td>
 <td>HR</td>
