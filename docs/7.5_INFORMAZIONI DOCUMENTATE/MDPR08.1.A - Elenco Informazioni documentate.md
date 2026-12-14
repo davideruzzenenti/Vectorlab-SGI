@@ -1,6 +1,6 @@
 # MDPR08.1.A - Elenco Informazioni documentate
 
-Elenco generato automaticamente dal repository del Sistema di Gestione Integrato (script `tools/genera_elenco.py`, PR08.1 §2.9). Ultima generazione: 11/12/2026.
+Elenco generato automaticamente dal repository del Sistema di Gestione Integrato (script `tools/genera_elenco.py`, PR08.1 §2.9). Ultima generazione: 14/12/2026.
 
 Per ogni documento sono riportati i dati dell'ultima riga della tabella «Revisioni». «Da approvare» indica una revisione non ancora approvata dalla Direzione; «n.d.» indica un documento senza tabella «Revisioni» (allegato o modulo). Lo storico completo di ogni documento è nella cronologia del repository.
 
@@ -90,7 +90,7 @@ Per ogni documento sono riportati i dati dell'ultima riga della tabella «Revisi
 <tr><td>Allegato</td><td><a href="../../A_FORNITORI/ALPR26.1.D - Nomina Responsabile Trattamenti Dati Personali/">ALPR26.1.D</a></td><td>Nomina Responsabile Trattamenti Dati Personali</td><td>0.0</td><td>23/11/2026</td><td>RSGI</td><td>—</td><td>md</td><td>A_FORNITORI</td></tr>
 <tr><td>Modulo</td><td><a href="../../A_FORNITORI/MDPR26.1.B - Elenco fornitori qualificati/">MDPR26.1.B</a></td><td>Elenco fornitori qualificati</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>A_FORNITORI</td></tr>
 <tr><td>Procedura</td><td><a href="../../A_FORNITORI/PR26.1 - Gestione dei fornitori/">PR26.1</a></td><td>Gestione dei fornitori</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>A_FORNITORI</td></tr>
-<tr><td>Modulo</td><td><a href="../../A_MINACCE &amp; VULNERABILITA_/MDPR23.1.B - Monitoraggio delle minacce 2026/">MDPR23.1.B</a></td><td>Monitoraggio delle minacce 2026</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>A_MINACCE &amp; VULNERABILITA_</td></tr>
+<tr><td>Modulo</td><td><a href="../../A_MINACCE &amp; VULNERABILITA_/MDPR23.1.B - Monitoraggio delle minacce/">MDPR23.1.B</a></td><td>Monitoraggio delle minacce</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>A_MINACCE &amp; VULNERABILITA_</td></tr>
 <tr><td>Procedura</td><td><a href="../../A_MINACCE &amp; VULNERABILITA_/PR23.1 - Gestione delle Minacce e delle Vulnerabilità Tecniche/">PR23.1</a></td><td>Gestione delle Minacce e delle Vulnerabilità Tecniche</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>A_MINACCE &amp; VULNERABILITA_</td></tr>
 <tr><td>Allegato</td><td><a href="../../A_PROGETTAZIONE &amp; SVILUPPO SICURO/ALPO25.A - Linee guida per lo sviluppo software/">ALPO25.A</a></td><td>Linee guida per lo sviluppo software</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>A_PROGETTAZIONE &amp; SVILUPPO SICURO</td></tr>
 <tr><td>Politica</td><td><a href="../../A_PROGETTAZIONE &amp; SVILUPPO SICURO/PO25 - Sviluppo Sicuro/">PO25</a></td><td>Sviluppo Sicuro</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>A_PROGETTAZIONE &amp; SVILUPPO SICURO</td></tr>
@@ -100,7 +100,7 @@ Per ogni documento sono riportati i dati dell'ultima riga della tabella «Revisi
 <tr><td>Procedura</td><td><a href="../../A_SICUREZZA FISICA AMBIENTALE/PR18.1 - Gestione sicurezza fisica e ambientale/">PR18.1</a></td><td>Gestione sicurezza fisica e ambientale</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>A_SICUREZZA FISICA AMBIENTALE</td></tr>
 </table>
 
-## Registrazioni (6)
+## Registrazioni (7)
 
 <table>
 <tr><th>Tipo</th><th>Codice</th><th>Titolo</th><th>Rev.</th><th>Data rev.</th><th>Redatto</th><th>Approvato</th><th>Formato</th><th>Cartella</th></tr>
@@ -110,6 +110,7 @@ Per ogni documento sono riportati i dati dell'ultima riga della tabella «Revisi
 <tr><td>Modulo</td><td><a href="../../B_REGISTRAZIONI/Audit Interno/2026/MDPR11.1.B - Piano di Audit e Report - I-2026/">MDPR11.1.B</a></td><td>Piano di Audit e Report - I-2026</td><td>0.0</td><td>09/11/2026</td><td>Nextage (Micaela Leone)</td><td>Da approvare</td><td>md</td><td>B_REGISTRAZIONI/Audit Interno/2026</td></tr>
 <tr><td>Modulo</td><td><a href="../../B_REGISTRAZIONI/Formazione/2026-2027/MDPR06.1.C - Piano della formazione - 2026-2027/">MDPR06.1.C</a></td><td>Piano della formazione - 2026-2027</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>B_REGISTRAZIONI/Formazione/2026-2027</td></tr>
 <tr><td>Modulo</td><td><a href="../../B_REGISTRAZIONI/Gestione minacce/2026/MDPR23.1.B - Monitoraggio delle minacce - 2026/">MDPR23.1.B</a></td><td>Monitoraggio delle minacce - 2026</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>B_REGISTRAZIONI/Gestione minacce/2026</td></tr>
+<tr><td>Modulo</td><td><a href="../../B_REGISTRAZIONI/Riesame della Direzione/2026/MDPR12.1.B - Riesame della Direzione - 2026/">MDPR12.1.B</a></td><td>Riesame della Direzione - 2026</td><td>1.0</td><td>30/11/2026</td><td>RSGI</td><td>CEO</td><td>md</td><td>B_REGISTRAZIONI/Riesame della Direzione/2026</td></tr>
 </table>
 
 ## Documenti di origine esterna (6)
