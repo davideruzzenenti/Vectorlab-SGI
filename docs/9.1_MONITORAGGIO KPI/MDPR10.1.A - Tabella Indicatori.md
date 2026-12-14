@@ -108,10 +108,6 @@ interni). Per «Cambiamenti e continuità» l'indicatore si definirà con
 la revisione della gestione dei cambiamenti; fino ad allora la
 continuità è coperta dalle prove di ripristino (SO3).
 
-Per il 2026 AR2 è
-non applicabile: il piano di trattamento non prevede azioni (rischi
-accettati).
-
 | Processo | ID | Requisito / Controllo | KPI | Formula | Valore anno | Obiettivo | Soglia di accettabilità | Frequenza | Fonte dei dati | Responsabile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contesto e rischi | AR2 | 6.1.3 (27001) | Attuazione del piano di trattamento dei rischi | Azioni del piano completate entro i tempi / azioni previste (%) |  | 100% | ≥ 80% | Annuale, prima del Riesame | Piano di trattamento [MDPR33.1.B](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.B%20-%20Piano%20di%20Trattamento%20dei%20Rischi%20-%202026.md) | CISO |

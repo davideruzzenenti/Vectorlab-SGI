@@ -87,7 +87,7 @@ Fonte: [MDPO03.A](../../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md).
 | Contesto e rischi | AR2 Attuazione del piano di trattamento dei rischi | 23 chiuse su 36 (64%) al 14/12/2026; le azioni non chiuse con scadenza passata sono state ripianificate il 14/12/2026 (nuove date in MDPR33.1.B) | 100% | ≥ 80% | Sotto soglia | — (primo anno) |
 | Politica e obiettivi | OB1 Obiettivi raggiunti | 100% (raggiunti 2, 3, 4 e 5; 1 e 6 in corso, scadenza non ancora arrivata) | ≥ 80% | ≥ 60% | Raggiunto | — (primo anno) |
 | Commerciale | GC2 Efficacia del processo commerciale | [da raccogliere: Business Development] | ≥ 30% | ≥ 20% |  | — (primo anno) |
-| Commerciale | GC3 Andamento del fatturato | [da raccogliere: Amministrazione, dal bilancio] | +5% | ≥ 0% |  | — (primo anno) |
+| Commerciale | GC3 Andamento del fatturato | Fatturato 2026: 537.794,77 €; variazione [da calcolare: fatturato 2025 da chiedere ad Amministrazione] | +5% | ≥ 0% |  | — (primo anno) |
 | Commessa | CM1 Commesse consegnate in tempo | [da raccogliere: PM; la data concordata si registra solo da fine novembre 2026] | ≥ 90% | ≥ 75% |  | — (primo anno) |
 | Cliente | PS5 Soddisfazione del cliente | 3,58 (2 risposte) | ≥ 3 | ≥ 2,5 | Raggiunto | — (primo anno) |
 | Cliente | PS4 Reclami clienti | 0 | 0 | ≤ 2 | Raggiunto | — (primo anno) |
@@ -169,7 +169,7 @@ Rischi emersi dall'ultima analisi (report) e stato del piano di trattamento.
 | Rischi sopra la soglia di accettabilità | 0 | 22 record su 5 asset esattamente alla soglia (45) |
 | Azioni del piano di trattamento: previste / fatte (AR2) | 36 previste (T1–T36) / 23 chiuse (fatte T1, T2, T5, T8, T9, T11, T13, T14, T15, T16, T17, T19, T20, T21, T24, T25, T26, T27, T28, T30, T33, T35; chiusa T22), 5 in corso o in parte (T3, T10, T12, T18, T34), 8 aperte | Piano aggiornato il 14/12/2026 |
 | Rischi nuovi o cambiati nell'anno | Rischi rivalutati il 18/11 e il 01/12/2026 (vedi sotto); 3 rischi sopra soglia proposti da Nextage il 02/12/2026 (messaggistica Discord 50, codice dei clienti 50, bilancio 60) | Confronto chiesto a Nextage il 03/12/2026 prima di recepirli |
-| Controlli dell'Allegato A (SoA) | 93 applicabili: 78 attuati, 15 non ancora attuati | Non attuati al 12/12/2026: 5.18, 7.4, 7.5, 7.11, 7.13, 8.2, 8.3, 8.6, 8.8, 8.9, 8.16, 8.18, 8.22, 8.23, 8.30; ognuno ha la sua azione nel piano di trattamento, tranne 8.30 |
+| Controlli dell'Allegato A (SoA) | 93 applicabili: 79 attuati, 14 non ancora attuati | Non attuati al 14/12/2026: 5.18, 7.4, 7.5, 7.11, 7.13, 8.2, 8.3, 8.6, 8.8, 8.9, 8.16, 8.18, 8.22, 8.30; ognuno ha la sua azione nel piano di trattamento, tranne 8.30 |
 
 | # | Rischio alla soglia | Valore | Trattamento deciso | Stato | Rischio residuo |
 | --- | --- | --- | --- | --- | --- |
@@ -179,8 +179,9 @@ Rischi emersi dall'ultima analisi (report) e stato del piano di trattamento.
 | 4 | A0048 Immagine dell'azienda – affidabilità | 45 | Rivalutare in ERA con le nuove misure | Da fare | 45 |
 | 5 | A0049 Reputazione dell'azienda – fiducia | 45 | Rivalutare in ERA con le nuove misure | Da fare | 45 |
 | 6 | Fuga di dati (SoA 8.12) | — | Accettare (CEO, 01/12/2026): nessuno strumento DLP, restano le misure della SoA 8.12 | Deciso | Accettato |
+| 7 | Codice e documentazione solo su GitHub | — | Accettare (Amministratore Unico, 18/11/2026): nessuna copia esterna al fornitore, ci si affida alla protezione di GitHub (PR21.1 §5) | Deciso | Accettato |
 
-Rischio residuo da far accettare all'Amministratore Unico (Parte B, B3): i rischi alla soglia 45 (righe 1–5), il rischio di fuga di dati (riga 6) e il rischio sulle porte dei servizi del server (T31), accettato temporaneamente dall'Amministratore Unico il 24/11/2026 fino alla chiusura dell'azione.
+Rischio residuo da far accettare all'Amministratore Unico (Parte B, B3): i rischi alla soglia 45 (righe 1–5), il rischio di fuga di dati (riga 6), il rischio di avere codice e documentazione solo su GitHub (riga 7) e il rischio sulle porte dei servizi del server (T31), accettato temporaneamente dall'Amministratore Unico il 24/11/2026 fino alla chiusura dell'azione.
 
 Fonte: [MDPR33.1.A](../../../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026.md), [MDPR33.1.B](../../../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.B%20-%20Piano%20di%20Trattamento%20dei%20Rischi%20-%202026.md).
 
