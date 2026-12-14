@@ -5,7 +5,7 @@
 <table>
 <tr><th>Rev.</th><th>Data</th><th colspan="4">Descrizione</th><th>Redatto</th><th>Approvato</th><th>Classificazione</th></tr>
 <tr><td>0.0</td><td>23/11/2026</td><td colspan="4">Bozza per audit interno</td><td>RSGI</td><td>—</td><td>Interno</td></tr>
-<tr><td>1.0</td><td>30/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
+<tr><td>1.0</td><td>14/12/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
 </table>
 
 > **Tipo di documento:** Registrazione dell'anno (2026-2027: il piano è a cavallo dei due anni), copia compilata del modello [MDPR06.1.C](../../../7_GESTIONE%20RISORSE/MDPR06.1.C%20-%20Piano%20della%20formazione_%5Baaaa%5D.md). Durante il periodo si aggiorna la tabella di verifica a ogni corso svolto; per il piano successivo si copia di nuovo il modello in una nuova cartella di B_REGISTRAZIONI/Formazione. La aggiorna RSGI.

@@ -11,7 +11,7 @@
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Rev.</td><td>Data</td><td colspan="2">Descrizione</td><td>Redatto</td><td>Approvato</td><td>Classificato</td></tr>
 <tr><td>0.0</td><td>23/11/2026</td><td colspan="2">Bozza per audit interno</td><td>RSGI</td><td>—</td><td>Interno</td></tr>
-<tr><td>1.0</td><td>30/11/2026</td><td colspan="2">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
+<tr><td>1.0</td><td>14/12/2026</td><td colspan="2">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
 </table>
 
 > **Tipo di documento:** Registro. Si aggiorna direttamente in questo file quando un contratto con un cliente prevede la nomina di Vectorlab a responsabile del trattamento. Lo aggiorna il Referente Privacy.
@@ -26,7 +26,7 @@ cliente prevede la nomina a responsabile (art. 28 GDPR; [PR09.1](../8.2_PRODOTTI
 
 <table>
 <tr><th></th><th rowspan="2"></th><th rowspan="2" colspan="6">Registro Trattamenti Responsabile</th><th colspan="2">MDPR31.4.B</th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th></tr>
-<tr><td></td><td>Rev. 1.0</td><td>30/11/2026</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Rev. 1.0</td><td>14/12/2026</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td colspan="2">Data ultimo aggiornamento</td><td></td><td colspan="2">Motivo dell&#x27;aggiornamento</td><td></td><td></td><td colspan="6"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>

@@ -5,7 +5,7 @@
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | ------------------- |
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 > **Tipo di documento:** Registro. Regole ed elenco degli indicatori si aggiornano direttamente in questo file quando cambia un indicatore. I valori di ogni anno non si scrivono qui: si raccolgono nella lista ClickUp «Raccolta KPI». Lo aggiorna RSGI.
 

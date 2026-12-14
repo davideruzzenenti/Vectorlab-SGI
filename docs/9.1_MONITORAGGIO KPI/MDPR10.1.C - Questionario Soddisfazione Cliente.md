@@ -4,7 +4,7 @@
 
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | --- |
-| 1.0 | 30/11/2026 | Emissione (dal modello Nextage del questionario) | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione (dal modello Nextage del questionario) | RSGI | CEO | Interno |
 
 > **Tipo di documento:** Modello. Il testo si usa ogni anno per inviare il questionario ai clienti attivi; le risposte restano nel form ClickUp e si riportano in MDPR10.1.B. Questo file non si compila.
 

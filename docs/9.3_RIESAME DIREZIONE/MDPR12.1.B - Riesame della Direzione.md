@@ -4,7 +4,7 @@
 
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | ------------------- |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 > **Tipo di documento:** Modello. Si copia e si compila per ogni Riesame della Direzione. La copia compilata va in `B_REGISTRAZIONI/Riesame della Direzione/[aaaa]/`. Questo file resta vuoto.
 

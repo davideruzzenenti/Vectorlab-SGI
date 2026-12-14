@@ -4,7 +4,7 @@
 | -------- | ---------- | --------------- | ----------- | ------------- |---|
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 > **Tipo di documento:** Modello. Si copia e si compila per ogni procedimento disciplinare. La copia firmata (scansione) va nella cartella del personale sul Drive dell'Amministrazione, come oggi ([PR05.1](PR05.1%20-%20Gestione%20del%20personale.md) §11). Questo file resta vuoto.
 

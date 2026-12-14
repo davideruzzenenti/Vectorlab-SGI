@@ -5,7 +5,7 @@
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | --- |
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 Rappresenta il contesto dell'organizzazione e i processi del Sistema di Gestione Integrato nel campo di applicazione definito in [PO02](PO02%20-%20Gestione%20del%20Contesto.md) §4 (ISO 9001 4.1–4.4; ISO/IEC 27001:2024+A1:2024, 4.1–4.4). Input, output, responsabilità e indicatori di ogni processo sono descritti nella procedura indicata ([PO02](PO02%20-%20Gestione%20del%20Contesto.md) §5.1). I codici sono link alle procedure.
 

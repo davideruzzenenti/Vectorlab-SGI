@@ -5,7 +5,7 @@
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | --- |
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 > **Tipo di documento:** Registro. Si aggiorna direttamente in questo file una volta l'anno, prima del Riesame della Direzione, e quando emerge un nuovo rischio o una nuova opportunità. Lo aggiorna RSGI.
 

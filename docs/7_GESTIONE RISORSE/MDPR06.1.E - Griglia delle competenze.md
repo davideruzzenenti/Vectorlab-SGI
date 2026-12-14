@@ -5,7 +5,7 @@
 <table>
 <tr><th>Rev.</th><th>Data</th><th colspan="4">Descrizione</th><th>Redatto</th><th>Approvato</th><th>Classificazione</th></tr>
 <tr><td>0.0</td><td>23/11/2026</td><td colspan="4">Bozza per audit interno</td><td>RSGI</td><td>—</td><td>Interno</td></tr>
-<tr><td>1.0</td><td>30/11/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
+<tr><td>1.0</td><td>14/12/2026</td><td colspan="4">Emissione</td><td>RSGI</td><td>CEO</td><td>Interno</td></tr>
 </table>
 
 > **Tipo di documento:** Registro. Si aggiorna direttamente in questo file dopo la valutazione annuale delle persone e quando entra una nuova persona. I livelli li assegna l'Amministratore Unico.

@@ -5,7 +5,7 @@
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | --- |
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 Organigramma del Sistema di Gestione Integrato (ISO 9001 5.3; ISO/IEC 27001:2024+A1:2024, 5.3). Compiti e responsabilità di ogni ruolo sono descritti nel [Mansionario (ALPO01.B)](ALPO01.B%20-%20Mansionario.md).
 

@@ -8,7 +8,7 @@
 |----------|------------|-----------------|-------------|---------------|---|
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 > **Tipo di documento:** Registrazione dell'anno (2026). Non si modifica più; alla prossima analisi dei rischi si crea la copia nuova «- [aaaa]» nella cartella dell'anno. La redige RSGI.
 

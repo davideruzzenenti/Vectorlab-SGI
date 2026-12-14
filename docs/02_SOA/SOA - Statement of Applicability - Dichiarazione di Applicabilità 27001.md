@@ -7,11 +7,11 @@
 | Rev. | Data | Descrizione | Redatto | Approvato | Classificazione |
 |---|---|---|---|---|---|
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 | | |
 |---|---|
-| Data ultima versione | 30/11/2026 |
+| Data ultima versione | 14/12/2026 |
 | Versione | 1.0 |
 | Set di Controlli inclusi | ISO/IEC 27001:2024+A1:2024, Allegato A (controlli descritti in ISO/IEC 27002:2022) |
 | Controlli Non Applicabili | Nessuno |

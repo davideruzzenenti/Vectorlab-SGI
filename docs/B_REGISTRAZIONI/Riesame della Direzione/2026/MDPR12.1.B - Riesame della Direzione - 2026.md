@@ -4,7 +4,7 @@
 
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | ------------------- |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 > **Tipo di documento:** Registrazione dell'anno. Copia del modello MDPR12.1.B (Rev 1.0) compilata per il Riesame della Direzione 2026.
 >
@@ -190,15 +190,15 @@ Revisioni delle politiche approvate dalla Direzione nel periodo esaminato.
 
 | Politica | Revisione e data | Cosa è cambiato | Approvata dalla Direzione (sì/no) |
 | --- | --- | --- | --- |
-| PO01 – Sistema Integrato | 1.0 – 30/11/2026 | Emissione | In corso: approvazione con la pull request del CEO |
-| PO02 – Gestione del Contesto | 1.0 – 30/11/2026 | Emissione | In corso: approvazione con la pull request del CEO |
-| PO07 – Politica Gestione della Comunicazione | 1.0 – 30/11/2026 | Emissione | In corso: approvazione con la pull request del CEO |
-| PO15 – Politica Classificazione Informazioni | 1.0 – 30/11/2026 | Emissione; aggiunta «Etichettatura: dove si mette» (NC-2026-03) | In corso: approvazione con la pull request del CEO |
-| PO25 – Sviluppo Sicuro | 1.0 – 30/11/2026 | Emissione; diventa la politica di sviluppo sicuro, con revisione del codice del CTO (NC-2026-06) | In corso: approvazione con la pull request del CEO |
-| PO29 – Gestione della conformità | 1.0 – 30/11/2026 | Emissione | In corso: approvazione con la pull request del CEO |
-| PO31 – Misure di sicurezza protezione dati personali | 1.0 – 30/11/2026 | Emissione | In corso: approvazione con la pull request del CEO |
+| PO01 – Sistema Integrato | 1.0 – 14/12/2026 | Emissione | Sì |
+| PO02 – Gestione del Contesto | 1.0 – 14/12/2026 | Emissione | Sì |
+| PO07 – Politica Gestione della Comunicazione | 1.0 – 14/12/2026 | Emissione | Sì |
+| PO15 – Politica Classificazione Informazioni | 1.0 – 14/12/2026 | Emissione; aggiunta «Etichettatura: dove si mette» (NC-2026-03) | Sì |
+| PO25 – Sviluppo Sicuro | 1.0 – 14/12/2026 | Emissione; diventa la politica di sviluppo sicuro, con revisione del codice del CTO (NC-2026-06) | Sì |
+| PO29 – Gestione della conformità | 1.0 – 14/12/2026 | Emissione | Sì |
+| PO31 – Misure di sicurezza protezione dati personali | 1.0 – 14/12/2026 | Emissione | Sì |
 
-Politiche ancora adeguate? sì. Tutte le politiche sono alla prima emissione (Rev 1.0); la data 30/11/2026 si aggiorna alla data reale dell'approvazione ([PO01](../../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md) e altre politiche PO del SGI).
+Politiche ancora adeguate? sì. Tutte le politiche sono alla prima emissione (Rev 1.0 del 14/12/2026: [PO01](../../../01_POLITICA%20SISTEMA%20INTEGRATO/PO01%20-%20Sistema%20Integrato.md) e altre politiche PO del SGI).
 
 ## A14. Risorse e competenze
 
@@ -277,5 +277,4 @@ Data del prossimo Riesame: entro stage 2 (metà febbraio 2027).
 
 ## Approvazione
 
-Il Riesame è approvato dal CEO con il merge della pull request che
-contiene questo file. Data di approvazione:
+Il Riesame è approvato dal CEO. Data di approvazione: 14/12/2026

@@ -5,7 +5,7 @@
 | **Rev.** | **Data**   | **Descrizione** | **Redatto** | **Approvato** | **Classificazione** |
 | -------- | ---------- | --------------- | ----------- | ------------- | --- |
 | 0.0 | 23/11/2026 | Bozza per audit interno | RSGI | — | Interno |
-| 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
+| 1.0 | 14/12/2026 | Emissione | RSGI | CEO | Interno |
 
 > **Tipo di documento:** Modello. Non si compila: ogni anno RSGI lo copia in B_REGISTRAZIONI/Gestione minacce/[aaaa] con il nome «MDPR23.1.B - Monitoraggio delle minacce - [aaaa]» e compila la copia. Anno in corso: [2026](../B_REGISTRAZIONI/Gestione%20minacce/2026/MDPR23.1.B%20-%20Monitoraggio%20delle%20minacce%20-%202026.md).
 
