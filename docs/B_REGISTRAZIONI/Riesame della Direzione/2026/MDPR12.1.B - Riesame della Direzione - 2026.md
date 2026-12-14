@@ -10,21 +10,6 @@
 >
 > I dati della Parte A sono quelli registrati al 12/12/2026. Le voci tra parentesi quadre sono da completare o confermare prima della riunione.
 
-**Come si usa.**
-
-1. **Prima del Riesame** RSGI incolla questo modulo in un Google Doc
-   (nel Drive aziendale) e compila la **Parte A** con i dati e i link
-   alle fonti.
-2. **In riunione** i partecipanti compilano la **Parte B** sullo stesso
-   Google Doc, anche in contemporanea.
-3. **Dopo la riunione** RSGI scarica il Google Doc in Markdown
-   (*File › Scarica › Markdown (.md)*) e lo salva come
-   `B_REGISTRAZIONI/Riesame della Direzione/[aaaa]/MDPR12.1.B - Riesame della Direzione - [aaaa].md`.
-4. Il Riesame è **approvato** quando il CEO approva e unisce la pull
-   request che contiene il file ([PR08.1](../../../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate.md) §2.6). Il file in
-   `B_REGISTRAZIONI` è la registrazione ufficiale; il Google Doc è solo
-   lo strumento di lavoro.
-
 Procedura: [PR12.1](../../../9.3_RIESAME%20DIREZIONE/PR12.1%20-%20Riesame%20della%20Direzione.md).
 
 ## Dati della riunione
@@ -63,7 +48,7 @@ Fonte: Parte B del Riesame dell'anno precedente (non presente).
 | Esterno | | |
 | Interno | Decisione della Direzione di intraprendere il percorso verso le certificazioni ISO 9001 e ISO/IEC 27001. La decisione è stata presa per:<br>• migliorare il rapporto con i clienti, dando garanzie verificabili sulla qualità del servizio e sulla protezione delle loro informazioni, che diversi clienti chiedono nelle forniture;<br>• organizzarsi internamente con processi, ruoli e responsabilità chiari e documentati;<br>• avere una visione precisa e misurabile di quello che succede in azienda (indicatori, non conformità, incidenti, rischi), per decidere sulla base di dati;<br>• gestire in modo strutturato i rischi per la sicurezza delle informazioni, legati allo sviluppo software e ai dati dei clienti.<br>La decisione non era registrata come cambiamento: viene registrata con il presente Riesame. | Definizione e prima implementazione del SGI |
 
-Contesto e parti interessate ancora validi? [sì / da aggiornare]
+Contesto e parti interessate ancora validi? Sì
 ([PO02](../../../4_CONTESTO/PO02%20-%20Gestione%20del%20Contesto.md), [ALPO02.A](../../../4_CONTESTO/ALPO02.A%20-%20Contesto%20e%20Processi.md)).
 
 ## A3. Soddisfazione del cliente e reclami
@@ -72,7 +57,7 @@ Contesto e parti interessate ancora validi? [sì / da aggiornare]
 | --- | --- | --- |
 | Clienti a cui è stato inviato il questionario | 8 (07/12/2026: STAM, Xplored, Vetreria/Valuebiz, Nextage, SPARQ, Tecnobit, Globant, Consulteer) | — (primo anno) |
 | Risposte ricevute | 2 (Consulteer AG, Valuebiz srls) | — |
-| Media generale (PS5, obiettivo ≥ 3) | 3,58 (Consulteer 3,83; Valuebiz 3,33) | — |
+| Media generale (PS5, obiettivo ≥ 3; scala da 1 a 4) | 3,58 su 4 (Consulteer 3,83; Valuebiz 3,33) | — |
 | Criterio con il voto più basso | Pari merito a 3,5: qualità (D1), tempestività di risposta (D2), efficacia (D4), qualità/prezzo (D5), valutazione generale (D6). Il più alto è la competenza (D3, 4,0) | — |
 | Reclami (PS4, obiettivo 0) | 0 (nessun reclamo registrato) | — |
 
@@ -82,36 +67,34 @@ Commenti e richieste rilevanti dei clienti:
 - Valuebiz: «A volte molto tempestivi nelle risposte, a volte un po' meno. Forse bisognerebbe bilanciare un po' meglio questo aspetto.»
 - Consulteer: «All good. Andrea is doing a great job. Customer is very satisfied!!»
 
-Nota: 2 risposte su 8 al 12/12/2026; le risposte che arrivano dopo si aggiungono prima della riunione. Sintesi da riportare in MDPR10.1.B.
-
 ## A4. Obiettivi dell'anno
 
 | # | Obiettivo | Risultato atteso | Risultato ottenuto | Raggiunto (sì/no/parziale) |
 | --- | --- | --- | --- | --- |
 | 1 | Certificazione ISO/IEC 27001 e ISO 9001 del servizio Ynsera | Stage 1 RINA superato (dicembre 2026); stage 2 senza NC maggiori (T1 2027) | Stage 1 fissato il 15/12/2026, dopo il Riesame | In corso (scadenza non ancora arrivata) |
-| 2 | Accessi sicuri agli strumenti aziendali | Verifica in due passaggi sul 100% degli account Google Workspace; 100% degli interni in ClickUp con indirizzo aziendale (30/11/2026) | Verifica in due passaggi obbligatoria per tutti dal 24/11/2026; [percentuale dal rapporto della console Google e verifica ClickUp: da inserire] | [da confermare] |
+| 2 | Accessi sicuri agli strumenti aziendali | Verifica in due passaggi sul 100% degli account Google Workspace; 100% degli interni in ClickUp con indirizzo aziendale (30/11/2026) | Verifica in due passaggi obbligatoria e attiva sul 100% degli account dal 24/11/2026; 100% degli interni in ClickUp con indirizzo aziendale | Sì |
 | 3 | Continuità dei dati del server | Backup automatico su server secondario e prova di ripristino superata (30/11/2026) | Prova di ripristino riuscita il 18/11/2026 (MDPR21.1.A) | Sì |
 | 4 | Soddisfazione dei clienti Ynsera | Questionario al 100% dei clienti attivi; voto medio ≥ 3 | Inviato a 8 clienti su 8 il 07/12/2026; media 3,58 su 2 risposte | Sì (poche risposte) |
-| 5 | Consapevolezza del personale su sicurezza e privacy | 100% del team formato entro il 15/01/2027 | Formazione F06 «Sicurezza in gioco» partita il 09/12/2026 | In corso (scadenza non ancora arrivata) |
+| 5 | Consapevolezza del personale su sicurezza e privacy | 100% del team formato entro il 15/01/2027 | Formazione F06 «Sicurezza in gioco» fatta dal 100% del personale | Sì |
 | 6 | Qualità del processo commerciale | Motivo sul 100% delle offerte perse; tasso di conversione misurato (31/12/2027) | — | In corso (scadenza 2027) |
 
-Fonte: [MDPO03.A](../../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md). Valore OB1 (obiettivi raggiunti / obiettivi): 2 raggiunti (3, 4) sui 3 con scadenza già passata (2, 3, 4) = 67%, se l'obiettivo 2 non è confermato; 100% se è confermato. [da confermare]
+Fonte: [MDPO03.A](../../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md).
 
 ## A5. Indicatori (KPI)
 
 | Processo | KPI | Valore anno | Obiettivo | Soglia | Esito | Anno precedente |
 | --- | --- | --- | --- | --- | --- | --- |
-| Contesto e rischi | AR2 Attuazione del piano di trattamento dei rischi | 15 chiuse su 36 (42%) al 12/12/2026; diverse aperte hanno la scadenza già passata | 100% | ≥ 80% | Sotto soglia | — (primo anno) |
-| Politica e obiettivi | OB1 Obiettivi raggiunti | 67% o 100% (vedi A4) | ≥ 80% | ≥ 60% |  | — (primo anno) |
+| Contesto e rischi | AR2 Attuazione del piano di trattamento dei rischi | 23 chiuse su 36 (64%) al 14/12/2026; le azioni non chiuse con scadenza passata sono state ripianificate il 14/12/2026 (nuove date in MDPR33.1.B) | 100% | ≥ 80% | Sotto soglia | — (primo anno) |
+| Politica e obiettivi | OB1 Obiettivi raggiunti | 100% (raggiunti 2, 3, 4 e 5; 1 e 6 in corso, scadenza non ancora arrivata) | ≥ 80% | ≥ 60% | Raggiunto | — (primo anno) |
 | Commerciale | GC2 Efficacia del processo commerciale | [da raccogliere: Business Development] | ≥ 30% | ≥ 20% |  | — (primo anno) |
 | Commerciale | GC3 Andamento del fatturato | [da raccogliere: Amministrazione, dal bilancio] | +5% | ≥ 0% |  | — (primo anno) |
 | Commessa | CM1 Commesse consegnate in tempo | [da raccogliere: PM; la data concordata si registra solo da fine novembre 2026] | ≥ 90% | ≥ 75% |  | — (primo anno) |
 | Cliente | PS5 Soddisfazione del cliente | 3,58 (2 risposte) | ≥ 3 | ≥ 2,5 | Raggiunto | — (primo anno) |
 | Cliente | PS4 Reclami clienti | 0 | 0 | ≤ 2 | Raggiunto | — (primo anno) |
-| Personale | RU1 Formazione sul sistema di gestione | [F06 in corso, fine 15/01/2027] | 100% | ≥ 90% |  | — (primo anno) |
+| Personale | RU1 Formazione sul sistema di gestione | 100% (F06 «Sicurezza in gioco» fatta da tutto il personale) | 100% | ≥ 90% | Raggiunto | — (primo anno) |
 | Fornitori | RF6 Accordi di riservatezza con i fornitori critici | [da raccogliere: Amministrazione, vedi A10] | 100% | 100% |  | — (primo anno) |
 | Fornitori | FO1 Fornitori critici affidabili | Non misurato: valutazione annuale non ancora fatta (vedi A10) | 100% | ≥ 80% | Non applicabile | — (primo anno) |
-| Infrastruttura IT | CN1 Portatili cifrati | 80% al 12/12/2026: 8 portatili cifrati su 10 (presa visione «Sicurezza in gioco»); 2 persone da completare entro il 15/12/2026 | 100% | ≥ 90% | Sotto soglia | — (primo anno) |
+| Infrastruttura IT | CN1 Portatili cifrati | 100% (portatili cifrati, verificati con la presa visione «Sicurezza in gioco») | 100% | ≥ 90% | Raggiunto | — (primo anno) |
 | Accessi e backup | DA1 Revisione dei diritti di accesso | [da raccogliere: revisione annuale degli accessi fatta? data] | 1 | 1 |  | — (primo anno) |
 | Accessi e backup | SO3 Prove di ripristino | 100% (1 prova su 1, 18/11/2026) | 100% | 100% | Raggiunto | — (primo anno) |
 | Privacy | IN4 Data breach | 0 | 0 | 0 | Raggiunto | — (primo anno) |
@@ -120,9 +103,6 @@ Fonte: [MDPO03.A](../../../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md). V
 | NC e incidenti | PS3 Rilievi chiusi in ritardo | Non ancora misurabile (6 NC aperte, verifiche di efficacia previste prima dello stage 2) | ≤ 20% | ≤ 40% |  | — (primo anno) |
 | NC e incidenti | IN1 Incidenti di sicurezza critici | 0 | 0 | ≤ 1 | Raggiunto | — (primo anno) |
 
-Elenco, obiettivi e soglie come in MDPR10.1.A: se cambiano lì, si aggiornano anche qui.
-Fonte: lista ClickUp «Raccolta KPI»; [MDPR10.1.A](../../../9.1_MONITORAGGIO%20KPI/MDPR10.1.A%20-%20Tabella%20Indicatori.md).
-KPI sotto soglia e azione aperta: AR2 (42%, soglia 80%): diverse azioni con scadenza 25/11–12/12/2026 sono ancora aperte; azione da decidere in B2 (nuove date realistiche nel piano). CN1 (80%, soglia 90%): 2 portatili ancora da verificare, da completare entro il 15/12/2026. FO1 non misurato: valutazione dei fornitori da fare (vedi A10).
 
 ## A6. Non conformità, azioni correttive e miglioramenti
 
@@ -187,7 +167,7 @@ Rischi emersi dall'ultima analisi (report) e stato del piano di trattamento.
 | Data dell'ultima analisi dei rischi | Agosto–settembre 2026 (ERA v2.0, istanza «Agosto 2026», aggiornata il 24/09/2026) | Prossima revisione: settembre 2027 |
 | Rischi valutati | 49 asset | Rischio accettabile (RA) = 45 |
 | Rischi sopra la soglia di accettabilità | 0 | 22 record su 5 asset esattamente alla soglia (45) |
-| Azioni del piano di trattamento: previste / fatte (AR2) | 36 previste (T1–T36) / 15 chiuse (fatte T1, T2, T8, T13, T15, T16, T17, T21, T25, T26, T28, T30, T33, T35; chiusa T22), 7 in corso o in parte (T9, T11, T12, T18, T19, T20, T34), 14 aperte | Piano aggiornato il 12/12/2026 |
+| Azioni del piano di trattamento: previste / fatte (AR2) | 36 previste (T1–T36) / 23 chiuse (fatte T1, T2, T5, T8, T9, T11, T13, T14, T15, T16, T17, T19, T20, T21, T24, T25, T26, T27, T28, T30, T33, T35; chiusa T22), 5 in corso o in parte (T3, T10, T12, T18, T34), 8 aperte | Piano aggiornato il 14/12/2026 |
 | Rischi nuovi o cambiati nell'anno | Rischi rivalutati il 18/11 e il 01/12/2026 (vedi sotto); 3 rischi sopra soglia proposti da Nextage il 02/12/2026 (messaggistica Discord 50, codice dei clienti 50, bilancio 60) | Confronto chiesto a Nextage il 03/12/2026 prima di recepirli |
 | Controlli dell'Allegato A (SoA) | 93 applicabili: 78 attuati, 15 non ancora attuati | Non attuati al 12/12/2026: 5.18, 7.4, 7.5, 7.11, 7.13, 8.2, 8.3, 8.6, 8.8, 8.9, 8.16, 8.18, 8.22, 8.23, 8.30; ognuno ha la sua azione nel piano di trattamento, tranne 8.30 |
 
@@ -200,7 +180,7 @@ Rischi emersi dall'ultima analisi (report) e stato del piano di trattamento.
 | 5 | A0049 Reputazione dell'azienda – fiducia | 45 | Rivalutare in ERA con le nuove misure | Da fare | 45 |
 | 6 | Fuga di dati (SoA 8.12) | — | Accettare (CEO, 01/12/2026): nessuno strumento DLP, restano le misure della SoA 8.12 | Deciso | Accettato |
 
-Rischio residuo da far accettare alla Direzione (Parte B, B3): i rischi alla soglia 45 (righe 1–5), il rischio di fuga di dati (riga 6) e il rischio sulle porte dei servizi del server (T31), accettato temporaneamente dall'Amministratore Unico il 24/11/2026 fino alla chiusura dell'azione.
+Rischio residuo da far accettare all'Amministratore Unico (Parte B, B3): i rischi alla soglia 45 (righe 1–5), il rischio di fuga di dati (riga 6) e il rischio sulle porte dei servizi del server (T31), accettato temporaneamente dall'Amministratore Unico il 24/11/2026 fino alla chiusura dell'azione.
 
 Fonte: [MDPR33.1.A](../../../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026.md), [MDPR33.1.B](../../../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.B%20-%20Piano%20di%20Trattamento%20dei%20Rischi%20-%202026.md).
 

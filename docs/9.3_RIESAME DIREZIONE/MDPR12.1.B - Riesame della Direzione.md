@@ -6,22 +6,7 @@
 | -------- | ---------- | --------------- | ----------- | ------------- | ------------------- |
 | 1.0 | 30/11/2026 | Emissione | RSGI | CEO | Interno |
 
-> **Tipo di documento:** Modello. Si copia e si compila per ogni Riesame della Direzione (vedi «Come si usa»). La copia compilata va in `B_REGISTRAZIONI/Riesame della Direzione/[aaaa]/`. Questo file resta vuoto.
-
-**Come si usa.**
-
-1. **Prima del Riesame** RSGI incolla questo modulo in un Google Doc
-   (nel Drive aziendale) e compila la **Parte A** con i dati e i link
-   alle fonti.
-2. **In riunione** i partecipanti compilano la **Parte B** sullo stesso
-   Google Doc, anche in contemporanea.
-3. **Dopo la riunione** RSGI scarica il Google Doc in Markdown
-   (*File › Scarica › Markdown (.md)*) e lo salva come
-   `B_REGISTRAZIONI/Riesame della Direzione/[aaaa]/MDPR12.1.B - Riesame della Direzione - [aaaa].md`.
-4. Il Riesame è **approvato** quando il CEO approva e unisce la pull
-   request che contiene il file ([PR08.1](../7.5_INFORMAZIONI%20DOCUMENTATE/PR08.1%20-%20Gestione%20Informazioni%20Documentate.md) §2.6). Il file in
-   `B_REGISTRAZIONI` è la registrazione ufficiale; il Google Doc è solo
-   lo strumento di lavoro.
+> **Tipo di documento:** Modello. Si copia e si compila per ogni Riesame della Direzione. La copia compilata va in `B_REGISTRAZIONI/Riesame della Direzione/[aaaa]/`. Questo file resta vuoto.
 
 Procedura: [PR12.1](PR12.1%20-%20Riesame%20della%20Direzione.md).
 
@@ -103,7 +88,6 @@ Fonte: [MDPO03.A](../6.2_OBIETTIVI/MDPO03.A%20-%20Lista%20Obiettivi.md). Valore 
 | NC e incidenti | PS3 Rilievi chiusi in ritardo | | ≤ 20% | ≤ 40% | | |
 | NC e incidenti | IN1 Incidenti di sicurezza critici | | 0 | ≤ 1 | | |
 
-Elenco, obiettivi e soglie come in MDPR10.1.A: se cambiano lì, si aggiornano anche qui.
 Fonte: lista ClickUp «Raccolta KPI»; [MDPR10.1.A](../9.1_MONITORAGGIO%20KPI/MDPR10.1.A%20-%20Tabella%20Indicatori.md).
 KPI sotto soglia e azione aperta:
 
@@ -176,7 +160,7 @@ Rischi emersi dall'ultima analisi (report) e stato del piano di trattamento.
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 
-Rischio residuo da far accettare alla Direzione (Parte B, B3):
+Rischio residuo da far accettare all'Amministratore Unico (Parte B, B3):
 
 Fonte: [MDPR33.1.A](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.A%20-%20Report%20Analisi%20dei%20Rischi%20-%202026.md), [MDPR33.1.B](../B_REGISTRAZIONI/Analisi%20dei%20Rischi/2026/MDPR33.1.B%20-%20Piano%20di%20Trattamento%20dei%20Rischi%20-%202026.md).
 

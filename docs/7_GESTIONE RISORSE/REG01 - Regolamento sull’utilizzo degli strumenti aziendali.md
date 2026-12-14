@@ -76,6 +76,9 @@ Regole d'uso:
   fonti ufficiali e con licenza valida ([ALPR05.1.G](ALPR05.1.G%20-%20Lista%20software%20permessi.md) - Lista software
   permessi), mai software pirata, e non disattivano i 4 requisiti;
 - si blocca lo schermo (Windows + L) ogni volta che ci si allontana;
+- il filtro web resta sempre attivo: Microsoft Defender SmartScreen di
+  Windows e la protezione dai siti pericolosi del browser (es.
+  «Navigazione sicura» di Chrome) non si disattivano;
 - fuori sede il portatile non si lascia incustodito, né in auto in
   vista.
 
@@ -196,6 +199,9 @@ Referente Privacy ([PR31.1](../A_CONFORMITA_/PR31.1%20-%20Gestione%20dei%20Dirit
 
 - Scrivania e schermo puliti: documenti riservati non lasciati in
   vista, schermo bloccato quando ci si allontana.
+- L'ultimo che esce chiude a chiave la porta dell'ufficio e controlla
+  che finestre e luci siano chiuse; nessun documento dei clienti resta
+  sulle scrivanie.
 - Gli ospiti sono accompagnati e non usano i portatili aziendali.
 - Le chiavi della sede sono personali; consegna e restituzione
   nel registro [MDPR05.1.U](MDPR05.1.U%20-%20Gestione%20chiavi.md).

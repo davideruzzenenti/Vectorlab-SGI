@@ -17,10 +17,20 @@
 <tr><td>Rev 1.0</td><td>30/11/2026</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Data aggiornamento</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Data aggiornamento</td><td>14/12/2026</td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>Nome Cognome</td><td>Data consegna</td><td></td><td></td><td></td></tr>
+<tr><td>Andrea Ruzzenenti</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Davide Ruzzenenti</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Francesco Cappetti</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Alessandro Castrovillari</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Federico Isola</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Marco Ottone Casagrande</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Andrea Quidacciolu Turcatti</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Stefano Claudiu Nae</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Riccardo Olivato</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
+<tr><td>Andrei Apostu (IT esterno)</td><td>Prima del 14/12/2026 (data non registrata), 1 chiave</td><td></td><td></td><td></td></tr>
 </table>
 
 ## Chiavi restituite
